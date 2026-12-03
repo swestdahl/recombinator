@@ -1,0 +1,196 @@
+{
+  "version": "draft-1",
+  "implementation": "9dd263852e5cdacad1cda0dae4212f120fd30d4d",
+  "ir": "p2a-ir/12",
+  "rules": "2026-11-06",
+  "sources": {
+    "rules": "https://media.wizards.com/2026/downloads/MagicCompRules%2020261106.pdf",
+    "prepare": "https://magic.wizards.com/en/news/feature/secrets-of-strixhaven-release-notes",
+    "scepter": "https://www.mtgcompendium.com/cards/isochron-scepter",
+    "scepterRulings": "https://www.mtgsalvation.com/cards/from-the-vault-relics/17537-isochron-scepter",
+    "vengeance": "owner attestation of printed image; not independently inspected this run"
+  },
+  "cases": [
+    {
+      "id": "A01",
+      "specimen": "Adventure/Omen",
+      "rules_expectation": "resolution exile vs shuffle; counter normal",
+      "readiness": "invalid_or_incomplete_input",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A02",
+      "specimen": "Flashback/Aftermath",
+      "rules_expectation": "alternative cost vs selected characteristics",
+      "readiness": "invalid_or_incomplete_input",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A03",
+      "specimen": "Prepare/Archmage Emeritus",
+      "rules_expectation": "off-stack creation no magecraft; cast yes",
+      "readiness": "not_currently_representable",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A04",
+      "specimen": "Emeritus of Woe",
+      "rules_expectation": "control transfer changes beneficiary",
+      "readiness": "not_currently_representable",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A05",
+      "specimen": "Emeritus of Woe",
+      "rules_expectation": "ability loss retains designation",
+      "readiness": "not_currently_representable",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A06",
+      "specimen": "Emeritus of Woe",
+      "rules_expectation": "source departure expires copy",
+      "readiness": "not_currently_representable",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A07",
+      "specimen": "Emeritus of Woe",
+      "rules_expectation": "counter does not restore preparation",
+      "readiness": "not_currently_representable",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A08",
+      "specimen": "Emeritus of Woe",
+      "rules_expectation": "copy permanent does not copy designation",
+      "readiness": "not_currently_representable",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A09",
+      "specimen": "Wear // Tear",
+      "rules_expectation": "one fused cast, two halves",
+      "readiness": "invalid_or_incomplete_input",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A10",
+      "specimen": "Phyrexian Fleshgorger",
+      "rules_expectation": "contextual mana value and characteristics",
+      "readiness": "invalid_or_incomplete_input",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A11",
+      "specimen": "Hela // Dark Tutor",
+      "rules_expectation": "counter destination unknown",
+      "readiness": "unresolved_rules_evidence",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A12",
+      "specimen": "Hela // Dark Tutor",
+      "rules_expectation": "layout does not establish Adventure permission",
+      "readiness": "unresolved_rules_evidence",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A13",
+      "specimen": "Hela // Dark Tutor",
+      "rules_expectation": "life loss is resolution effect not cost",
+      "readiness": "invalid_or_incomplete_input",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A14",
+      "specimen": "Aftermath/Flashback",
+      "rules_expectation": "free cast vs alternative cost compatibility",
+      "readiness": "invalid_or_incomplete_input",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A15",
+      "specimen": "Prepare/Adventure",
+      "rules_expectation": "separate copy vs original inventory",
+      "readiness": "invalid_or_incomplete_input",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A16",
+      "specimen": "Omen/Flashback",
+      "rules_expectation": "counter destinations differ",
+      "readiness": "invalid_or_incomplete_input",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A17",
+      "specimen": "Split/Adventure",
+      "rules_expectation": "off-stack characteristics differ",
+      "readiness": "invalid_or_incomplete_input",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    },
+    {
+      "id": "A18",
+      "specimen": "Prototype/reanimation",
+      "rules_expectation": "direct entry does not select prototype",
+      "readiness": "invalid_or_incomplete_input",
+      "implementation_expectation": "No full lifecycle evaluation; do not route through pair evaluator",
+      "oracle_snapshot": null,
+      "executed": false,
+      "result": null
+    }
+  ],
+  "notes": "Readiness is provisional static audit, not a parser result. Historical inputs lack pinned exact Oracle snapshots. Prepare release notes retrieved; full IR audit incomplete. A13 requires exact preview transcription input and parser capability check. No GOLD-001 labels used."
+}
