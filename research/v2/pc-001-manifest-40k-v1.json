@@ -1,0 +1,79 @@
+{
+  "schema": "pc-001-reconciliation/1",
+  "date": "2026-12-06",
+  "catalog_blob": "ae552ad9d1aa523cbe5a7e5e73163efc4d3259bd",
+  "fingerprint_revision": "d0dc131df318779aab5ed711ff1b4a891ac43297",
+  "official": "https://magic.wizards.com/en/news/announcements/warhammer-40000-commander-decklists",
+  "variant_equivalence_source": "https://magic.wizards.com/en/news/announcements/first-look-magic-gatherings-universes-beyond-warhammer-40000-collaboration",
+  "archivist": "original library not located; fixture provenance names Precon Decklists 122.json",
+  "decks": [
+    {
+      "name": "Necron Dynasties",
+      "path": "fixtures/precon_decks/necron-dynasties.json",
+      "blob": "6a274de72d4a165f0396a9300c74fb68f230ff34",
+      "commander": "Szarekh, the Silent King",
+      "source": "Steven-provided full decklist (Precon Decklists 122.json), 2026-09-29",
+      "quantity": 100,
+      "distinct": 71,
+      "duplicate_nonbasic": [],
+      "official_comparison": "manual name/quantity review; no discrepancy identified; independent machine comparison pending",
+      "variants": [
+        "standard",
+        "Collector's Edition"
+      ],
+      "release": "2022-10-07",
+      "edge_status": "targeted manual only"
+    },
+    {
+      "name": "The Ruinous Powers",
+      "path": "fixtures/precon_decks/the-ruinous-powers.json",
+      "blob": "2be7f04ea316003d822874fa7525cd015f1afa5f",
+      "commander": "Abaddon the Despoiler",
+      "source": "Steven-provided full decklist (Precon Decklists 122.json), 2026-09-29",
+      "quantity": 100,
+      "distinct": 79,
+      "duplicate_nonbasic": [],
+      "official_comparison": "manual name/quantity review; no discrepancy identified; independent machine comparison pending",
+      "variants": [
+        "standard",
+        "Collector's Edition"
+      ],
+      "release": "2022-10-07",
+      "edge_status": "targeted manual only"
+    },
+    {
+      "name": "Forces of the Imperium",
+      "path": "fixtures/precon_decks/forces-of-the-imperium.json",
+      "blob": "d0d4625e8dc6b89cce628bc4dc34f634225cbbd1",
+      "commander": "Inquisitor Greyfax",
+      "source": "Steven-provided full decklist (Precon Decklists 122.json), 2026-09-29",
+      "quantity": 100,
+      "distinct": 83,
+      "duplicate_nonbasic": [],
+      "official_comparison": "manual name/quantity review; no discrepancy identified; independent machine comparison pending",
+      "variants": [
+        "standard",
+        "Collector's Edition"
+      ],
+      "release": "2022-10-07",
+      "edge_status": "targeted manual only"
+    },
+    {
+      "name": "Tyranid Swarm",
+      "path": "fixtures/precon_decks/tyranid-swarm.json",
+      "blob": "8ff845d93e02febf924c35484e7bf53733ce5add",
+      "commander": "The Swarmlord",
+      "source": "Steven-provided full decklist (Precon Decklists 122.json), 2026-09-29",
+      "quantity": 100,
+      "distinct": 81,
+      "duplicate_nonbasic": [],
+      "official_comparison": "manual name/quantity review; no discrepancy identified; independent machine comparison pending",
+      "variants": [
+        "standard",
+        "Collector's Edition"
+      ],
+      "release": "2022-10-07",
+      "edge_status": "targeted manual only"
+    }
+  ]
+}
