@@ -1,0 +1,613 @@
+{
+  "schema": "pc-001-ledger/6",
+  "date": "2026-12-06",
+  "historical_catalog": 178,
+  "deck_count": 60,
+  "findings_count": 120,
+  "batches": [
+    {
+      "batch": 1,
+      "path": "research/v2/pc-001-batch-001.md",
+      "blob": "11d6c0f4751e351457d15e015e2e3038308ba2bf",
+      "findings": [
+        "PC-D001",
+        "PC-D002"
+      ]
+    },
+    {
+      "batch": 2,
+      "path": "research/v2/pc-001-batch-002.md",
+      "blob": "92d7277e122ded4de6903c66a6a22b4189011c31",
+      "findings": [
+        "PC-D003",
+        "PC-D004",
+        "PC-D005",
+        "PC-D006",
+        "PC-D007"
+      ]
+    },
+    {
+      "batch": 3,
+      "path": "research/v2/pc-001-batch-003.md",
+      "blob": "002b38f9209f7d6b86137311b19fbbfbb5eac1b5",
+      "findings": [
+        "PC-D008",
+        "PC-D009",
+        "PC-D010",
+        "PC-D011",
+        "PC-D012",
+        "PC-D013"
+      ]
+    },
+    {
+      "batch": 4,
+      "path": "research/v2/pc-001-batch-004.md",
+      "blob": "9931eb1166bb53ebede2c032a5fcee6b68183cb8",
+      "findings": [
+        "PC-D014",
+        "PC-D015",
+        "PC-D016",
+        "PC-D017",
+        "PC-D018",
+        "PC-D019",
+        "PC-D020"
+      ]
+    },
+    {
+      "batch": 5,
+      "path": "research/v2/pc-001-batch-005.md",
+      "blob": "f2777d178706117ee3e7629dc2dbcc8ea3ddd7b3",
+      "findings": [
+        "PC-D021",
+        "PC-D022",
+        "PC-D023",
+        "PC-D024",
+        "PC-D025",
+        "PC-D026"
+      ]
+    },
+    {
+      "batch": 6,
+      "path": "research/v2/pc-001-batch-006.md",
+      "blob": "e8d0077d4b176a8c6f43e95614c20058781081fb",
+      "findings": [
+        "PC-D027",
+        "PC-D028",
+        "PC-D029",
+        "PC-D030",
+        "PC-D031",
+        "PC-D032"
+      ]
+    },
+    {
+      "batch": 7,
+      "path": "research/v2/pc-001-batch-007.md",
+      "blob": "94b41a78b0f2eaa045edb0ec2649dfc48ff15efd",
+      "findings": [
+        "PC-D035",
+        "PC-D036",
+        "PC-D037",
+        "PC-D038",
+        "PC-D039"
+      ]
+    },
+    {
+      "batch": 8,
+      "path": "research/v2/pc-001-batch-008.md",
+      "blob": "c9fcc686fc33f15a482c83ef82163f888b1ef64b",
+      "findings": [
+        "PC-D040",
+        "PC-D041",
+        "PC-D042",
+        "PC-D043",
+        "PC-D044",
+        "PC-D045"
+      ]
+    },
+    {
+      "batch": 9,
+      "path": "research/v2/pc-001-batch-009.md",
+      "blob": "9141b467fdd2dc285819f07993f941947ad024af",
+      "findings": [
+        "PC-D046",
+        "PC-D047",
+        "PC-D048",
+        "PC-D049",
+        "PC-D050",
+        "PC-D051",
+        "PC-D052",
+        "PC-D053"
+      ]
+    },
+    {
+      "batch": 10,
+      "path": "research/v2/pc-001-batch-010.md",
+      "blob": "a9d8f35c4e8992d6d1d8a2c3bb09c2f822fbf8f4",
+      "findings": [
+        "PC-D054",
+        "PC-D055",
+        "PC-D056",
+        "PC-D057",
+        "PC-D058",
+        "PC-D059",
+        "PC-D060"
+      ]
+    },
+    {
+      "batch": 11,
+      "path": "research/v2/pc-001-batch-011.md",
+      "blob": "b8f950ddbe4b9ef27136ca17093276b06246c281",
+      "findings": [
+        "PC-D061",
+        "PC-D062",
+        "PC-D064",
+        "PC-D063",
+        "PC-D065",
+        "PC-D066"
+      ]
+    },
+    {
+      "batch": 12,
+      "path": "research/v2/pc-001-batch-012.md",
+      "blob": "0c806cda02bd51bec15d83acaf799163109e55ce",
+      "findings": [
+        "PC-D067",
+        "PC-D068",
+        "PC-D069",
+        "PC-D070",
+        "PC-D071",
+        "PC-D072",
+        "PC-D073"
+      ]
+    },
+    {
+      "batch": 13,
+      "path": "research/v2/pc-001-batch-013.md",
+      "blob": "8c1c9dc09136682f7263d78785585c1eea0cae16",
+      "findings": [
+        "PC-D074",
+        "PC-D075",
+        "PC-D076",
+        "PC-D077",
+        "PC-D078",
+        "PC-D079"
+      ]
+    },
+    {
+      "batch": 14,
+      "path": "research/v2/pc-001-batch-014.md",
+      "blob": "b8b99b4bf0bed14d99f8112695e0a21d85f2a79a",
+      "findings": [
+        "PC-D084",
+        "PC-D085",
+        "PC-D086",
+        "PC-D083",
+        "PC-D080",
+        "PC-D081",
+        "PC-D082"
+      ]
+    },
+    {
+      "batch": 15,
+      "path": "research/v2/pc-001-batch-015.md",
+      "blob": "a0fbfbaa0f46430accfaa568f7c1bfc5c866e6b7",
+      "findings": [
+        "PC-D087",
+        "PC-D088",
+        "PC-D089"
+      ]
+    },
+    {
+      "batch": 16,
+      "path": "research/v2/pc-001-batch-016.md",
+      "blob": "263bcf9c91966920e05520dfd25027c6966d97a9",
+      "findings": [
+        "PC-D090",
+        "PC-D091",
+        "PC-D092",
+        "PC-D093",
+        "PC-D094",
+        "PC-D095",
+        "PC-D096"
+      ]
+    },
+    {
+      "batch": 17,
+      "path": "research/v2/pc-001-batch-017.md",
+      "blob": "1af8110fb3a2a58d8d3d0bcda42e80e97d9a9e2c",
+      "findings": [
+        "PC-D097",
+        "PC-D098",
+        "PC-D099",
+        "PC-D100",
+        "PC-D101",
+        "PC-D102",
+        "PC-D103",
+        "PC-D104"
+      ]
+    },
+    {
+      "batch": 18,
+      "path": "research/v2/pc-001-batch-018.md",
+      "blob": "06e2b1b8034e83b65efc42fbd9c5d571ff445b6d",
+      "findings": [
+        "PC-D105",
+        "PC-D106",
+        "PC-D107",
+        "PC-D108",
+        "PC-D109",
+        "PC-D110",
+        "PC-D111"
+      ]
+    },
+    {
+      "batch": 19,
+      "path": "research/v2/pc-001-batch-019.md",
+      "blob": "843144789b286283171c81312d00610eaf7e9e17",
+      "findings": [
+        "PC-D112",
+        "PC-D113",
+        "PC-D114",
+        "PC-D115",
+        "PC-D116",
+        "PC-D117",
+        "PC-D118",
+        "PC-D119",
+        "PC-D120"
+      ]
+    }
+  ],
+  "canonical_decks": [
+    {
+      "id": "PC-001.001",
+      "name": "Counter Blitz",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.002",
+      "name": "Family Matters",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.003",
+      "name": "Blight Curse",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.004",
+      "name": "Power Hungry",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.005",
+      "name": "Miracle Worker",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.006",
+      "name": "Animated Army",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.007",
+      "name": "Mind Flayarrrs",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.008",
+      "name": "Fae Dominion",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.009",
+      "name": "Creative Energy",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.010",
+      "name": "Living Energy",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.011",
+      "name": "Squirreled Away",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.012",
+      "name": "Mystic Intellect",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.013",
+      "name": "Jeskai Striker",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.014",
+      "name": "Multiverse Reforged",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.015",
+      "name": "Goblin Storm",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.016",
+      "name": "World Shaper",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.017",
+      "name": "Draconic Rage",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.018",
+      "name": "Riders of Rohan",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.019",
+      "name": "Blast from the Past",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.020",
+      "name": "Counter Intelligence",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.021",
+      "name": "Food and Fellowship",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.022",
+      "name": "Elven Council",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.023",
+      "name": "The Hosts of Mordor",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.024",
+      "name": "Necron Dynasties",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.025",
+      "name": "The Ruinous Powers",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.026",
+      "name": "Forces of the Imperium",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.027",
+      "name": "Tyranid Swarm",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.028",
+      "name": "Scrappy Survivors",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.029",
+      "name": "Mutant Menace",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.030",
+      "name": "Science!",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.031",
+      "name": "Hail, Caesar",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.032",
+      "name": "Timey-Wimey",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.033",
+      "name": "Paradox Power",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.034",
+      "name": "Masters of Evil",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.035",
+      "name": "Limit Break",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.036",
+      "name": "Revival Trance",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.037",
+      "name": "Scions & Spellcraft",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.038",
+      "name": "The Fantastic Four",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.039",
+      "name": "Doom Prevails",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.040",
+      "name": "Avengers Assemble",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.041",
+      "name": "Wakanda Forever",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.042",
+      "name": "Federation Fleet",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.043",
+      "name": "Landing Party",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.044",
+      "name": "Klingon Fury",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.045",
+      "name": "We Are the Borg",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.046",
+      "name": "Peace Offering",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.047",
+      "name": "Death Toll",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.048",
+      "name": "Endless Punishment",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.049",
+      "name": "Jump Scare!",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.050",
+      "name": "Graveyard Overdrive",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.051",
+      "name": "Tricky Terrain",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.052",
+      "name": "Eldrazi Incursion",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.053",
+      "name": "Quick Draw",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.054",
+      "name": "Most Wanted",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.055",
+      "name": "Grand Larceny",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.056",
+      "name": "Desert Bloom",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.057",
+      "name": "Deadly Disguise",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.058",
+      "name": "Revenant Recon",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.059",
+      "name": "Deep Clue Sea",
+      "status": "targeted_manual"
+    },
+    {
+      "id": "PC-001.060",
+      "name": "Blame Game",
+      "status": "targeted_manual"
+    }
+  ],
+  "supplements": [
+    {
+      "path": "research/v2/pc-001-world-shaper-commander-configurations.md",
+      "findings": [
+        "PC-D033",
+        "PC-D034"
+      ]
+    },
+    {
+      "path": "research/v2/pc-001-batch-009-addendum.md",
+      "note": "canonical 009 IDs preserved"
+    }
+  ],
+  "supersessions": [
+    {
+      "subject": "Earth Crystal stock",
+      "authority": "batch012",
+      "status": "retracted"
+    },
+    {
+      "subject": "Fantasticar 12 tokens",
+      "authority": "batch013",
+      "status": "retracted"
+    },
+    {
+      "subject": "Clara doubles demonstrate",
+      "authority": "batch011",
+      "status": "retracted"
+    },
+    {
+      "subject": "Tifa one extra combat maximum",
+      "authority": "batch012",
+      "status": "retracted"
+    }
+  ],
+  "limitations": [
+    "Batch001 reconstructed, not original",
+    "no exhaustive graphs",
+    "no production acceptance"
+  ],
+  "supersedes": {
+    "path": "research/v2/pc-001-ledger-v5.json",
+    "blob": "53e978ab2153bc89f62f72217d482027a7898f1c"
+  },
+  "validation": {
+    "cases": 26,
+    "passed": 26,
+    "scope": "bounded reference models only",
+    "production_tests": 0,
+    "path": "research/v2/pc-001-reference-checks-v1.json"
+  }
+}
