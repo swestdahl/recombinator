@@ -1,0 +1,551 @@
+{
+  "schema": "pc-001-reference-checks/1",
+  "scope": "small arithmetic/state predicate reference models, not MTG rules engine or Fingerprint tests",
+  "sources": {
+    "batch001": "pc-001-batch-001.md",
+    "audit": "pc-001-quarter-corpus-audit.md",
+    "peace": "https://mtg.wtf/card/blc/51/Twenty-Toed-Toad"
+  },
+  "cases": [
+    {
+      "id": "ballista-surplus",
+      "finding": "PC-D001",
+      "model": "ballista",
+      "input": {
+        "counters": 2,
+        "scales": true
+      },
+      "expected": {
+        "alive": true,
+        "delta": 1
+      }
+    },
+    {
+      "id": "ballista-neutral",
+      "finding": "PC-D001",
+      "model": "ballista",
+      "input": {
+        "counters": 2,
+        "scales": false
+      },
+      "expected": {
+        "alive": true,
+        "delta": 0
+      }
+    },
+    {
+      "id": "ballista-seed",
+      "finding": "PC-D001",
+      "model": "ballista",
+      "input": {
+        "counters": 1,
+        "scales": true
+      },
+      "expected": {
+        "alive": false,
+        "delta": -1
+      }
+    },
+    {
+      "id": "celebrant-fresh",
+      "finding": "PC-D002",
+      "model": "exert",
+      "input": {
+        "exerted": false
+      },
+      "expected": {
+        "eligible": true
+      }
+    },
+    {
+      "id": "celebrant-spent",
+      "finding": "PC-D002",
+      "model": "exert",
+      "input": {
+        "exerted": true
+      },
+      "expected": {
+        "eligible": false
+      }
+    },
+    {
+      "id": "satya-six",
+      "finding": "PC-D014",
+      "model": "energy",
+      "input": {
+        "seed": 6,
+        "combats": 6
+      },
+      "expected": {
+        "completed": 6,
+        "balance": 12
+      }
+    },
+    {
+      "id": "satya-five",
+      "finding": "PC-D014",
+      "model": "energy",
+      "input": {
+        "seed": 5,
+        "combats": 6
+      },
+      "expected": {
+        "completed": 1,
+        "balance": 1
+      }
+    },
+    {
+      "id": "scute-sequential",
+      "finding": "PC-D085",
+      "model": "scute",
+      "input": {
+        "groups": [
+          1,
+          1
+        ]
+      },
+      "expected": {
+        "population": 9
+      }
+    },
+    {
+      "id": "scute-simultaneous",
+      "finding": "PC-D085",
+      "model": "scute",
+      "input": {
+        "groups": [
+          2
+        ]
+      },
+      "expected": {
+        "population": 5
+      }
+    },
+    {
+      "id": "commander-21",
+      "finding": "PC-D033",
+      "model": "damage",
+      "input": {
+        "combat": 21,
+        "noncombat": 0,
+        "sameCommander": true
+      },
+      "expected": {
+        "lethal": true
+      }
+    },
+    {
+      "id": "commander-20",
+      "finding": "PC-D033",
+      "model": "damage",
+      "input": {
+        "combat": 20,
+        "noncombat": 1,
+        "sameCommander": true
+      },
+      "expected": {
+        "lethal": false
+      }
+    },
+    {
+      "id": "commander-copy",
+      "finding": "PC-D034",
+      "model": "damage",
+      "input": {
+        "combat": 21,
+        "noncombat": 0,
+        "sameCommander": false
+      },
+      "expected": {
+        "lethal": false
+      }
+    },
+    {
+      "id": "persist",
+      "finding": "PC-D069",
+      "model": "polarity",
+      "input": {
+        "returned": -1,
+        "celes": 1
+      },
+      "expected": {
+        "plus": 0,
+        "minus": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": "undying",
+      "finding": "PC-D069",
+      "model": "polarity",
+      "input": {
+        "returned": 1,
+        "celes": 1
+      },
+      "expected": {
+        "plus": 2,
+        "minus": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": "borg-refresh",
+      "finding": "PC-D080",
+      "model": "refresh",
+      "input": {
+        "creatures": 8,
+        "monument": true,
+        "cycles": 4
+      },
+      "expected": {
+        "potential": 64,
+        "stored": 0
+      }
+    },
+    {
+      "id": "borg-single",
+      "finding": "PC-D080",
+      "model": "refresh",
+      "input": {
+        "creatures": 8,
+        "monument": true,
+        "cycles": 1
+      },
+      "expected": {
+        "potential": 16,
+        "stored": 0
+      }
+    },
+    {
+      "id": "mothman-add-first",
+      "finding": "PC-D055",
+      "model": "replacement",
+      "input": {
+        "ops": [
+          "add",
+          "add",
+          "double",
+          "double"
+        ]
+      },
+      "expected": {
+        "counters": 12
+      }
+    },
+    {
+      "id": "mothman-double-first",
+      "finding": "PC-D055",
+      "model": "replacement",
+      "input": {
+        "ops": [
+          "double",
+          "double",
+          "add",
+          "add"
+        ]
+      },
+      "expected": {
+        "counters": 6
+      }
+    },
+    {
+      "id": "toad-20",
+      "finding": "PC-D087",
+      "model": "toad",
+      "input": {
+        "attacks": true,
+        "counters": 20,
+        "hand": 0
+      },
+      "expected": {
+        "win": true
+      }
+    },
+    {
+      "id": "toad-19",
+      "finding": "PC-D087",
+      "model": "toad",
+      "input": {
+        "attacks": true,
+        "counters": 19,
+        "hand": 19
+      },
+      "expected": {
+        "win": false
+      }
+    },
+    {
+      "id": "toad-no-attack",
+      "finding": "PC-D087",
+      "model": "toad",
+      "input": {
+        "attacks": false,
+        "counters": 20,
+        "hand": 20
+      },
+      "expected": {
+        "win": false
+      }
+    },
+    {
+      "id": "triska-exact",
+      "finding": "PC-D087",
+      "model": "upkeep",
+      "input": {
+        "start": 13,
+        "resolution": 13,
+        "kind": "hand"
+      },
+      "expected": {
+        "win": true
+      }
+    },
+    {
+      "id": "triska-late",
+      "finding": "PC-D087",
+      "model": "upkeep",
+      "input": {
+        "start": 12,
+        "resolution": 13,
+        "kind": "hand"
+      },
+      "expected": {
+        "win": false
+      }
+    },
+    {
+      "id": "triska-over",
+      "finding": "PC-D087",
+      "model": "upkeep",
+      "input": {
+        "start": 13,
+        "resolution": 14,
+        "kind": "hand"
+      },
+      "expected": {
+        "win": false
+      }
+    },
+    {
+      "id": "ascendancy",
+      "finding": "PC-D087",
+      "model": "upkeep",
+      "input": {
+        "start": 20,
+        "resolution": 21,
+        "kind": "growth"
+      },
+      "expected": {
+        "win": true
+      }
+    },
+    {
+      "id": "ascendancy-late",
+      "finding": "PC-D087",
+      "model": "upkeep",
+      "input": {
+        "start": 19,
+        "resolution": 20,
+        "kind": "growth"
+      },
+      "expected": {
+        "win": false
+      }
+    }
+  ],
+  "results": [
+    {
+      "id": "ballista-surplus",
+      "actual": {
+        "alive": true,
+        "delta": 1
+      },
+      "pass": true
+    },
+    {
+      "id": "ballista-neutral",
+      "actual": {
+        "alive": true,
+        "delta": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "ballista-seed",
+      "actual": {
+        "alive": false,
+        "delta": -1
+      },
+      "pass": true
+    },
+    {
+      "id": "celebrant-fresh",
+      "actual": {
+        "eligible": true
+      },
+      "pass": true
+    },
+    {
+      "id": "celebrant-spent",
+      "actual": {
+        "eligible": false
+      },
+      "pass": true
+    },
+    {
+      "id": "satya-six",
+      "actual": {
+        "completed": 6,
+        "balance": 12
+      },
+      "pass": true
+    },
+    {
+      "id": "satya-five",
+      "actual": {
+        "completed": 1,
+        "balance": 1
+      },
+      "pass": true
+    },
+    {
+      "id": "scute-sequential",
+      "actual": {
+        "population": 9
+      },
+      "pass": true
+    },
+    {
+      "id": "scute-simultaneous",
+      "actual": {
+        "population": 5
+      },
+      "pass": true
+    },
+    {
+      "id": "commander-21",
+      "actual": {
+        "lethal": true
+      },
+      "pass": true
+    },
+    {
+      "id": "commander-20",
+      "actual": {
+        "lethal": false
+      },
+      "pass": true
+    },
+    {
+      "id": "commander-copy",
+      "actual": {
+        "lethal": false
+      },
+      "pass": true
+    },
+    {
+      "id": "persist",
+      "actual": {
+        "plus": 0,
+        "minus": 0,
+        "eligible": true
+      },
+      "pass": true
+    },
+    {
+      "id": "undying",
+      "actual": {
+        "plus": 2,
+        "minus": 0,
+        "eligible": false
+      },
+      "pass": true
+    },
+    {
+      "id": "borg-refresh",
+      "actual": {
+        "potential": 64,
+        "stored": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "borg-single",
+      "actual": {
+        "potential": 16,
+        "stored": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "mothman-add-first",
+      "actual": {
+        "counters": 12
+      },
+      "pass": true
+    },
+    {
+      "id": "mothman-double-first",
+      "actual": {
+        "counters": 6
+      },
+      "pass": true
+    },
+    {
+      "id": "toad-20",
+      "actual": {
+        "win": true
+      },
+      "pass": true
+    },
+    {
+      "id": "toad-19",
+      "actual": {
+        "win": false
+      },
+      "pass": true
+    },
+    {
+      "id": "toad-no-attack",
+      "actual": {
+        "win": false
+      },
+      "pass": true
+    },
+    {
+      "id": "triska-exact",
+      "actual": {
+        "win": true
+      },
+      "pass": true
+    },
+    {
+      "id": "triska-late",
+      "actual": {
+        "win": false
+      },
+      "pass": true
+    },
+    {
+      "id": "triska-over",
+      "actual": {
+        "win": false
+      },
+      "pass": true
+    },
+    {
+      "id": "ascendancy",
+      "actual": {
+        "win": true
+      },
+      "pass": true
+    },
+    {
+      "id": "ascendancy-late",
+      "actual": {
+        "win": false
+      },
+      "pass": true
+    }
+  ]
+}
