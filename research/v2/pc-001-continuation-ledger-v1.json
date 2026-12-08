@@ -1,0 +1,176 @@
+{
+  "schema": "pc-001-continuation/1",
+  "date": "2026-12-07",
+  "base": {
+    "path": "research/v2/pc-001-ledger-v10.json",
+    "blob": "e559e0e23dbadd396b4abcf0bd95a599f3219cef",
+    "deck_count": 74,
+    "findings_count": 150
+  },
+  "historical_catalog": 178,
+  "deck_count": 87,
+  "findings_count": 214,
+  "status": "provisional_targeted_manual",
+  "batches": [
+    {
+      "batch": 24,
+      "path": "research/v2/pc-001-continuation-024-025.md",
+      "blob": "fcbdf17168780e567b34bafa2e5cf2a7120836b6",
+      "findings": [
+        "PC-D151",
+        "PC-D152",
+        "PC-D153",
+        "PC-D154",
+        "PC-D155",
+        "PC-D156",
+        "PC-D157",
+        "PC-D158",
+        "PC-D159",
+        "PC-D160",
+        "PC-D161",
+        "PC-D162",
+        "PC-D163",
+        "PC-D164",
+        "PC-D165",
+        "PC-D166",
+        "PC-D167"
+      ]
+    },
+    {
+      "batch": 25,
+      "path": "research/v2/pc-001-continuation-024-025.md",
+      "blob": "fcbdf17168780e567b34bafa2e5cf2a7120836b6",
+      "findings": [
+        "PC-D168",
+        "PC-D169",
+        "PC-D170",
+        "PC-D171",
+        "PC-D172",
+        "PC-D173",
+        "PC-D174",
+        "PC-D175",
+        "PC-D176",
+        "PC-D177",
+        "PC-D178",
+        "PC-D179",
+        "PC-D180",
+        "PC-D181",
+        "PC-D182",
+        "PC-D183",
+        "PC-D184",
+        "PC-D185",
+        "PC-D186",
+        "PC-D187",
+        "PC-D188",
+        "PC-D189",
+        "PC-D190",
+        "PC-D191",
+        "PC-D192"
+      ]
+    },
+    {
+      "batch": 26,
+      "path": "research/v2/pc-001-batch-026.md",
+      "blob": "43ffe59dd090adbe1c1902709c96ac23acb204e2",
+      "findings": [
+        "PC-D193",
+        "PC-D194",
+        "PC-D195",
+        "PC-D196",
+        "PC-D197",
+        "PC-D198",
+        "PC-D199",
+        "PC-D200",
+        "PC-D201",
+        "PC-D202",
+        "PC-D203",
+        "PC-D204",
+        "PC-D205",
+        "PC-D206",
+        "PC-D207",
+        "PC-D208",
+        "PC-D209",
+        "PC-D210",
+        "PC-D211",
+        "PC-D212",
+        "PC-D213",
+        "PC-D214"
+      ]
+    }
+  ],
+  "canonical_decks": [
+    {
+      "id": "PC-001.075",
+      "name": "Eldrazi Unbound",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.076",
+      "name": "Enduring Enchantments",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.077",
+      "name": "Planeswalker Party",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.078",
+      "name": "Sliver Swarm",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.079",
+      "name": "Obscura Operation",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.080",
+      "name": "Maestros Massacre",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.081",
+      "name": "Riveteers Rampage",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.082",
+      "name": "Cabaretti Cacophony",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.083",
+      "name": "Bedecked Brokers",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.084",
+      "name": "Coven Counters",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.085",
+      "name": "Undead Unleashed",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.086",
+      "name": "Spirit Squadron",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.087",
+      "name": "Vampiric Bloodline",
+      "status": "provisional_targeted_manual"
+    }
+  ],
+  "validation": {
+    "production_tests": 0,
+    "scope": "manual traces; no new executable reference tests"
+  },
+  "limitations": [
+    "canonical ledger unchanged",
+    "exact stock reconciliation and independent Oracle validation pending"
+  ]
+}
