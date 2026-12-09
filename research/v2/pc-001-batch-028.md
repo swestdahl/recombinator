@@ -1,0 +1,45 @@
+# PC-001 Batch 028 — Strixhaven Commander 2021
+2026-12-08. Engine decomposition and maintenance; targeted manual. Five fixture totals executed at 100; exact official reconciliation and independent Oracle checks pending. Principal full-identity commanders considered; narrower builds and all secondary configurations not exhaustive. No production tests.
+
+## PC-001.091 Lorehold Legacies
+Fixture blob 8a987bee82377881808d3f443933af938f81ae83.
+- PC-D236 Osgir startup: Faithless Looting, Quicksmith Genius and artifact sacrifice seed graveyard; Wellsprings replace cards/lands on entry and death. Osgir's second ability consumes the original card by exile, so graveyard inventory is not indefinitely renewable.
+- PC-D237 Osgir Sol Ring conversion: pay X=1, tap and exile Ring from graveyard, create two Rings capable of producing four colorless mana immediately. Net three mana before other costs; one-shot card inventory. Thousand-Year Elixir supplies one extra untap; Bracers can copy the activation for one mana without another exile cost.
+- PC-D238 Scrap Trawler recovers lower-MV artifact cards when artifacts die; sacrificing Triplicate Titan creates three bodies, while Trawler can recover a lower-MV card. Token deaths can trigger Trawler but ordinary zero-MV tokens cannot retrieve a lower-MV card. Daretti and Feldon provide alternative restoration with different destinations and timing.
+- PC-D239 Alibou uses tapped artifact count at trigger resolution for damage and scry; mana rocks and attacking artifact creatures contribute. Losheel protects attacking artifact creatures from combat damage and provides bounded draw; Thopter Engineer supplies haste. Osgir removal leaves these engines functional.
+- PC-D240 Recovery: Wake the Past restores artifact cards en masse with haste; Reconstruct History restores different card types to hand; Sun Titan restores eligible low-MV permanents. Graveyard exile is a common failure mode. Hellkite Tyrant offers upkeep artifact-count victory; twenty artifacts required. No verified unlimited loop.
+
+## PC-001.092 Prismari Performance
+Fixture blob 3bd2d092abea82288cde53927d8ac660efd3ce89.
+- PC-D241 Zaffai observes casting or copying instants/sorceries, scry at every qualifying event, Elemental at MV>=5, ten damage to random opponent at MV>=10. Veyran adds triggered-ability instances, not spell copies. X contributes on stack.
+- PC-D242 Storm-Kiln Artist converts spell cast/copy events into Treasure. With Veyran, a qualifying event yields two Treasure triggers; Mana Geyser supplies mana dependent on opponents' tapped lands. Swarm Intelligence adds one copy per cast, not per copy; no automatic recursion.
+- PC-D243 Rionya creates temporary creature copies at beginning of combat based on prior instant/sorcery casts. Copying Storm-Kiln Artist increases later Treasure throughput; copying Dualcaster Mage requires a spell still on stack when its entry trigger is placed. Tokens exiled at next end step; timing and spell inventory constrain use.
+- PC-D244 Jaya, Rousing Refrain, Seething Song and Brass's Bounty supply distinct fuel; Jaya mana restricted to instant/sorcery casting. Inspiring Refrain and Rousing Refrain suspend again on resolution, providing scheduled recurring access, not same-turn closure.
+- PC-D245 Recovery and fallback: Charmbreaker Devils returns random instant/sorcery at upkeep, Volcanic Vision restores a spell and damages opposing creatures, Metallurgic Summonings converts casts into Constructs and can recover spell cards with artifact threshold. Surge to Victory converts spell MV into attack power and combat-damage copies; requires exiled spell and successful damage. No verified unlimited loop.
+
+## PC-001.093 Silverquill Statement
+Fixture blob 6c1633e05d7e37c6709cd8b0cc288e2833aa2919.
+- PC-D246 Breena supplies cards to attacking players and two +1/+1 counters to own creature per qualifying attack trigger; life-total comparison and opponent choices govern throughput. Combat Calligrapher discourages attacks toward controller and supplies attacking Inklings to other attackers.
+- PC-D247 Felisa converts nontoken creature deaths into tapped Inklings equal to counters on that creature, not only +1/+1 counters. Together Forever can return a qualifying dying creature card to hand if activated beforehand; mana and recast costs remain.
+- PC-D248 Fain converts creature sacrifice into two counters, removes a counter for Treasure, or sacrifices artifact for Inkling. Each activation taps Fain; fourth ability pays four mana to untap. Victory Chimes can supply mana each player's turn but does not untap Fain. Counter, artifact and creature inventories compete.
+- PC-D249 Inkshield prevents combat damage to controller and produces flying Inklings equal to damage prevented; twenty prevented damage yields twenty 2/1 bodies, forty potential later combat power. No immediate attack permission. Ghostly Prison and Windborn Muse may reduce incoming damage and therefore Inkshield output.
+- PC-D250 Recovery: Debtors' Knell scheduled creature restoration, Incarnation Technique self-mill and restoration with optional demonstrate external benefit, Together Forever protection. Breena absence leaves Felisa/Fain counter conversion and political mana/draw engines. No verified unlimited loop.
+
+## PC-001.094 Quantum Quandrix
+Fixture blob e6b23d96709422332ab26d1273f6e5d3e228ed51.
+- PC-D251 Adrix and Nev doubles token creation via replacement, not triggered ability. Rampaging Baloths landfall creates two Beasts per event; Hornet Queen creates eight Insects. Master Biomancer modifies entering creatures with counters, not token count.
+- PC-D252 Esix replaces first token creation during own turn with copies of another creature. With Adrix and Nev, two-token event can yield four copies; replacement ordering and first-event restriction matter. Rite of Replication kicked on Adrix creates ten legendary copies but legend rule limits retained objects; do not treat as ten persistent doublers.
+- PC-D253 Reef Worm death chain produces Fish, Whale, Kraken with increasing power. Adrix doubles each token creation: one Worm death yields two Fish, their deaths four Whales, then eight Krakens, assuming doubler survives. No unrestricted sacrifice outlet established.
+- PC-D254 Paradox Zone scheduled end-step growth: doubles growth counters then creates Fractal with that many +1/+1 counters. Adrix doubles bodies, not growth counters. Geometric Nexus converts spell MV to charge counters then consumes them for Fractal production; mana and tap gate.
+- PC-D255 Maintenance: Curiosity Crafter turns token combat damage into cards, Shamanic Revelation and Return of the Wildspeaker replenish hand, Zimone and land ramp sustain landfall. Perplexing Test can preserve tokens or nontokens depending on mode, but tokens returned to hand cease to exist. Ruxa supports abilityless creatures; token copies with abilities do not qualify. No verified unlimited loop.
+
+## PC-001.095 Witherbloom Witchcraft
+Fixture blob 0933c081351f56eea1f1e73970685f59c246e49e.
+- PC-D256 Willowdusk converts greater of life gained or lost this turn into counters on another creature, sorcery timing and tap plus one mana. Greed pays two life and one black for draw, Pristine Talisman produces mana and life, lifelink supplies fuel. Life totals and cumulative turn measurements distinct.
+- PC-D257 Alhammarret's Archive doubles life gain and most draws outside first draw in draw step; Sanguine Bond, Defiant Bloodlord and Dina convert gain into loss with distinct magnitude/target rules. Ten life gained after replacement yields ten loss via Bond and one to each opponent via Dina per event. Exquisite Blood absent.
+- PC-D258 Gyome creates Food at end step based on nontoken creature entries; Food can be spent for life or Gyome's protection ability, competing for inventory. Trudge Garden converts life gain into 4/4 Fungus Beast for two mana; Pest deaths replenish life but do not automatically replenish mana.
+- PC-D259 Yedora converts dying nontoken creatures into face-down Forest lands; ordinary land tapping does not restore creature status. No verified stock repeatable animation/sacrifice closure. High Market tap gate. Moldervine Reclamation and Blight Mound provide death-based draw/life and Pest replacement with nontoken restriction on Mound.
+- PC-D260 Recovery: Veinwitch Coven converts life gain into creature-card return for black mana; Revival Experiment restores distinct permanent types with life payment; Pulse of Murasa returns creature/land and gains life. Ezzaroot Channeler discounts creature spells based on life gained; Marshland Bloodcaster substitutes life payment for mana on next spell, with tap gate. Willowdusk absence leaves life-drain and Food engines. No verified unlimited loop.
+
+## Deferred validation
+All traces manual; verify Oracle, timing, stock provenance and alternate commander configurations. No verified unlimited loop is not proof of absence. Maintenance dimensions recorded prospectively; historical backfill deferred until initial corpus complete.
