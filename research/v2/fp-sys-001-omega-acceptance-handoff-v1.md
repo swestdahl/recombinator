@@ -1,0 +1,25 @@
+# FP-SYS-001 OMEGA — independent acceptance and handoff v1
+
+Pinned Fingerprint baseline 4fa09e71113e99f7697b04fb82cf3d7b315f2a8f; campaign HEAD 90f2843. Executable checkpoint cd0995995fc806104545924b37cede97a99570fb; coverage checkpoint c1ee526c9a362d585a5d90a174aab5ca927c93c4. Source review only; no independent production execution or archive authentication. Preserve campaign branch. Reported 385 data-independent and 386 corpus-enabled passes, 18 verified files, identity 16276 entries zero unresolved. Acceptance provisional, not merge authorization.
+
+## Reconciled observations
+OA-001 caller revision not authenticated; OA-002 pair budget excludes candidate retrieval cost; OA-003 capped direct parity cannot establish uncapped parity; OA-004 explicit rejection regression absent. W01.
+OA-005 regex recognition; OA-006 negative control manually constructed rather than parsed; OA-007 materialized route unchanged; OA-008 printed type line eligibility; OA-009 227 candidates per basic not precision audited. W02.
+OA-010 instruction-level uncertainty localization research: 308 of 318 retrieved pairs touch fallback unknown in 20-card synthetic cohort; not corpus prevalence. W02/W07.
+OA-011 sacrifice commitment scripted; OA-012 occurrence identity local; OA-016 ordinary per-creature listener contrast missing. W05.
+OA-013 catalogue _ev flattens object_type, subtype, mv, basic, named; synergy._tutor reads nested object and infers from text. Source-confirmed contract mismatch, behavioral extent unmeasured. W03.
+OA-014 subtype substring matching; OA-015 effective library characteristics including changeling not established. W03/W04.
+OA-017 committed acceptance summary is attestation, not independent replay. W01.
+OA-018 extraction, evaluator and retrieval separately interpret tutor predicates; consolidate narrow adapter before expansion. W02/W03.
+OA-019 mana-value restriction skipped when destination cmc absent; source-confirmed control flow, fixture and prevalence pending. W03.
+These are not 19 proven production bugs. Reconcile with original GAP IDs; do not duplicate work.
+
+## Codex next campaign: TUT-001
+Start isolated branch from pinned Omega HEAD, verify actual SHA and clean status, restore verified archive separately if available. Reuse existing ledger, parity_metrics, parser, catalogue and facet context. No merge, deployment, branch protection changes, archive commits or frozen research edits.
+1. Reproduce actual parser -> catalogue -> evaluator -> retrieval discrepancies before changes. Record exact spans, raw/flattened predicates, fallback, outcomes and expected eligibility. Separate exact-name projection, subtype retrieval and mana-value semantics. Include Rampant Growth/Wastes and Guildless Commons; Cultivate/Snow-Covered Forest and Breeding Pool; Goblin Matron/Goblin Guide, Elvish Mystic and Universal Automaton; Demon's Herald/Prince of Thralls and another Demon; Trinket Mage/Sol Ring vs Arcane Signet; Tribute Mage inverse; Trophy Mage/Commander's Sphere vs Arcane Signet; Expedition Map generic role. Verify Oracle identities and text against archive, note snapshot limitations. Synthetic missing cmc, substring, conflicting text/structured evidence, truncated qualifiers and unknown characteristics. Do not treat tutor access as full activation legality.
+2. Measure all 227 newly retrieved candidates per Forest/Mountain and other basics, including Wastes/snow basics, using bounded batches (ledger cap 32) or separately bounded streaming harness. Report candidate counts, emitted family and validity, independent eligibility labels, false positives, unknowns, no output, timing. Direct reference uncapped separate from serving parity. Do not claim corpus recall from selected fixtures.
+3. Implement smallest shared predicate adapter preserving structured fields and provenance; explicit fallback and unknown/conflict handling. No wholesale parser rewrite. Fix one reproduced contract defect first; expand subtype retrieval only after precision controls pass. Compare materialized policy separately; do not rebuild full graph. Changeling and alternate characteristics either correctly supported with existing context or explicit unresolved; never silently negative.
+4. Run dataset-independent wrapper and corpus tests if archive verified, identity check separately, replay artifacts, document before/after and remaining gaps. Preserve original Omega results. Record exact executable revision, dataset hash, dirty status, commands and logs.
+5. If time remains, add ordinary per-creature listener contrast (8 triggers both groupings with Panharmonicon, zero with Orb) and design reusable bounded transition interface. No claim of generic executor from scripted witnesses. Next engine benchmark AAA Recycling Unit, negative Cormela restricted mana; separate work package.
+
+Deliver report, machine-readable fixtures and comparisons, reviewable commits and draft PR if appropriate. Stop at coherent validated checkpoint. No implementation performed by this audit.
