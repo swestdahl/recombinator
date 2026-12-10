@@ -1,0 +1,873 @@
+{
+  "schema": "pc-001-phase2-engine-supplement/1",
+  "date": "2026-12-10",
+  "stock_ref": "0b2f01a7c0f330a657ee1977c857fd77f1c5f60e",
+  "frozen_phase_i_blob": "a290cff5c29fe8306af9bdb4ad6915f5e120b8c4",
+  "fingerprint_fixture_ref": "d0dc131df318779aab5ed711ff1b4a891ac43297",
+  "historical_batches": [
+    {
+      "batch": 24,
+      "path": "research/v2/pc-001-continuation-024-025.md",
+      "blob": "fcbdf17168780e567b34bafa2e5cf2a7120836b6",
+      "findings": [
+        "PC-D151",
+        "PC-D152",
+        "PC-D153",
+        "PC-D154",
+        "PC-D155",
+        "PC-D156",
+        "PC-D157",
+        "PC-D158",
+        "PC-D159",
+        "PC-D160",
+        "PC-D161",
+        "PC-D162",
+        "PC-D163",
+        "PC-D164",
+        "PC-D165",
+        "PC-D166",
+        "PC-D167"
+      ]
+    },
+    {
+      "batch": 25,
+      "path": "research/v2/pc-001-continuation-024-025.md",
+      "blob": "fcbdf17168780e567b34bafa2e5cf2a7120836b6",
+      "findings": [
+        "PC-D168",
+        "PC-D169",
+        "PC-D170",
+        "PC-D171",
+        "PC-D172",
+        "PC-D173",
+        "PC-D174",
+        "PC-D175",
+        "PC-D176",
+        "PC-D177",
+        "PC-D178",
+        "PC-D179",
+        "PC-D180",
+        "PC-D181",
+        "PC-D182",
+        "PC-D183",
+        "PC-D184",
+        "PC-D185",
+        "PC-D186"
+      ]
+    }
+  ],
+  "deck_count": 8,
+  "deck_ids": [
+    "PC-001.075",
+    "PC-001.076",
+    "PC-001.077",
+    "PC-001.078",
+    "PC-001.079",
+    "PC-001.080",
+    "PC-001.081",
+    "PC-001.082"
+  ],
+  "findings_count": 79,
+  "new_findings_count": 43,
+  "evidence_by_deck": {
+    "PC-001.075": {
+      "audit": "research/v2/pc-001-phase2-eldrazi-unbound-audit-v1.md",
+      "audit_sha256": "eb8d106b3abfe749bc53f63be6f904d2a18a61173c21efd5ab1a9629f284d9fb",
+      "fixture_path": "fixtures/precon_decks/eldrazi-unbound.json",
+      "fixture_blob": "d73bd1d8e2072ac2e991f9b80e1a5c3e6d0928f1",
+      "publisher_cards": 100,
+      "mtgjson": {
+        "url": "https://mtgjson.com/api/v5/decks/EldraziUnbound_CMM.json",
+        "sha256": "c57581aa1eaa96e11a274d5e04f9ca0222990b333b8418354e38a12a0bad63cf",
+        "date": "2026-12-09",
+        "version": "5.3.0+20261209"
+      }
+    },
+    "PC-001.076": {
+      "audit": "research/v2/pc-001-phase2-enduring-enchantments-audit-v1.md",
+      "audit_sha256": "f17e303d91ce86a62b8dd4c481effcb77ad6942e4f1ace5ba181b5a1009fbe01",
+      "fixture_path": "fixtures/precon_decks/enduring-enchantments.json",
+      "fixture_blob": "4cd4f310481763dd5d2ef7551a18ed8384cf5222",
+      "publisher_cards": 100,
+      "mtgjson": {
+        "url": "https://mtgjson.com/api/v5/decks/EnduringEnchantments_CMM.json",
+        "sha256": "332063e6f8ba52aa9b44a6e404cf933f39e29ab49ac45be288234287fc4617b3",
+        "date": "2026-12-09",
+        "version": "5.3.0+20261209"
+      }
+    },
+    "PC-001.077": {
+      "audit": "research/v2/pc-001-phase2-planeswalker-party-audit-v1.md",
+      "audit_sha256": "3f526a479df1f1d155382dfb09cbc03f05539cae85e524d421b937a418d1500e",
+      "fixture_path": "fixtures/precon_decks/planeswalker-party.json",
+      "fixture_blob": "66b2ff45270f8b34d318645454a24ea2d55fe5d0",
+      "publisher_cards": 100,
+      "mtgjson": {
+        "url": "https://mtgjson.com/api/v5/decks/PlaneswalkerParty_CMM.json",
+        "sha256": "6593db88cbeb9c86bbff657a2431c87879810609657e73d91a4ceda5a8607acd",
+        "date": "2026-12-09",
+        "version": "5.3.0+20261209"
+      }
+    },
+    "PC-001.078": {
+      "audit": "research/v2/pc-001-phase2-sliver-swarm-audit-v1.md",
+      "audit_sha256": "b67e64f9bfb9083a8ef0470ab9b5b89e49dcba64227d589fd4ac96fc4dafba4c",
+      "fixture_path": "fixtures/precon_decks/sliver-swarm.json",
+      "fixture_blob": "a5d156f30f061fa243a7f127a48b9025908f51a6",
+      "publisher_cards": 100,
+      "mtgjson": {
+        "url": "https://mtgjson.com/api/v5/decks/SliverSwarm_CMM.json",
+        "sha256": "5a41677255d2e6cee19cfdbcce3a2e4999d6b0001ab3491dcaeea0ba9a3792fb",
+        "date": "2026-12-09",
+        "version": "5.3.0+20261209"
+      }
+    },
+    "PC-001.079": {
+      "audit": "research/v2/pc-001-phase2-obscura-operation-audit-v1.md",
+      "audit_sha256": "9266676721c532618033b4ceea63883b5f38ee356592886a1175be9f67ef69df",
+      "fixture_path": "fixtures/precon_decks/obscura-operation.json",
+      "fixture_blob": "72af412caea4b7c166f3af703e33ae4c47690d3c",
+      "publisher_cards": 100,
+      "publisher_decklists": {
+        "url": "https://magic.wizards.com/en/news/feature/streets-of-new-capenna-commander-decklists",
+        "html_sha256": "dfabf42760249491975d858b36dece78658e860cae9654d24385af08c9582d72"
+      },
+      "mtgjson": {
+        "url": "https://mtgjson.com/api/v5/decks/ObscuraOperation_NCC.json",
+        "sha256": "6040924bd16a8628e5adc5afdcbb0ce4ad4cc7b7c1564deff7012c32cfcd54ba",
+        "date": "2026-12-09",
+        "version": "5.3.0+20261209"
+      }
+    },
+    "PC-001.080": {
+      "audit": "research/v2/pc-001-phase2-maestros-massacre-audit-v1.md",
+      "audit_sha256": "567373207bbe7aef323f4245b87c85445b3ea0a768fccaab411a5cc5e983c1c4",
+      "fixture_path": "fixtures/precon_decks/maestros-massacre.json",
+      "fixture_blob": "d8569e711cb98b69adde3c9f6a0f712321ccb711",
+      "publisher_cards": 100,
+      "publisher_decklists": {
+        "url": "https://magic.wizards.com/en/news/feature/streets-of-new-capenna-commander-decklists",
+        "html_sha256": "dfabf42760249491975d858b36dece78658e860cae9654d24385af08c9582d72"
+      },
+      "mtgjson": {
+        "url": "https://mtgjson.com/api/v5/decks/MaestrosMassacre_NCC.json",
+        "sha256": "e04c8ca4c89a02253224630002eb4fc64ce92aa5428c9608740b690297a25327",
+        "date": "2026-12-09",
+        "version": "5.3.0+20261209"
+      }
+    },
+    "PC-001.081": {
+      "audit": "research/v2/pc-001-phase2-riveteers-rampage-audit-v1.md",
+      "audit_sha256": "19e5bda5b1b0a46334e13d274d97213c2b01ba41f93ec1e8459299976cbc31d3",
+      "fixture_path": "fixtures/precon_decks/riveteers-rampage.json",
+      "fixture_blob": "a4fa0c4e56e953c8985d688dca10229b37e0b404",
+      "publisher_cards": 100,
+      "publisher_decklists": {
+        "url": "https://magic.wizards.com/en/news/feature/streets-of-new-capenna-commander-decklists",
+        "html_sha256": "dfabf42760249491975d858b36dece78658e860cae9654d24385af08c9582d72",
+        "widget_title": "Riveteer Rampage"
+      },
+      "mtgjson": {
+        "url": "https://mtgjson.com/api/v5/decks/RiveteersRampage_NCC.json",
+        "sha256": "d5259367e8a5ce15a410c38bfe677fce8f5473e63e022dd8bcfbd6fb15e2c2e6",
+        "date": "2026-12-10",
+        "version": "5.3.0+20261210"
+      }
+    },
+    "PC-001.082": {
+      "audit": "research/v2/pc-001-phase2-cabaretti-cacophony-audit-v1.md",
+      "audit_sha256": "b5481b8f6636320f1f7c59f0f8b304a2d4b4e1a5a49bd5bf70582b706496ac45",
+      "fixture_path": "fixtures/precon_decks/cabaretti-cacophony.json",
+      "fixture_blob": "8f101d204b1d2e0b3dddbf54f8c143cd66203358",
+      "publisher_cards": 100,
+      "publisher_decklists": {
+        "url": "https://magic.wizards.com/en/news/feature/streets-of-new-capenna-commander-decklists",
+        "html_sha256": "dfabf42760249491975d858b36dece78658e860cae9654d24385af08c9582d72",
+        "widget_title": "Cabaretti Cacophony"
+      },
+      "mtgjson": {
+        "url": "https://mtgjson.com/api/v5/decks/CabarettiCacophony_NCC.json",
+        "sha256": "38eb97a678a4853d6ca01971bff3adbcc8c042ac19408bb89812c44be08fb08b",
+        "date": "2026-12-10",
+        "version": "5.3.0+20261210"
+      }
+    }
+  },
+  "sources": {
+    "publisher_decklists": {
+      "url": "https://magic.wizards.com/en/news/announcements/commander-masters-commander-decklists",
+      "html_sha256": "081b31e26ff65123b36b988653cdd4920996002477c7146c5851c4b4a45b4772"
+    },
+    "publisher_release_notes": "https://magic.wizards.com/en/news/feature/commander-masters-release-notes",
+    "rules": {
+      "url": "https://media.wizards.com/2026/downloads/MagicCompRules%2020261106.txt",
+      "effective_date": "2026-11-06",
+      "sha256": "524f5195a1e5f54bb13c735edf399ac717a4458e2713f398d1a3e6877186b829"
+    },
+    "streets_of_new_capenna_release_notes": "https://magic.wizards.com/en/news/feature/streets-new-capenna-release-notes-2022-04-20",
+    "november_mana_ability_update": "https://magic.wizards.com/en/news/feature/magic-rules-blog-mana-abilities"
+  },
+  "findings": [
+    {
+      "id": "PC-D151",
+      "deck_id": "PC-001.075",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Monolith keeps hand cast and mana value; two cascades; Archaic copies one; timing and further costs remain.",
+      "report": "research/v2/pc-001-phase2-eldrazi-unbound-audit-v1.md"
+    },
+    {
+      "id": "PC-D152",
+      "deck_id": "PC-001.075",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Counter placement is per event, free X without X in alternative cost is zero, and manifest does not cast. Omarthis counts all counters on death.",
+      "report": "research/v2/pc-001-phase2-eldrazi-unbound-audit-v1.md"
+    },
+    {
+      "id": "PC-D153",
+      "deck_id": "PC-001.075",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Zhulodok with Kaldra and Fireshrieker can connect for 24 commander damage before Monument. Nine equip mana from unattached state.",
+      "report": "research/v2/pc-001-phase2-eldrazi-unbound-audit-v1.md"
+    },
+    {
+      "id": "PC-D154",
+      "deck_id": "PC-001.076",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Anikthea exceptions are copiable. Ondu has one use per turn; Bretagard has one copy per distinct selected token name.",
+      "report": "research/v2/pc-001-phase2-enduring-enchantments-audit-v1.md"
+    },
+    {
+      "id": "PC-D155",
+      "deck_id": "PC-001.076",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_reachable_state",
+      "summary": "One Doomwake token plus two chapter III Bretagard triggers and unused Ondu yields 2+3+4 suppression triggers from three new Doomwakes.",
+      "report": "research/v2/pc-001-phase2-enduring-enchantments-audit-v1.md"
+    },
+    {
+      "id": "PC-D156",
+      "deck_id": "PC-001.076",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Starfield can recur original Binding over successive turns. Anikthea exiles the card and consumes the recurring source.",
+      "report": "research/v2/pc-001-phase2-enduring-enchantments-audit-v1.md"
+    },
+    {
+      "id": "PC-D157",
+      "deck_id": "PC-001.076",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Abundance replaces draws, Boon scales with counters, and Weaver produces one color per tap without a stock refresh in the traced state.",
+      "report": "research/v2/pc-001-phase2-enduring-enchantments-audit-v1.md"
+    },
+    {
+      "id": "PC-D676",
+      "deck_id": "PC-001.075",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Mystic Forge top casts lack both hand-only permissions; tap and life can clear one top blocker.",
+      "report": "research/v2/pc-001-phase2-eldrazi-unbound-audit-v1.md"
+    },
+    {
+      "id": "PC-D677",
+      "deck_id": "PC-001.075",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Ugin’s Mastery turns a manifested untapped Dynamo face-up on the attack trigger, supplying three mana without casting.",
+      "report": "research/v2/pc-001-phase2-eldrazi-unbound-audit-v1.md"
+    },
+    {
+      "id": "PC-D678",
+      "deck_id": "PC-001.075",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Geode Golem can recover the commander after damage. Tax remains, command-zone Zhulodok lacks hand cascade, and Omarthis has X=0.",
+      "report": "research/v2/pc-001-phase2-eldrazi-unbound-audit-v1.md"
+    },
+    {
+      "id": "PC-D679",
+      "deck_id": "PC-001.075",
+      "relationship": "new",
+      "status": "bounded_candidate",
+      "summary": "Rise plus Mirrorpool yields two extra turns on two legal resolutions; no recovery of exiled Rise was established.",
+      "report": "research/v2/pc-001-phase2-eldrazi-unbound-audit-v1.md"
+    },
+    {
+      "id": "PC-D680",
+      "deck_id": "PC-001.075",
+      "relationship": "new",
+      "status": "bounded_candidate",
+      "summary": "Triniform encore can make nine Golems against three opponents. Colossus recursion spends two artifacts and lacks a stock state-reset bridge in the tested line.",
+      "report": "research/v2/pc-001-phase2-eldrazi-unbound-audit-v1.md"
+    },
+    {
+      "id": "PC-D681",
+      "deck_id": "PC-001.075",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "It That Betrays consumes actual sacrifice events, including from annihilator and All Is Dust. Bane exiles instead.",
+      "report": "research/v2/pc-001-phase2-eldrazi-unbound-audit-v1.md"
+    },
+    {
+      "id": "PC-D682",
+      "deck_id": "PC-001.076",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Harpy mills before Anikthea attacks and may supply the attack trigger a newly legal non-Aura target.",
+      "report": "research/v2/pc-001-phase2-enduring-enchantments-audit-v1.md"
+    },
+    {
+      "id": "PC-D683",
+      "deck_id": "PC-001.076",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Love Song read ahead at III can give Narci three drain per opponent, three life gained, and one draw from a subsequent Saga sacrifice.",
+      "report": "research/v2/pc-001-phase2-enduring-enchantments-audit-v1.md"
+    },
+    {
+      "id": "PC-D684",
+      "deck_id": "PC-001.076",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Starfield can cause Heliod’s zero-mana-value Cleric token to die despite a pending Boon trigger; an existing positive toughness boost preserves it.",
+      "report": "research/v2/pc-001-phase2-enduring-enchantments-audit-v1.md"
+    },
+    {
+      "id": "PC-D685",
+      "deck_id": "PC-001.076",
+      "relationship": "new",
+      "status": "bounded_candidate",
+      "summary": "Composer with Eidolon can chain tapped hand deployments at threshold, limited by enchantment creatures and available library or hand.",
+      "report": "research/v2/pc-001-phase2-enduring-enchantments-audit-v1.md"
+    },
+    {
+      "id": "PC-D686",
+      "deck_id": "PC-001.076",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Grasp or Cast Out sacrificed for Narci releases the exiled objects. Cacophony copies and returns lack the cast gate.",
+      "report": "research/v2/pc-001-phase2-enduring-enchantments-audit-v1.md"
+    },
+    {
+      "id": "PC-D687",
+      "deck_id": "PC-001.076",
+      "relationship": "new",
+      "status": "bounded_candidate",
+      "summary": "Heliod, Composer and Nessian produce entry and land throughput, but tapped deployment and Weaver readiness prevent the proposed same-turn refund.",
+      "report": "research/v2/pc-001-phase2-enduring-enchantments-audit-v1.md"
+    },
+    {
+      "id": "PC-D158",
+      "deck_id": "PC-001.077",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Oath plus a resolved Chain Veil activation gives three activations per walker. Chandra supplies mana; Shaku untaps only itself.",
+      "report": "research/v2/pc-001-phase2-planeswalker-party-audit-v1.md"
+    },
+    {
+      "id": "PC-D159",
+      "deck_id": "PC-001.077",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Leori and Reverberation copy legal loyalty activations without repeating loyalty payments or using more activation slots.",
+      "report": "research/v2/pc-001-phase2-planeswalker-party-audit-v1.md"
+    },
+    {
+      "id": "PC-D160",
+      "deck_id": "PC-001.077",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Original Chandra +2, Leori copy and two Reverberation copies give four persistent emblems per opponent.",
+      "report": "research/v2/pc-001-phase2-planeswalker-party-audit-v1.md"
+    },
+    {
+      "id": "PC-D161",
+      "deck_id": "PC-001.077",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_reachable_state",
+      "summary": "With eight walkers, Guff surviving −3, and Leori, Phoenix and Reverberation all primed, up to five resolutions each draw and damage for eight.",
+      "report": "research/v2/pc-001-phase2-planeswalker-party-audit-v1.md"
+    },
+    {
+      "id": "PC-D162",
+      "deck_id": "PC-001.077",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Narset accesses noncreature casts on attack; Sarkhan can convert six ready walkers to 24 flying damage, trading away their planeswalker type that turn.",
+      "report": "research/v2/pc-001-phase2-planeswalker-party-audit-v1.md"
+    },
+    {
+      "id": "PC-D163",
+      "deck_id": "PC-001.078",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Gemhide and Manaweft share one tap per ready body. Hatchery charges the printed replicate cost; Horn changes aggregate generic payment once.",
+      "report": "research/v2/pc-001-phase2-sliver-swarm-audit-v1.md"
+    },
+    {
+      "id": "PC-D164",
+      "deck_id": "PC-001.078",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_reachable_state",
+      "summary": "Encore Lavabelly for three generic with three opponents yields three simultaneous tokens and nine grants firing.",
+      "report": "research/v2/pc-001-phase2-sliver-swarm-audit-v1.md"
+    },
+    {
+      "id": "PC-D165",
+      "deck_id": "PC-001.078",
+      "relationship": "phase_i_review",
+      "status": "resolved_printed_power",
+      "summary": "Gravemother is 6/6. Megantic, Bonesplitter and Sinew raise it to 12, and Bonescythe gives up to 24 connecting commander damage.",
+      "report": "research/v2/pc-001-phase2-sliver-swarm-audit-v1.md"
+    },
+    {
+      "id": "PC-D166",
+      "deck_id": "PC-001.078",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Crystalline blocks friendly targeted protection and pump; Harmonic triggers must choose a legal artifact/enchantment, even yours if necessary.",
+      "report": "research/v2/pc-001-phase2-sliver-swarm-audit-v1.md"
+    },
+    {
+      "id": "PC-D167",
+      "deck_id": "PC-001.078",
+      "relationship": "phase_i_review",
+      "status": "closed_in_stock_under_stated_conditions",
+      "summary": "Hibernation bounce/recast closes via two Lavabelly sources, one Lavabelly plus Syphon, or one Lavabelly plus a Hatchery replicate entry.",
+      "report": "research/v2/pc-001-phase2-sliver-swarm-audit-v1.md"
+    },
+    {
+      "id": "PC-D688",
+      "deck_id": "PC-001.077",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Gatewatch Beacon counters are consumable transfers. Proliferate replenishes Beacon only while it has the relevant counter; Chandra can accidentally spend the last one.",
+      "report": "research/v2/pc-001-phase2-planeswalker-party-audit-v1.md"
+    },
+    {
+      "id": "PC-D689",
+      "deck_id": "PC-001.077",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Vronos end-step phase-out can be sequenced after same-controller Guff and Chandra triggers; blink resets loyalty and loses tokens.",
+      "report": "research/v2/pc-001-phase2-planeswalker-party-audit-v1.md"
+    },
+    {
+      "id": "PC-D690",
+      "deck_id": "PC-001.077",
+      "relationship": "new",
+      "status": "bounded_candidate",
+      "summary": "Chandra pays for Veil and generates eight further red with four walkers and Oath, but Shaku and Saheeli yield no repeatable stock Veil refresh.",
+      "report": "research/v2/pc-001-phase2-planeswalker-party-audit-v1.md"
+    },
+    {
+      "id": "PC-D691",
+      "deck_id": "PC-001.077",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Silent Arbiter protects against wide attacks but blocks the joint Leori/Phoenix combat setup and wide animated-walker payoffs.",
+      "report": "research/v2/pc-001-phase2-planeswalker-party-audit-v1.md"
+    },
+    {
+      "id": "PC-D692",
+      "deck_id": "PC-001.077",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Narset Parter limits opponents’ compensating draws from Jace Beleren and Teyo; your own draws are unaffected.",
+      "report": "research/v2/pc-001-phase2-planeswalker-party-audit-v1.md"
+    },
+    {
+      "id": "PC-D693",
+      "deck_id": "PC-001.078",
+      "relationship": "new",
+      "status": "resource_closed_manual_trace",
+      "summary": "A hasty one-pip Sliver, Hibernation, Gemhide/Manaweft and two Lavabelly grant sources recycle exact colored mana and two life per loop.",
+      "report": "research/v2/pc-001-phase2-sliver-swarm-audit-v1.md"
+    },
+    {
+      "id": "PC-D694",
+      "deck_id": "PC-001.078",
+      "relationship": "new",
+      "status": "resource_closed_manual_trace",
+      "summary": "Syphon adds lifelink to the one damage event; with one Lavabelly this provides the second life if damage is dealt.",
+      "report": "research/v2/pc-001-phase2-sliver-swarm-audit-v1.md"
+    },
+    {
+      "id": "PC-D695",
+      "deck_id": "PC-001.078",
+      "relationship": "new",
+      "status": "resource_closed_manual_trace",
+      "summary": "Hatchery plus one additional colored seed creates a second hasty entrant with one Lavabelly. Tap the new token to restore the seed; retain the ready nontoken body.",
+      "report": "research/v2/pc-001-phase2-sliver-swarm-audit-v1.md"
+    },
+    {
+      "id": "PC-D696",
+      "deck_id": "PC-001.078",
+      "relationship": "new",
+      "status": "rejected_or_degraded_candidates",
+      "summary": "One grant without lifelink/replicate loses life; lone two-mana bodies run short; no haste blocks repeat tap; bouncing tokens spends them; Banner can impose a finite mandatory draw clock.",
+      "report": "research/v2/pc-001-phase2-sliver-swarm-audit-v1.md"
+    },
+    {
+      "id": "PC-D697",
+      "deck_id": "PC-001.078",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Rukarumel choosing Sliver expands Gravemother encore to stock non-Sliver creature cards such as Titan of Littjara while both grants hold.",
+      "report": "research/v2/pc-001-phase2-sliver-swarm-audit-v1.md"
+    },
+    {
+      "id": "PC-D698",
+      "deck_id": "PC-001.078",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Constricting exile is anchored to the entrant, so bounce and sacrifice for value free its prisoner. Harmonic can demand destruction of your own fuel engines.",
+      "report": "research/v2/pc-001-phase2-sliver-swarm-audit-v1.md"
+    },
+    {
+      "id": "PC-D168",
+      "deck_id": "PC-001.079",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Kamiz checks relative power after connive at resolution. Inkfathom Witch changes base power after blocker decisions without revisiting selection.",
+      "report": "research/v2/pc-001-phase2-obscura-operation-audit-v1.md"
+    },
+    {
+      "id": "PC-D169",
+      "deck_id": "PC-001.079",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Tivit plus a paid Resonator copy can give ten artifacts in four-player play; vote mix is not fixed. Time Sieve is absent.",
+      "report": "research/v2/pc-001-phase2-obscura-operation-audit-v1.md"
+    },
+    {
+      "id": "PC-D170",
+      "deck_id": "PC-001.079",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_reachable_state",
+      "summary": "Three-power double strike with Quietus Spike and two clean hits sends a player from 40 to 7, of which six is combat damage.",
+      "report": "research/v2/pc-001-phase2-obscura-operation-audit-v1.md"
+    },
+    {
+      "id": "PC-D171",
+      "deck_id": "PC-001.079",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Oskar casts or Converter stores a discarded card depending on ordering and choice. Sun Titan reuses cheap permanents independently.",
+      "report": "research/v2/pc-001-phase2-obscura-operation-audit-v1.md"
+    },
+    {
+      "id": "PC-D172",
+      "deck_id": "PC-001.080",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Anhelo, Double Vision and Staff give five resolutions from one eligible paid cast. Damnable Pact X=8 can deal 40 life loss through five resolutions.",
+      "report": "research/v2/pc-001-phase2-maestros-massacre-audit-v1.md"
+    },
+    {
+      "id": "PC-D173",
+      "deck_id": "PC-001.080",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_reachable_state",
+      "summary": "Five Frantic Searches using three one-mana lands yield 15 available/floating at the end or +12 over the initial availability, without spell or activation restoration.",
+      "report": "research/v2/pc-001-phase2-maestros-massacre-audit-v1.md"
+    },
+    {
+      "id": "PC-D174",
+      "deck_id": "PC-001.080",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Determined Iteration copies a Vat token without copying its delayed exile instruction. Iteration still schedules sacrifice of its own token.",
+      "report": "research/v2/pc-001-phase2-maestros-massacre-audit-v1.md"
+    },
+    {
+      "id": "PC-D175",
+      "deck_id": "PC-001.080",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Puppeteer Clique persists once in this stock state. Further sacrifices need another body or counter reset.",
+      "report": "research/v2/pc-001-phase2-maestros-massacre-audit-v1.md"
+    },
+    {
+      "id": "PC-D176",
+      "deck_id": "PC-001.080",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Parnesse invitations are optional and the selected opponent controls any copy they make.",
+      "report": "research/v2/pc-001-phase2-maestros-massacre-audit-v1.md"
+    },
+    {
+      "id": "PC-D699",
+      "deck_id": "PC-001.079",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Identity Thief copying Tivit after Kamiz selection can double-connect and trigger a third vote when original Tivit returns at end step.",
+      "report": "research/v2/pc-001-phase2-obscura-operation-audit-v1.md"
+    },
+    {
+      "id": "PC-D700",
+      "deck_id": "PC-001.079",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Stolen Identity produces an actual Tivit entry; Facetaker copy changes do not enter and force a legend choice before combat.",
+      "report": "research/v2/pc-001-phase2-obscura-operation-audit-v1.md"
+    },
+    {
+      "id": "PC-D701",
+      "deck_id": "PC-001.079",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Ninjutsu leverages Kamiz evasion but does not inherit equipment, cipher links or earlier double strike.",
+      "report": "research/v2/pc-001-phase2-obscura-operation-audit-v1.md"
+    },
+    {
+      "id": "PC-D702",
+      "deck_id": "PC-001.079",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Whirler Rogue can turn newly created artifacts into evasion, at the cost of exhausting any tapped Treasures that would otherwise pay mana.",
+      "report": "research/v2/pc-001-phase2-obscura-operation-audit-v1.md"
+    },
+    {
+      "id": "PC-D703",
+      "deck_id": "PC-001.079",
+      "relationship": "new",
+      "status": "bounded_candidate",
+      "summary": "Paid Resonator copies and cipher hits multiply artifacts or recoveries, but no same-turn resource closure was established.",
+      "report": "research/v2/pc-001-phase2-obscura-operation-audit-v1.md"
+    },
+    {
+      "id": "PC-D704",
+      "deck_id": "PC-001.080",
+      "relationship": "new",
+      "status": "bounded_candidate",
+      "summary": "Cormela and deeply discounted Judgment can recycle spell and hasty body, but each iteration consumes an unrestricted mana for Cormela activation.",
+      "report": "research/v2/pc-001-phase2-maestros-massacre-audit-v1.md"
+    },
+    {
+      "id": "PC-D705",
+      "deck_id": "PC-001.080",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Flawless Forgery can carry two casualty instances with distinct sacrifices; exiling the same target early can strand remaining copies.",
+      "report": "research/v2/pc-001-phase2-maestros-massacre-audit-v1.md"
+    },
+    {
+      "id": "PC-D706",
+      "deck_id": "PC-001.080",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Mimic Vat imprint can preempt Clique persist; returning Clique first prevents imprinting the old death object.",
+      "report": "research/v2/pc-001-phase2-maestros-massacre-audit-v1.md"
+    },
+    {
+      "id": "PC-D707",
+      "deck_id": "PC-001.080",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Body Count includes a creature sacrificed to pay casualty before resolution. That body cannot also remain as board fuel.",
+      "report": "research/v2/pc-001-phase2-maestros-massacre-audit-v1.md"
+    },
+    {
+      "id": "PC-D708",
+      "deck_id": "PC-001.080",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Cryptic Pursuit feeds manifest fodder from hand casts; Kess graveyard casts and spell copies are outside its cast-from-hand trigger.",
+      "report": "research/v2/pc-001-phase2-maestros-massacre-audit-v1.md"
+    },
+    {
+      "id": "PC-D177",
+      "deck_id": "PC-001.081",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Henzie counts command-zone casts of the designated commander. Sabertooth preserves a blitzed card in hand and forfeits its death draw.",
+      "report": "research/v2/pc-001-phase2-riveteers-rampage-audit-v1.md"
+    },
+    {
+      "id": "PC-D178",
+      "deck_id": "PC-001.081",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_reachable_state",
+      "summary": "Woodfall Primus, Warstorm Surge and Stalking Vengeance produce 6+6+5+5=22 via two paid Leap sacrifices and one persist return.",
+      "report": "research/v2/pc-001-phase2-riveteers-rampage-audit-v1.md"
+    },
+    {
+      "id": "PC-D179",
+      "deck_id": "PC-001.081",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_reachable_state",
+      "summary": "Kresh can grow from 3 to 21 on separate deaths with powers 6, 5, 6 and 1, then convert that into commander damage.",
+      "report": "research/v2/pc-001-phase2-riveteers-rampage-audit-v1.md"
+    },
+    {
+      "id": "PC-D180",
+      "deck_id": "PC-001.081",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Avenger’s zero-power Plant entries can yield damage if later landfall raises power while Warstorm damage triggers remain pending.",
+      "report": "research/v2/pc-001-phase2-riveteers-rampage-audit-v1.md"
+    },
+    {
+      "id": "PC-D181",
+      "deck_id": "PC-001.081",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Bullies can give only nonlegendary creatures, recipients control the gifts and resulting triggers, and Leveler is absent.",
+      "report": "research/v2/pc-001-phase2-riveteers-rampage-audit-v1.md"
+    },
+    {
+      "id": "PC-D182",
+      "deck_id": "PC-001.082",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Kitt, Partnership and convoke share creature readiness. Vigilant attackers can be tapped for convoke without leaving combat.",
+      "report": "research/v2/pc-001-phase2-cabaretti-cacophony-audit-v1.md"
+    },
+    {
+      "id": "PC-D183",
+      "deck_id": "PC-001.082",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_reachable_state",
+      "summary": "At the six-land threshold two successive resolving landfalls make four total Scutes from one original, while a simultaneous pair makes three.",
+      "report": "research/v2/pc-001-phase2-cabaretti-cacophony-audit-v1.md"
+    },
+    {
+      "id": "PC-D184",
+      "deck_id": "PC-001.082",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Bess gains a counter per grouped entry event with a qualifying base-1/1 creature, not per creature in the group.",
+      "report": "research/v2/pc-001-phase2-cabaretti-cacophony-audit-v1.md"
+    },
+    {
+      "id": "PC-D185",
+      "deck_id": "PC-001.082",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_reachable_state",
+      "summary": "Fifteen 1/1 tokens plus Virtue, Ascension and Gahiji can attack three opponents for 45 each if all connect.",
+      "report": "research/v2/pc-001-phase2-cabaretti-cacophony-audit-v1.md"
+    },
+    {
+      "id": "PC-D186",
+      "deck_id": "PC-001.082",
+      "relationship": "phase_i_review",
+      "status": "confirmed_with_bounds",
+      "summary": "Only the nontoken Life of the Party distributes copies; the opponents control their creatures, choices and power scaling.",
+      "report": "research/v2/pc-001-phase2-cabaretti-cacophony-audit-v1.md"
+    },
+    {
+      "id": "PC-D709",
+      "deck_id": "PC-001.081",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Industrial Advancement can sacrifice a blitzed creature before its scheduled sacrifice to use its mana value for a search and still earn the death draw.",
+      "report": "research/v2/pc-001-phase2-riveteers-rampage-audit-v1.md"
+    },
+    {
+      "id": "PC-D710",
+      "deck_id": "PC-001.081",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Gifted Wave of Rats can return under its owner’s control after a qualifying hit and death, avoiding the gift’s delayed exile as a new object.",
+      "report": "research/v2/pc-001-phase2-riveteers-rampage-audit-v1.md"
+    },
+    {
+      "id": "PC-D711",
+      "deck_id": "PC-001.081",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Next of Kin can deploy a cheaper commander from the command zone without a cast, tax payment or Henzie history increment.",
+      "report": "research/v2/pc-001-phase2-riveteers-rampage-audit-v1.md"
+    },
+    {
+      "id": "PC-D712",
+      "deck_id": "PC-001.081",
+      "relationship": "new",
+      "status": "bounded_candidate",
+      "summary": "Victimize plus Greenwarden can recover the spell, and Thragtusk can yield the next Beast sacrifice. Resetting the graveyard pair via Leap consumes two green in addition to Victimize’s three mana.",
+      "report": "research/v2/pc-001-phase2-riveteers-rampage-audit-v1.md"
+    },
+    {
+      "id": "PC-D713",
+      "deck_id": "PC-001.081",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Jolene can create two Treasures for your qualifying attack, enabling Rain of Riches’ first Treasure-funded spell. Its free cascade cast does not pay blitz.",
+      "report": "research/v2/pc-001-phase2-riveteers-rampage-audit-v1.md"
+    },
+    {
+      "id": "PC-D714",
+      "deck_id": "PC-001.082",
+      "relationship": "new",
+      "status": "confirmed_with_reachable_state",
+      "summary": "Three Confluence copies of Boss’s Chauffeur make 4, 8 and 16 Citizens on sequential delayed sacrifices, leaving the original at 32 counters.",
+      "report": "research/v2/pc-001-phase2-cabaretti-cacophony-audit-v1.md"
+    },
+    {
+      "id": "PC-D715",
+      "deck_id": "PC-001.082",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Stacking Indulge above Bess’s attack ability admits the new attacking tokens to the pump; the tokens were not declared attackers and generate no new attack triggers.",
+      "report": "research/v2/pc-001-phase2-cabaretti-cacophony-audit-v1.md"
+    },
+    {
+      "id": "PC-D716",
+      "deck_id": "PC-001.082",
+      "relationship": "new",
+      "status": "manual_verified",
+      "summary": "Phabine buffs its current team before drawing. Fresh Devils from that draw enter too late for the boost even though they can gain Phabine’s haste.",
+      "report": "research/v2/pc-001-phase2-cabaretti-cacophony-audit-v1.md"
+    },
+    {
+      "id": "PC-D717",
+      "deck_id": "PC-001.082",
+      "relationship": "new",
+      "status": "rules_snapshot_verified",
+      "summary": "Selvala’s card-drawing ability uses the stack under the pinned library-movement exclusion in CR 605.1a; it must resolve before spending its green.",
+      "report": "research/v2/pc-001-phase2-cabaretti-cacophony-audit-v1.md"
+    },
+    {
+      "id": "PC-D718",
+      "deck_id": "PC-001.082",
+      "relationship": "new",
+      "status": "bounded_candidate",
+      "summary": "Tap nine creatures to Partnership for three Treasures, then spend four other mana to cast Crash the Party for nine tapped Rhinos. No same-turn readiness is restored.",
+      "report": "research/v2/pc-001-phase2-cabaretti-cacophony-audit-v1.md"
+    }
+  ],
+  "validation": {
+    "kind": "manual stock and rules traces",
+    "production_tests": 0,
+    "verified_stock_cards_per_deck": 100,
+    "pending": [
+      "Full Fingerprint Oracle-store verification",
+      "Untraced Starfield and devotion type-layer ordering",
+      "Exhaustive loop coverage"
+    ],
+    "new_cohort": {
+      "publisher_name_quantity_matches": 2,
+      "scope": "Manual Oracle and rules traces with arithmetic and stock checks. No production execution."
+    },
+    "ncc_cohort": {
+      "deck_count": 2,
+      "publisher_name_quantity_matches": 2,
+      "scope": "Manual traces and arithmetic assertions. Full store verification and exhaustive state search pending."
+    },
+    "ncc_second_cohort": {
+      "deck_count": 2,
+      "publisher_name_quantity_matches": 2,
+      "scope": "Manual stock and rules traces with arithmetic and stock checks. Full store verification and exhaustive state search pending."
+    }
+  },
+  "previous_supplement": {
+    "commit": "00ba52fb3f28d205f2600ba049ce56c8965995ed",
+    "path": "research/v2/pc-001-phase2-engine-supplement-v3.json",
+    "sha256": "6b0e6e0ae564b392a38d79ff0f01dc5110c9855144c4b388101225283c1fd9aa"
+  }
+}
