@@ -1,0 +1,386 @@
+{
+  "schema": "pc-001-phase2-unresolved/1",
+  "date": "2026-12-10",
+  "queue": [
+    {
+      "deck_id": "PC-001.003",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.004",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.006",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.008",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.014",
+      "action": "review_stock_or_variant_conflict",
+      "detail": "Six fixture-only and six publisher-only one-ofs. Confirm release revision or SKU before assigning factory authority."
+    },
+    {
+      "deck_id": "PC-001.015",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.019",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.021",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.028",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.029",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.030",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.031",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.032",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.033",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.037",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.038",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.039",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.040",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.041",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.046",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.049",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.050",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.057",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.058",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.059",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.060",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.062",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.064",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.065",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.066",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.068",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.070",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.071",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.072",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.073",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.074",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.088",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.089",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.098",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.102",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.103",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.104",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.105",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.110",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.111",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.121",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.123",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.127",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.128",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.129",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.130",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.131",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.132",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.133",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.134",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.135",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.136",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.137",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.138",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.139",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.140",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.141",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.142",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.145",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.157",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.159",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.160",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.161",
+      "action": "verify_designated_face_commander",
+      "detail": "PreCon identifies Bruna, Fingerprint identifies Gisela, and both cards are in the publisher list. Product presents both display cards."
+    },
+    {
+      "deck_id": "PC-001.166",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": "PC-001.167",
+      "action": "recover_comparable_publisher_list",
+      "detail": "Recheck official page, legacy widget or product archive. Require a complete named main-deck list or explicitly label partial evidence."
+    },
+    {
+      "deck_id": "PC-001.178",
+      "action": "resolve_publisher_name_quantity_delta",
+      "detail": "Use exact differences in inventory. Compare product-specific labels and printings and verify aliases by Oracle ID."
+    },
+    {
+      "deck_id": null,
+      "action": "recover_migration_bytes",
+      "detail": "Mount the matching Codespace or provide a preserved copy of mtg-fingerprint-data.tar.gz. Verify all 18 expected entries before use."
+    },
+    {
+      "deck_id": null,
+      "action": "recover_archivist_payload",
+      "detail": "Resolve the original Precon Decklists 122.json and Archivist verification records. The fixtures have source claims and the original payload remains unlocated."
+    },
+    {
+      "deck_id": null,
+      "action": "recover_rulings_records",
+      "detail": "Search the migration/Archivist holdings after mounting. Build a dated, card-scoped rulings set only for required finding IDs if recovery fails."
+    },
+    {
+      "deck_id": null,
+      "action": "resolve_exact_printings",
+      "detail": "Apply this corpus-wide. Product edition and set/collector/finish evidence must be tracked independently from stock card names."
+    },
+    {
+      "deck_id": null,
+      "action": "run_fp_evid_001",
+      "detail": "Feed fixture pins and explicit inventory overlays to the proposed read-only exporter. Current run has no identity, Oracle, rules-trace, executable-reference or production-support verdicts."
+    }
+  ]
+}
