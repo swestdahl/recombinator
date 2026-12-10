@@ -1,0 +1,400 @@
+[
+  {
+    "deck_id": "PC-001.003",
+    "name": "Blight Curse",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/BlightCurse_ECC.json",
+    "mtgjson_sha256": "7993840dfa3394354bcbfba645ab99ffa99dc1f4d83009dda3b3d7ca31dcf679",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.004",
+    "name": "Power Hungry",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/PowerHungry_C13.json",
+    "mtgjson_sha256": "1b38fbaa038bda96b47920293348f6b6423c03f8a74b74e11c9f994ab2c9d4ce",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/content/power-hungry-commander-2013-card-set-archive"
+  },
+  {
+    "deck_id": "PC-001.006",
+    "name": "Animated Army",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/AnimatedArmy_BLC.json",
+    "mtgjson_sha256": "f9830e43feae62c8aa14e9f166af89b0e34af3958ec9ee014873b7bd1a04ba89",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.008",
+    "name": "Fae Dominion",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/FaeDominion_WOC.json",
+    "mtgjson_sha256": "fa82924042041ad605439c58901955e723932c720693836172744c59a5b5eb01",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.014",
+    "name": "Multiverse Reforged",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [
+      {
+        "name": "airbender ascension",
+        "fixture": 1,
+        "secondary": 0
+      },
+      {
+        "name": "brainsurge",
+        "fixture": 0,
+        "secondary": 1
+      },
+      {
+        "name": "currency converter",
+        "fixture": 0,
+        "secondary": 1
+      },
+      {
+        "name": "dack fayden, helping hand",
+        "fixture": 0,
+        "secondary": 1
+      },
+      {
+        "name": "gathering of darkness",
+        "fixture": 1,
+        "secondary": 0
+      },
+      {
+        "name": "giant's boulder",
+        "fixture": 1,
+        "secondary": 0
+      },
+      {
+        "name": "identity echo",
+        "fixture": 1,
+        "secondary": 0
+      },
+      {
+        "name": "niv-mizzet, ghost counsel",
+        "fixture": 0,
+        "secondary": 1
+      },
+      {
+        "name": "occult epiphany",
+        "fixture": 0,
+        "secondary": 1
+      },
+      {
+        "name": "rage into the valley",
+        "fixture": 1,
+        "secondary": 0
+      },
+      {
+        "name": "stock up",
+        "fixture": 1,
+        "secondary": 0
+      },
+      {
+        "name": "stroke of midnight",
+        "fixture": 0,
+        "secondary": 1
+      }
+    ],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/MultiverseReforged_FRC.json",
+    "mtgjson_sha256": "f7e61daf55d5e0d24c58d4dfaec5438af6e5aaddf8be2f113085f413a7dfeea8",
+    "status": "published_stock_recovered_from_documented_league_build",
+    "stock_overlay": [
+      {
+        "name": "Airbender Ascension",
+        "quantity_delta": -1
+      },
+      {
+        "name": "Brainsurge",
+        "quantity_delta": 1
+      },
+      {
+        "name": "Currency Converter",
+        "quantity_delta": 1
+      },
+      {
+        "name": "Dack Fayden, Helping Hand",
+        "quantity_delta": 1
+      },
+      {
+        "name": "Gathering of Darkness",
+        "quantity_delta": -1
+      },
+      {
+        "name": "Giant's Boulder",
+        "quantity_delta": -1
+      },
+      {
+        "name": "Identity Echo",
+        "quantity_delta": -1
+      },
+      {
+        "name": "Niv-Mizzet, Ghost Counsel",
+        "quantity_delta": 1
+      },
+      {
+        "name": "Occult Epiphany",
+        "quantity_delta": 1
+      },
+      {
+        "name": "Rage into the Valley",
+        "quantity_delta": -1
+      },
+      {
+        "name": "Stock Up",
+        "quantity_delta": -1
+      },
+      {
+        "name": "Stroke of Midnight",
+        "quantity_delta": 1
+      }
+    ],
+    "source_fixture_blob": "1abe8d595b7114955aa6787d2c1c57c0b1937344",
+    "primary": [
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/reality-fracture-multiverse-reforged-commander-decklist",
+        "html_sha256": "6145cd019f66c9f044434ec0c42ffa129a22051d28aae25b548e9b3173c09f04",
+        "deck_title": "Multiverse Reforged",
+        "name_quantity_delta": [
+          {
+            "name": "Airbender Ascension",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Brainsurge",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Currency Converter",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Dack Fayden, Helping Hand",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Gathering of Darkness",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Giant's Boulder",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Identity Echo",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Niv-Mizzet, Ghost Counsel",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Occult Epiphany",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Rage into the Valley",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Stock Up",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Stroke of Midnight",
+            "fixture": 0,
+            "publisher": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "deck_id": "PC-001.015",
+    "name": "Goblin Storm",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/GoblinStorm_SLD.json",
+    "mtgjson_sha256": "061a4a38546c4d6e9e8966bf1af05fa2fadf98e5943f298837ec8f6c9262c61f",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.019",
+    "name": "Blast from the Past",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/BlastFromThePast_WHO.json",
+    "mtgjson_sha256": "7e18ff1d52a9eb7988723736be25f30baa9570a3022cd5d666e3a4f0669629eb",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.021",
+    "name": "Food and Fellowship",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/FoodAndFellowship_LTC.json",
+    "mtgjson_sha256": "92c85f6c06073f8cc89a7d285d182bb5a86ff6c520a9de86b658950fa4e55730",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.028",
+    "name": "Scrappy Survivors",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/ScrappySurvivors_PIP.json",
+    "mtgjson_sha256": "82cecfe6062999ead36d899a31a18821c8a70c2253d4565def8ab0786a2876b4",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.029",
+    "name": "Mutant Menace",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/MutantMenace_PIP.json",
+    "mtgjson_sha256": "a13dd4a5cec7d1e34593c41f682a3289fbe1279da507b486467233a544fefb8a",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.030",
+    "name": "Science!",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/Science_PIP.json",
+    "mtgjson_sha256": "407056ab69088bdb24c33b6ec75f784ae077dba0e54a9441ac254c645cec1c4b",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.031",
+    "name": "Hail, Caesar",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/HailCaesar_PIP.json",
+    "mtgjson_sha256": "d87bfdd56ad41ef52be08b07ead536d84a2ce9f3fdf53db8bd52c76176ee96ad",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.032",
+    "name": "Timey-Wimey",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/TimeyWimey_WHO.json",
+    "mtgjson_sha256": "a062338b6ab5230b8611eb894f9412d34f2dd9e732e087e689340da1bb6d073d",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.033",
+    "name": "Paradox Power",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/ParadoxPower_WHO.json",
+    "mtgjson_sha256": "34c9e391e8b3e4c4856da67511e6aefcdb20286e70f674482250fa5226d368b4",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.037",
+    "name": "Scions & Spellcraft",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/ScionsSpellcraftFinalFantasyXiv_FIC.json",
+    "mtgjson_sha256": "1d30721c3fe76410e5996858a6debab3bb6c715e1663dbff7b197752c19053e4",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.038",
+    "name": "The Fantastic Four",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/TheFantasticFour_MSC.json",
+    "mtgjson_sha256": "7d6469646b369cacb79be13c0e919ab49aea6ff2d33c2e2c11e13ad5b41cd454",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.039",
+    "name": "Doom Prevails",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/DoomPrevails_MSC.json",
+    "mtgjson_sha256": "dce154a43e03ce1679a750dfbb8bdf65850e22e0343498220a311a2915da59b4",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.040",
+    "name": "Avengers Assemble",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/AvengersAssemble_MSC.json",
+    "mtgjson_sha256": "379e691c6688ef4e005c8ed0f63f2b77af305531ef6db8809b79886394cb9e99",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.041",
+    "name": "Wakanda Forever",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/WakandaForever_MSC.json",
+    "mtgjson_sha256": "74b6339387407001a741769cf0518a864ca9126745ab60c45c15167781820e83",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.046",
+    "name": "Peace Offering",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/PeaceOffering_BLC.json",
+    "mtgjson_sha256": "77e8745913a32a244b8d10eb926ec361e68659ad499cee8ad6d654cbbe5dc055",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.049",
+    "name": "Jump Scare!",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/JumpScare_DSC.json",
+    "mtgjson_sha256": "96a8181a86af03f4986d19bd1e2fb059f15cfec7677c6c9239a74a7425a6f48e",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.050",
+    "name": "Graveyard Overdrive",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/GraveyardOverdrive_M3C.json",
+    "mtgjson_sha256": "bb479e667a0f4eb194c8a60e3e75a91df64ff7becb54f5d2fc9fbc31512f32b3",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.057",
+    "name": "Deadly Disguise",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/DeadlyDisguise_MKC.json",
+    "mtgjson_sha256": "ef42ae0fdc0b5b3588ad8ff0a86fefa9f2dca1fff6487d245f24685936a5a3e8",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.058",
+    "name": "Revenant Recon",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/RevenantRecon_MKC.json",
+    "mtgjson_sha256": "36dbc0d970eabdd31318e1cee248a275e60adbd7afef14cd92118058e6c43602",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  }
+]
