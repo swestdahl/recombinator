@@ -1,0 +1,1163 @@
+{
+  "schema": "pc-001-continuation/19",
+  "date": "2026-12-10",
+  "base": {
+    "path": "research/v2/pc-001-ledger-v10.json",
+    "blob": "e559e0e23dbadd396b4abcf0bd95a599f3219cef",
+    "deck_count": 74,
+    "findings_count": 150
+  },
+  "historical_catalog": 178,
+  "deck_count": 170,
+  "findings_count": 635,
+  "status": "provisional_targeted_manual",
+  "batches": [
+    {
+      "batch": 24,
+      "path": "research/v2/pc-001-continuation-024-025.md",
+      "blob": "fcbdf17168780e567b34bafa2e5cf2a7120836b6",
+      "findings": [
+        "PC-D151",
+        "PC-D152",
+        "PC-D153",
+        "PC-D154",
+        "PC-D155",
+        "PC-D156",
+        "PC-D157",
+        "PC-D158",
+        "PC-D159",
+        "PC-D160",
+        "PC-D161",
+        "PC-D162",
+        "PC-D163",
+        "PC-D164",
+        "PC-D165",
+        "PC-D166",
+        "PC-D167"
+      ]
+    },
+    {
+      "batch": 25,
+      "path": "research/v2/pc-001-continuation-024-025.md",
+      "blob": "fcbdf17168780e567b34bafa2e5cf2a7120836b6",
+      "findings": [
+        "PC-D168",
+        "PC-D169",
+        "PC-D170",
+        "PC-D171",
+        "PC-D172",
+        "PC-D173",
+        "PC-D174",
+        "PC-D175",
+        "PC-D176",
+        "PC-D177",
+        "PC-D178",
+        "PC-D179",
+        "PC-D180",
+        "PC-D181",
+        "PC-D182",
+        "PC-D183",
+        "PC-D184",
+        "PC-D185",
+        "PC-D186",
+        "PC-D187",
+        "PC-D188",
+        "PC-D189",
+        "PC-D190",
+        "PC-D191",
+        "PC-D192"
+      ]
+    },
+    {
+      "batch": 26,
+      "path": "research/v2/pc-001-batch-026.md",
+      "blob": "43ffe59dd090adbe1c1902709c96ac23acb204e2",
+      "findings": [
+        "PC-D193",
+        "PC-D194",
+        "PC-D195",
+        "PC-D196",
+        "PC-D197",
+        "PC-D198",
+        "PC-D199",
+        "PC-D200",
+        "PC-D201",
+        "PC-D202",
+        "PC-D203",
+        "PC-D204",
+        "PC-D205",
+        "PC-D206",
+        "PC-D207",
+        "PC-D208",
+        "PC-D209",
+        "PC-D210",
+        "PC-D211",
+        "PC-D212",
+        "PC-D213",
+        "PC-D214"
+      ]
+    },
+    {
+      "batch": 27,
+      "path": "research/v2/pc-001-batch-027.md",
+      "blob": "6bed153783b2f05417e5ffb227723a5351e23336",
+      "findings": [
+        "PC-D215",
+        "PC-D216",
+        "PC-D217",
+        "PC-D218",
+        "PC-D219",
+        "PC-D220",
+        "PC-D221",
+        "PC-D222",
+        "PC-D223",
+        "PC-D224",
+        "PC-D225",
+        "PC-D226",
+        "PC-D227",
+        "PC-D228",
+        "PC-D229",
+        "PC-D230",
+        "PC-D231",
+        "PC-D232",
+        "PC-D233",
+        "PC-D234",
+        "PC-D235"
+      ]
+    },
+    {
+      "batch": 28,
+      "path": "research/v2/pc-001-batch-028.md",
+      "blob": "e22289af688c8ce0ef709705e8b976b523951a17",
+      "findings": [
+        "PC-D236",
+        "PC-D237",
+        "PC-D238",
+        "PC-D239",
+        "PC-D240",
+        "PC-D241",
+        "PC-D242",
+        "PC-D243",
+        "PC-D244",
+        "PC-D245",
+        "PC-D246",
+        "PC-D247",
+        "PC-D248",
+        "PC-D249",
+        "PC-D250",
+        "PC-D251",
+        "PC-D252",
+        "PC-D253",
+        "PC-D254",
+        "PC-D255",
+        "PC-D256",
+        "PC-D257",
+        "PC-D258",
+        "PC-D259",
+        "PC-D260"
+      ]
+    },
+    {
+      "batch": 29,
+      "path": "research/v2/pc-001-batch-029.md",
+      "blob": "266d02af06f538a0b7fd5548a6100101552d48e5",
+      "findings": [
+        "PC-D261",
+        "PC-D262",
+        "PC-D263",
+        "PC-D264",
+        "PC-D265",
+        "PC-D266",
+        "PC-D267",
+        "PC-D268",
+        "PC-D269",
+        "PC-D270",
+        "PC-D271",
+        "PC-D272",
+        "PC-D273",
+        "PC-D274",
+        "PC-D275",
+        "PC-D276",
+        "PC-D277",
+        "PC-D278",
+        "PC-D279",
+        "PC-D280"
+      ]
+    },
+    {
+      "batch": 30,
+      "path": "research/v2/pc-001-batch-030.md",
+      "blob": "239363b33d206a5d4dd61f98ac84311f354c59a1",
+      "findings": [
+        "PC-D281",
+        "PC-D282",
+        "PC-D283",
+        "PC-D284",
+        "PC-D285",
+        "PC-D286",
+        "PC-D287",
+        "PC-D288",
+        "PC-D289",
+        "PC-D290",
+        "PC-D291",
+        "PC-D292",
+        "PC-D293",
+        "PC-D294",
+        "PC-D295",
+        "PC-D296",
+        "PC-D297",
+        "PC-D298",
+        "PC-D299",
+        "PC-D300",
+        "PC-D301",
+        "PC-D302",
+        "PC-D303",
+        "PC-D304",
+        "PC-D305",
+        "PC-D306",
+        "PC-D307",
+        "PC-D308",
+        "PC-D309",
+        "PC-D310"
+      ]
+    },
+    {
+      "batch": 31,
+      "path": "research/v2/pc-001-batch-031.md",
+      "blob": "dfaa7a5417fdb1f7fd36c50350679e880febd656",
+      "findings": [
+        "PC-D311",
+        "PC-D312",
+        "PC-D313",
+        "PC-D314",
+        "PC-D315",
+        "PC-D316",
+        "PC-D317",
+        "PC-D318",
+        "PC-D319",
+        "PC-D320",
+        "PC-D321",
+        "PC-D322",
+        "PC-D323",
+        "PC-D324",
+        "PC-D325"
+      ]
+    },
+    {
+      "batch": 32,
+      "path": "research/v2/pc-001-batch-032.md",
+      "blob": "e36304d0c563495b8d6854fb6a1d5cd5f349e25f",
+      "findings": [
+        "PC-D326",
+        "PC-D327",
+        "PC-D328",
+        "PC-D329",
+        "PC-D330",
+        "PC-D331",
+        "PC-D332",
+        "PC-D333",
+        "PC-D334",
+        "PC-D335",
+        "PC-D336",
+        "PC-D337",
+        "PC-D338",
+        "PC-D339",
+        "PC-D340",
+        "PC-D341",
+        "PC-D342",
+        "PC-D343",
+        "PC-D344",
+        "PC-D345"
+      ]
+    },
+    {
+      "batch": 33,
+      "path": "research/v2/pc-001-batch-033.md",
+      "blob": "6da22a5f1e97de148083d549f4316877d1d5c7f0",
+      "findings": [
+        "PC-D346",
+        "PC-D347",
+        "PC-D348",
+        "PC-D349",
+        "PC-D350",
+        "PC-D351",
+        "PC-D352",
+        "PC-D353",
+        "PC-D354",
+        "PC-D355",
+        "PC-D356",
+        "PC-D357",
+        "PC-D358",
+        "PC-D359",
+        "PC-D360",
+        "PC-D361",
+        "PC-D362",
+        "PC-D363",
+        "PC-D364",
+        "PC-D365"
+      ]
+    },
+    {
+      "batch": 34,
+      "path": "research/v2/pc-001-batch-034.md",
+      "blob": "575b62716b9115e7ce895fd723c3d693b617eeeb",
+      "findings": [
+        "PC-D366",
+        "PC-D367",
+        "PC-D368",
+        "PC-D369",
+        "PC-D370",
+        "PC-D371",
+        "PC-D372",
+        "PC-D373",
+        "PC-D374",
+        "PC-D375",
+        "PC-D376",
+        "PC-D377",
+        "PC-D378",
+        "PC-D379",
+        "PC-D380",
+        "PC-D381",
+        "PC-D382",
+        "PC-D383",
+        "PC-D384",
+        "PC-D385",
+        "PC-D386",
+        "PC-D387",
+        "PC-D388",
+        "PC-D389",
+        "PC-D390"
+      ]
+    },
+    {
+      "batch": 35,
+      "path": "research/v2/pc-001-batch-035.md",
+      "blob": "8651b56641a8637ea972644b6621a710ddb8aa14",
+      "findings": [
+        "PC-D391",
+        "PC-D392",
+        "PC-D393",
+        "PC-D394",
+        "PC-D395",
+        "PC-D396",
+        "PC-D397",
+        "PC-D398",
+        "PC-D399",
+        "PC-D400",
+        "PC-D401",
+        "PC-D402",
+        "PC-D403",
+        "PC-D404",
+        "PC-D405",
+        "PC-D406",
+        "PC-D407",
+        "PC-D408",
+        "PC-D409",
+        "PC-D410",
+        "PC-D411",
+        "PC-D412",
+        "PC-D413",
+        "PC-D414",
+        "PC-D415"
+      ]
+    },
+    {
+      "batch": 36,
+      "path": "research/v2/pc-001-batch-036.md",
+      "blob": "b25061cc128d7ee837ed50893bd7e3e4cce204cd",
+      "findings": [
+        "PC-D416",
+        "PC-D417",
+        "PC-D418",
+        "PC-D419",
+        "PC-D420",
+        "PC-D421",
+        "PC-D422",
+        "PC-D423",
+        "PC-D424",
+        "PC-D425",
+        "PC-D426",
+        "PC-D427",
+        "PC-D428",
+        "PC-D429",
+        "PC-D430",
+        "PC-D431",
+        "PC-D432",
+        "PC-D433",
+        "PC-D434",
+        "PC-D435",
+        "PC-D436",
+        "PC-D437",
+        "PC-D438",
+        "PC-D439",
+        "PC-D440"
+      ]
+    },
+    {
+      "batch": 37,
+      "path": "research/v2/pc-001-batch-037.md",
+      "blob": "33dde428b9c7a8746805ea5a1010a08afa7c49c6",
+      "findings": [
+        "PC-D441",
+        "PC-D442",
+        "PC-D443",
+        "PC-D444",
+        "PC-D445",
+        "PC-D446",
+        "PC-D447",
+        "PC-D448",
+        "PC-D449",
+        "PC-D450",
+        "PC-D451",
+        "PC-D452",
+        "PC-D453",
+        "PC-D454",
+        "PC-D455",
+        "PC-D456",
+        "PC-D457",
+        "PC-D458",
+        "PC-D459",
+        "PC-D460"
+      ]
+    },
+    {
+      "batch": 38,
+      "path": "research/v2/pc-001-batch-038.md",
+      "blob": "ed221ad414bbe6258d724bf4527b5cdf47ed3100",
+      "findings": [
+        "PC-D461",
+        "PC-D462",
+        "PC-D463",
+        "PC-D464",
+        "PC-D465",
+        "PC-D466",
+        "PC-D467",
+        "PC-D468",
+        "PC-D469",
+        "PC-D470",
+        "PC-D471",
+        "PC-D472",
+        "PC-D473",
+        "PC-D474",
+        "PC-D475",
+        "PC-D476",
+        "PC-D477",
+        "PC-D478",
+        "PC-D479",
+        "PC-D480",
+        "PC-D481",
+        "PC-D482",
+        "PC-D483",
+        "PC-D484",
+        "PC-D485"
+      ]
+    },
+    {
+      "batch": 39,
+      "path": "research/v2/pc-001-batch-039.md",
+      "blob": "04bdaf267d1ac7048118c8d3a0de6fa2bcd78d70",
+      "findings": [
+        "PC-D486",
+        "PC-D487",
+        "PC-D488",
+        "PC-D489",
+        "PC-D490",
+        "PC-D491",
+        "PC-D492",
+        "PC-D493",
+        "PC-D494",
+        "PC-D495",
+        "PC-D496",
+        "PC-D497",
+        "PC-D498",
+        "PC-D499",
+        "PC-D500",
+        "PC-D501",
+        "PC-D502",
+        "PC-D503",
+        "PC-D504",
+        "PC-D505",
+        "PC-D506",
+        "PC-D507",
+        "PC-D508",
+        "PC-D509",
+        "PC-D510"
+      ]
+    },
+    {
+      "batch": 40,
+      "path": "research/v2/pc-001-batch-040.md",
+      "blob": "aebe8a3a3e6ee76218012fead4dfa97670211269",
+      "findings": [
+        "PC-D511",
+        "PC-D512",
+        "PC-D513",
+        "PC-D514",
+        "PC-D515",
+        "PC-D516",
+        "PC-D517",
+        "PC-D518",
+        "PC-D519",
+        "PC-D520",
+        "PC-D521",
+        "PC-D522",
+        "PC-D523",
+        "PC-D524",
+        "PC-D525",
+        "PC-D526",
+        "PC-D527",
+        "PC-D528",
+        "PC-D529",
+        "PC-D530",
+        "PC-D531",
+        "PC-D532",
+        "PC-D533",
+        "PC-D534",
+        "PC-D535"
+      ]
+    },
+    {
+      "batch": 41,
+      "path": "research/v2/pc-001-batch-041.md",
+      "blob": "e6479530cb5cbe4b4cb8ae02684fb64a5de2d87a",
+      "findings": [
+        "PC-D536",
+        "PC-D537",
+        "PC-D538",
+        "PC-D539",
+        "PC-D540",
+        "PC-D541",
+        "PC-D542",
+        "PC-D543",
+        "PC-D544",
+        "PC-D545",
+        "PC-D546",
+        "PC-D547",
+        "PC-D548",
+        "PC-D549",
+        "PC-D550",
+        "PC-D551",
+        "PC-D552",
+        "PC-D553",
+        "PC-D554",
+        "PC-D555",
+        "PC-D556",
+        "PC-D557",
+        "PC-D558",
+        "PC-D559",
+        "PC-D560"
+      ]
+    },
+    {
+      "batch": 42,
+      "path": "research/v2/pc-001-batch-042.md",
+      "blob": "0bf44717166efca583c8a2194d116b55178e72c6",
+      "findings": [
+        "PC-D561",
+        "PC-D562",
+        "PC-D563",
+        "PC-D564",
+        "PC-D565",
+        "PC-D566",
+        "PC-D567",
+        "PC-D568",
+        "PC-D569",
+        "PC-D570",
+        "PC-D571",
+        "PC-D572",
+        "PC-D573",
+        "PC-D574",
+        "PC-D575"
+      ]
+    },
+    {
+      "batch": 43,
+      "path": "research/v2/pc-001-batch-043.md",
+      "blob": "6815e71ac0d69ef7c706cdb1b444bc1b9e3f6e11",
+      "findings": [
+        "PC-D576",
+        "PC-D577",
+        "PC-D578",
+        "PC-D579",
+        "PC-D580",
+        "PC-D581",
+        "PC-D582",
+        "PC-D583",
+        "PC-D584",
+        "PC-D585"
+      ]
+    },
+    {
+      "batch": 44,
+      "path": "research/v2/pc-001-batch-044.md",
+      "blob": "5e8c827aa1a45f34e85d8e2308d96fea3b2aa546",
+      "findings": [
+        "PC-D586",
+        "PC-D587",
+        "PC-D588",
+        "PC-D589",
+        "PC-D590",
+        "PC-D591",
+        "PC-D592",
+        "PC-D593",
+        "PC-D594",
+        "PC-D595",
+        "PC-D596",
+        "PC-D597",
+        "PC-D598",
+        "PC-D599",
+        "PC-D600",
+        "PC-D601",
+        "PC-D602",
+        "PC-D603",
+        "PC-D604",
+        "PC-D605",
+        "PC-D606",
+        "PC-D607",
+        "PC-D608",
+        "PC-D609",
+        "PC-D610",
+        "PC-D611",
+        "PC-D612",
+        "PC-D613",
+        "PC-D614",
+        "PC-D615"
+      ]
+    },
+    {
+      "batch": 45,
+      "path": "research/v2/pc-001-batch-045.md",
+      "blob": "1030d4833935f9b45b0c66b80ec5b6c3085f9865",
+      "findings": [
+        "PC-D616",
+        "PC-D617",
+        "PC-D618",
+        "PC-D619",
+        "PC-D620",
+        "PC-D621",
+        "PC-D622",
+        "PC-D623",
+        "PC-D624",
+        "PC-D625",
+        "PC-D626",
+        "PC-D627",
+        "PC-D628",
+        "PC-D629",
+        "PC-D630",
+        "PC-D631",
+        "PC-D632",
+        "PC-D633",
+        "PC-D634",
+        "PC-D635"
+      ]
+    }
+  ],
+  "canonical_decks": [
+    {
+      "id": "PC-001.075",
+      "name": "Eldrazi Unbound",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.076",
+      "name": "Enduring Enchantments",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.077",
+      "name": "Planeswalker Party",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.078",
+      "name": "Sliver Swarm",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.079",
+      "name": "Obscura Operation",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.080",
+      "name": "Maestros Massacre",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.081",
+      "name": "Riveteers Rampage",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.082",
+      "name": "Cabaretti Cacophony",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.083",
+      "name": "Bedecked Brokers",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.084",
+      "name": "Coven Counters",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.085",
+      "name": "Undead Unleashed",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.086",
+      "name": "Spirit Squadron",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.087",
+      "name": "Vampiric Bloodline",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.088",
+      "name": "Aura of Courage",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.089",
+      "name": "Dungeons of Death",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.090",
+      "name": "Planar Portal",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.091",
+      "name": "Lorehold Legacies",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.092",
+      "name": "Prismari Performance",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.093",
+      "name": "Silverquill Statement",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.094",
+      "name": "Quantum Quandrix",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.095",
+      "name": "Witherbloom Witchcraft",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.096",
+      "name": "Elven Empire",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.097",
+      "name": "Phantom Premonition",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.098",
+      "name": "Land's Wrath",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.099",
+      "name": "Sneak Attack",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.100",
+      "name": "Arm for Battle",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.101",
+      "name": "Reap the Tides",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.102",
+      "name": "Enhanced Evolution",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.103",
+      "name": "Symbiotic Swarm",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.104",
+      "name": "Timeless Wisdom",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.105",
+      "name": "Arcane Maelstrom",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.106",
+      "name": "Faceless Menace",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.107",
+      "name": "Merciless Rage",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.108",
+      "name": "Primal Genesis",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.109",
+      "name": "Adaptive Enchantment",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.110",
+      "name": "Exquisite Invention",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.111",
+      "name": "Nature's Vengeance",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.112",
+      "name": "Subjective Reality",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.113",
+      "name": "Draconic Domination",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.114",
+      "name": "Feline Ferocity",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.115",
+      "name": "Vampiric Bloodlust",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.116",
+      "name": "Arcane Wizardry",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.117",
+      "name": "Breed Lethality",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.118",
+      "name": "Invent Superiority",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.119",
+      "name": "Entropic Uprising",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.120",
+      "name": "Open Hostility",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.121",
+      "name": "Stalwart Unity",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.122",
+      "name": "Call the Spirits",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.123",
+      "name": "Seize Control",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.124",
+      "name": "Plunder the Graves",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.125",
+      "name": "Wade into Battle",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.126",
+      "name": "Swell the Host",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.127",
+      "name": "Built from Scratch",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.128",
+      "name": "Forged in Stone",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.129",
+      "name": "Guided by Nature",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.130",
+      "name": "Peer Through Time",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.131",
+      "name": "Sworn to Darkness",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.132",
+      "name": "Evasive Maneuvers",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.133",
+      "name": "Eternal Bargain",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.134",
+      "name": "Mind Seize",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.135",
+      "name": "Nature of the Beast",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.136",
+      "name": "Heavenly Inferno",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.137",
+      "name": "Mirror Mastery",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.138",
+      "name": "Counterpunch",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.139",
+      "name": "Political Puppets",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.140",
+      "name": "Devour for Power",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.141",
+      "name": "Call for Backup",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.142",
+      "name": "Cavalry Charge",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.143",
+      "name": "Divine Convocation",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.144",
+      "name": "Growing Threat",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.145",
+      "name": "Tinker Time",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.146",
+      "name": "First Flight",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.147",
+      "name": "Grave Danger",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.148",
+      "name": "Chaos Incarnate",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.149",
+      "name": "Draconic Destruction",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.150",
+      "name": "Token Triumph",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.151",
+      "name": "Calling All Angels",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.152",
+      "name": "Keen Engineering",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.153",
+      "name": "Wretched Ranks",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.154",
+      "name": "Reign of Dragons",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.155",
+      "name": "Tramplesaurus Rex",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.156",
+      "name": "Draconic Dissent",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.157",
+      "name": "Exit from Exile",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.158",
+      "name": "Party Time",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.159",
+      "name": "Eternal Might",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.160",
+      "name": "Ruthless Regiment",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.161",
+      "name": "Angels: They're Just Like Us but Cooler and with Wings",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.162",
+      "name": "From Cute to Brute",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.163",
+      "name": "Hatsune Miku",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.164",
+      "name": "Heads I Win, Tails You Lose",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.165",
+      "name": "Odds and Ends",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.166",
+      "name": "Raining Cats and Dogs",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.167",
+      "name": "Buckle Up",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.168",
+      "name": "Upgrades Unleashed",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.169",
+      "name": "Corrupting Influence",
+      "status": "provisional_targeted_manual"
+    },
+    {
+      "id": "PC-001.170",
+      "name": "Rebellion Rising",
+      "status": "provisional_targeted_manual"
+    }
+  ],
+  "validation": {
+    "production_tests": 0,
+    "scope": "manual traces; no new executable reference tests"
+  },
+  "limitations": [
+    "canonical ledger unchanged",
+    "exact stock reconciliation and independent Oracle validation pending",
+    "Five historical FRC-tagged names are officially Foundations Commander; grouping correction recorded in batch 040, frozen catalog unchanged.",
+    "Angels external complete list used; repository fixture path and exact printing reconciliation pending."
+  ],
+  "supersedes": {
+    "path": "research/v2/pc-001-continuation-ledger-v18.json",
+    "blob": "8c3c8c5fbea05122b742bda7294d25c8a09ced07"
+  },
+  "supplements": [
+    {
+      "deck_id": "PC-001.017",
+      "path": "research/v2/pc-001-batch-027.md",
+      "findings": [
+        "PC-D232",
+        "PC-D233",
+        "PC-D234",
+        "PC-D235"
+      ]
+    }
+  ]
+}
