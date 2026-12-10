@@ -1,0 +1,61 @@
+{
+  "schema": "pc-001-phase2-inventory/1",
+  "date": "2026-12-10",
+  "fingerprint_commit": "d0dc131df318779aab5ed711ff1b4a891ac43297",
+  "coverage": {
+    "name_quantity_match": 107,
+    "name_quantity_delta": 46,
+    "publisher_list_pending": 24,
+    "publisher_stock_recovered_by_delta": 1
+  },
+  "parts": [
+    {
+      "path": "pc-001-phase2-inventory-v1-part-01.json",
+      "first": "PC-001.001",
+      "last": "PC-001.024",
+      "sha256": "1aa06cb42fc2fd4e79561fb5210599aa21f4d041365eb4238eb1598defb50f06"
+    },
+    {
+      "path": "pc-001-phase2-inventory-v1-part-02.json",
+      "first": "PC-001.025",
+      "last": "PC-001.048",
+      "sha256": "f9d16abe9dc58e7b7c27c8a5d4728af3fb704c7e567587af924999f9f0638948"
+    },
+    {
+      "path": "pc-001-phase2-inventory-v1-part-03.json",
+      "first": "PC-001.049",
+      "last": "PC-001.072",
+      "sha256": "292c2ccd29094b40e4b573e317569d56ab1a8b8648021a33bb08637e57837b30"
+    },
+    {
+      "path": "pc-001-phase2-inventory-v1-part-04.json",
+      "first": "PC-001.073",
+      "last": "PC-001.096",
+      "sha256": "fd0e42e0f34f781e6f80463466b82858df4226d9a9f1e78a1ddbfef8d3fd5e84"
+    },
+    {
+      "path": "pc-001-phase2-inventory-v1-part-05.json",
+      "first": "PC-001.097",
+      "last": "PC-001.120",
+      "sha256": "f3eb89a2217fd4ed2de481adc603a38e721777a1382ae1da0c379bf3bc4cba07"
+    },
+    {
+      "path": "pc-001-phase2-inventory-v1-part-06.json",
+      "first": "PC-001.121",
+      "last": "PC-001.144",
+      "sha256": "149758f63a0254722bfa41fa4b225ebfe5d8feecaf9be05375701c27355a3040"
+    },
+    {
+      "path": "pc-001-phase2-inventory-v1-part-07.json",
+      "first": "PC-001.145",
+      "last": "PC-001.168",
+      "sha256": "50e73053dfd0d41233cd979f5d049483d490c21646ba513be2eca2c99cb54015"
+    },
+    {
+      "path": "pc-001-phase2-inventory-v1-part-08.json",
+      "first": "PC-001.169",
+      "last": "PC-001.178",
+      "sha256": "52fc675c635dd7e53a4f5ec77460a92500107cd1e45907972413d553cde1df64"
+    }
+  ]
+}
