@@ -1,0 +1,100 @@
+{
+  "schema": "fingerprint-deck-manifest/1",
+  "exporter_ref": "76bbe010325618ce0cd56a8d9226cf2b9a735b03",
+  "pinned_fixture_ref": "d0dc131df318779aab5ed711ff1b4a891ac43297",
+  "deck_count": 178,
+  "membership_rows": 15007,
+  "copies": 17800,
+  "bare_quantities_inferred": 179,
+  "raw_bytes": 669623,
+  "raw_sha256": "e6b2df9e6381c254b734a27a7c3e1aeb7d9a48f43ae82e8639614723807996b1",
+  "gzip_sha256": "8455c156febaa5504ab883cc63601bab7b8ab3de811f49c529b5ed4569ad2321",
+  "checks": [
+    {
+      "deck_id": "PC-001.014",
+      "original_total": 100,
+      "stock_total": 100,
+      "delta": 0,
+      "changes": [
+        {
+          "name": "Airbender Ascension",
+          "quantity_delta": -1
+        },
+        {
+          "name": "Brainsurge",
+          "quantity_delta": 1
+        },
+        {
+          "name": "Currency Converter",
+          "quantity_delta": 1
+        },
+        {
+          "name": "Dack Fayden, Helping Hand",
+          "quantity_delta": 1
+        },
+        {
+          "name": "Gathering of Darkness",
+          "quantity_delta": -1
+        },
+        {
+          "name": "Giant's Boulder",
+          "quantity_delta": -1
+        },
+        {
+          "name": "Identity Echo",
+          "quantity_delta": -1
+        },
+        {
+          "name": "Niv-Mizzet, Ghost Counsel",
+          "quantity_delta": 1
+        },
+        {
+          "name": "Occult Epiphany",
+          "quantity_delta": 1
+        },
+        {
+          "name": "Rage into the Valley",
+          "quantity_delta": -1
+        },
+        {
+          "name": "Stock Up",
+          "quantity_delta": -1
+        },
+        {
+          "name": "Stroke of Midnight",
+          "quantity_delta": 1
+        }
+      ]
+    },
+    {
+      "deck_id": "PC-001.016",
+      "original_total": 99,
+      "stock_total": 100,
+      "delta": 1,
+      "changes": [
+        {
+          "name": "Wastes",
+          "quantity_delta": 1
+        }
+      ]
+    },
+    {
+      "deck_id": "PC-001.168",
+      "original_total": 100,
+      "stock_total": 100,
+      "playable_example_total": 100,
+      "playable_example_applied_to_manifest": false,
+      "playable_example": [
+        {
+          "name": "Mossfire Valley",
+          "quantity_delta": -1
+        },
+        {
+          "name": "Forest",
+          "quantity_delta": 1
+        }
+      ]
+    }
+  ],
+  "verification": "Exact pinned exporter stock parser and manifest loader, with store-independent loading only."
+}

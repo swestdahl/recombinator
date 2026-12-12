@@ -1,0 +1,368 @@
+{
+  "schema": "pc-001-fixture-coverage/3",
+  "fingerprint_ref": "d0dc131df318779aab5ed711ff1b4a891ac43297",
+  "tracked_json_fixtures": 189,
+  "historical_decks": 178,
+  "extra_fixtures": [
+    {
+      "path": "fixtures/precon_decks/counter-blitz-final-fantasy-x.json",
+      "blob": "ad9f1ed0d7e1329c28946b2d181be98ce9edd518",
+      "deck_id": "PC-001.001",
+      "fixture_label": "Counter Blitz (FINAL FANTASY X)",
+      "fixture_set": "FIC",
+      "historical_fixture_set": "FIC",
+      "classification": "duplicate_inventory_alias",
+      "source": "Steven-provided full decklist (Precon Decklists 122.json), 2026-09-29",
+      "notes": null
+    },
+    {
+      "path": "fixtures/precon_decks/hosts-of-mordor.json",
+      "blob": "20b1dca46985489341f7ab1a37d7a81edb9c6909",
+      "deck_id": "PC-001.023",
+      "fixture_label": "Hosts of Mordor",
+      "fixture_set": "LTC",
+      "historical_fixture_set": "LTC",
+      "classification": "duplicate_inventory_alias",
+      "source": "DeckCheck builder API /builder/api/public/deck/LtQn6SpU6nM8 (author: Wizards of the Coast, set ltc Tales of Middle-earth Commander)",
+      "notes": "Stock list from DeckCheck official Wizards scan (deckview LtQn6SpU6nM8), fetched 2026-11-06. 100 cards, 84 unique lines, all include commander. Engine resolves 84/84."
+    },
+    {
+      "path": "fixtures/precon_decks/land-s-wrath.json",
+      "blob": "40a578032bad1e8f0ae05d0cf20d67c9d6cdd7e5",
+      "deck_id": "PC-001.098",
+      "fixture_label": "Land's Wrath",
+      "fixture_set": "ZNC",
+      "historical_fixture_set": "ZNC",
+      "classification": "duplicate_inventory_alias",
+      "source": "Steven-provided full decklist (Precon Decklists 122.json), 2026-09-29",
+      "notes": null
+    },
+    {
+      "path": "fixtures/precon_decks/limit-break-final-fantasy-vii.json",
+      "blob": "61f54da9dcd71524a413a2cff64102f203556fea",
+      "deck_id": "PC-001.035",
+      "fixture_label": "Limit Break (FINAL FANTASY VII)",
+      "fixture_set": "FIC",
+      "historical_fixture_set": "FIC",
+      "classification": "duplicate_inventory_alias",
+      "source": "Steven-provided full decklist (Precon Decklists 122.json), 2026-09-29",
+      "notes": null
+    },
+    {
+      "path": "fixtures/precon_decks/mishra-s-burnished-banner.json",
+      "blob": "6a8b31ad0af29f03dd44ca58f13405db7e5e5bb4",
+      "deck_id": "PC-001.173",
+      "fixture_label": "Mishra's Burnished Banner",
+      "fixture_set": "BRC",
+      "historical_fixture_set": "BRC",
+      "classification": "duplicate_inventory_alias",
+      "source": "Steven-provided full decklist (Precon Decklists 122.json), 2026-09-29",
+      "notes": null
+    },
+    {
+      "path": "fixtures/precon_decks/nature-s-vengeance.json",
+      "blob": "6296007050d4f034ce668289423059ea9ae6ae71",
+      "deck_id": "PC-001.111",
+      "fixture_label": "Nature's Vengeance",
+      "fixture_set": "C18",
+      "historical_fixture_set": "C18",
+      "classification": "duplicate_inventory_alias",
+      "source": "Steven-provided full decklist (Precon Decklists 122.json), 2026-09-29",
+      "notes": null
+    },
+    {
+      "path": "fixtures/precon_decks/quandrix-unbound.json",
+      "blob": "40f4a6f1c39773437ffca81a02e7f308e96619a3",
+      "deck_id": "PC-001.094",
+      "fixture_label": "Quantum Quandrix",
+      "fixture_set": "C21",
+      "historical_fixture_set": "C21",
+      "classification": "duplicate_inventory_alias",
+      "source": "taw precon dataset (stock list, incl. commander)",
+      "notes": "Strixhaven Commander Precon (Quandrix Unlimited)"
+    },
+    {
+      "path": "fixtures/precon_decks/reap-the-tide.json",
+      "blob": "eaf9ed9a870aa859acea7a16c56cd10907b962e1",
+      "deck_id": "PC-001.101",
+      "fixture_label": "Reap the Tide",
+      "fixture_set": "CMR",
+      "historical_fixture_set": "CMR",
+      "classification": "duplicate_inventory_alias",
+      "source": "DeckCheck builder API /builder/api/public/deck/ZJz9B_Fii8XX (author: Wizards of the Coast, set cmr Commander Legends)",
+      "notes": "Stock list from DeckCheck official Wizards scan (deckview ZJz9B_Fii8XX), fetched 2026-11-06. 100 cards, 72 unique lines, all include commander. Engine resolves 72/72."
+    },
+    {
+      "path": "fixtures/precon_decks/revival-trance-final-fantasy-vi.json",
+      "blob": "95baa0353a44e98e89c8f9cddb5dbda0cd7f1f5f",
+      "deck_id": "PC-001.036",
+      "fixture_label": "Revival Trance (FINAL FANTASY VI)",
+      "fixture_set": "FIC",
+      "historical_fixture_set": "FIC",
+      "classification": "duplicate_inventory_alias",
+      "source": "Steven-provided full decklist (Precon Decklists 122.json), 2026-09-29",
+      "notes": null
+    },
+    {
+      "path": "fixtures/precon_decks/riveteer-rampage.json",
+      "blob": "5e2cead5621b3904aebeb9196c1b3c2505c61bdd",
+      "deck_id": "PC-001.081",
+      "fixture_label": "Riveteer Rampage",
+      "fixture_set": "SNC",
+      "historical_fixture_set": "NCC",
+      "classification": "duplicate_inventory_alias",
+      "source": "DeckCheck builder API /builder/api/public/deck/sWLHTwWDw1LM (author: Wizards of the Coast, set snc Streets of New Capenna)",
+      "notes": "Stock list from DeckCheck official Wizards scan (deckview sWLHTwWDw1LM), fetched 2026-11-06. 100 cards, 88 unique lines, all include commander. Engine resolves 88/88."
+    },
+    {
+      "path": "fixtures/precon_decks/scions-spellcraft-final-fantasy-xiv.json",
+      "blob": "bbb239190079ea9116414bc9ba004953da9bcea8",
+      "deck_id": "PC-001.037",
+      "fixture_label": "Scions & Spellcraft (FINAL FANTASY XIV)",
+      "fixture_set": "FIC",
+      "historical_fixture_set": "FIC",
+      "classification": "duplicate_inventory_alias",
+      "source": "Steven-provided full decklist (Precon Decklists 122.json), 2026-09-29",
+      "notes": null
+    }
+  ],
+  "index": {
+    "url": "https://mtgjson.com/api/v5/DeckList.json",
+    "sha256": "c3f3a6b0c5944fdc14e15137e6c31e17d454b20d806c11d958d260c46f044236",
+    "meta": {
+      "date": "2026-12-09",
+      "version": "5.3.0+20261209"
+    },
+    "commander_deck_rows": 206,
+    "normalized_names": 178,
+    "unmatched_index_titles": [],
+    "unmatched_historical_titles": []
+  },
+  "additional_index_editions": [
+    {
+      "deck_id": "PC-001.026",
+      "name": "Forces of the Imperium Collector's Edition",
+      "set_code": "40K",
+      "release_date": "2022-10-07",
+      "source": "https://magic.wizards.com/en/articles/archive/news/warhammer-40000-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.024",
+      "name": "Necron Dynasties Collector's Edition",
+      "set_code": "40K",
+      "release_date": "2022-10-07",
+      "source": "https://magic.wizards.com/en/articles/archive/news/warhammer-40000-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.025",
+      "name": "The Ruinous Powers Collector's Edition",
+      "set_code": "40K",
+      "release_date": "2022-10-07",
+      "source": "https://magic.wizards.com/en/articles/archive/news/warhammer-40000-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.027",
+      "name": "Tyranid Swarm Collector's Edition",
+      "set_code": "40K",
+      "release_date": "2022-10-07",
+      "source": "https://magic.wizards.com/en/articles/archive/news/warhammer-40000-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.132",
+      "name": "Evasive Maneuvers",
+      "set_code": "CMA",
+      "release_date": "2017-06-09",
+      "source": "https://magic.wizards.com/en/articles/archive/feature/commander-anthology-2017-05-29",
+      "classification": "anthology_reprint"
+    },
+    {
+      "deck_id": "PC-001.127",
+      "name": "Built From Scratch",
+      "set_code": "CM2",
+      "release_date": "2018-06-08",
+      "source": "https://magic.wizards.com/en/products/Commander-Anthology-2",
+      "classification": "anthology_reprint"
+    },
+    {
+      "deck_id": "PC-001.129",
+      "name": "Guided by Nature",
+      "set_code": "CMA",
+      "release_date": "2017-06-09",
+      "source": "https://magic.wizards.com/en/articles/archive/feature/commander-anthology-2017-05-29",
+      "classification": "anthology_reprint"
+    },
+    {
+      "deck_id": "PC-001.124",
+      "name": "Plunder the Graves",
+      "set_code": "CMA",
+      "release_date": "2017-06-09",
+      "source": "https://magic.wizards.com/en/articles/archive/feature/commander-anthology-2017-05-29",
+      "classification": "anthology_reprint"
+    },
+    {
+      "deck_id": "PC-001.125",
+      "name": "Wade into Battle",
+      "set_code": "CM2",
+      "release_date": "2018-06-08",
+      "source": "https://magic.wizards.com/en/products/Commander-Anthology-2",
+      "classification": "anthology_reprint"
+    },
+    {
+      "deck_id": "PC-001.117",
+      "name": "Breed Lethality",
+      "set_code": "CM2",
+      "release_date": "2018-06-08",
+      "source": "https://magic.wizards.com/en/products/Commander-Anthology-2",
+      "classification": "anthology_reprint"
+    },
+    {
+      "deck_id": "PC-001.140",
+      "name": "Devour for Power",
+      "set_code": "CM2",
+      "release_date": "2018-06-08",
+      "source": "https://magic.wizards.com/en/products/Commander-Anthology-2",
+      "classification": "anthology_reprint"
+    },
+    {
+      "deck_id": "PC-001.136",
+      "name": "Heavenly Inferno",
+      "set_code": "CMA",
+      "release_date": "2017-06-09",
+      "source": "https://magic.wizards.com/en/articles/archive/feature/commander-anthology-2017-05-29",
+      "classification": "anthology_reprint"
+    },
+    {
+      "deck_id": "PC-001.001",
+      "name": "Counter Blitz Collector's Edition (FINAL FANTASY X)",
+      "set_code": "FIC",
+      "release_date": "2025-06-13",
+      "source": "https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.035",
+      "name": "Limit Break Collector's Edition (FINAL FANTASY VII)",
+      "set_code": "FIC",
+      "release_date": "2025-06-13",
+      "source": "https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.036",
+      "name": "Revival Trance Collector's Edition (FINAL FANTASY VI)",
+      "set_code": "FIC",
+      "release_date": "2025-06-13",
+      "source": "https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.037",
+      "name": "Scions & Spellcraft Collector's Edition (FINAL FANTASY XIV)",
+      "set_code": "FIC",
+      "release_date": "2025-06-13",
+      "source": "https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.009",
+      "name": "Creative Energy Collector's Edition",
+      "set_code": "M3C",
+      "release_date": "2024-06-14",
+      "source": "https://magic.wizards.com/en/news/announcements/modern-horizons-3-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.052",
+      "name": "Eldrazi Incursion Collector's Edition",
+      "set_code": "M3C",
+      "release_date": "2024-06-14",
+      "source": "https://magic.wizards.com/en/news/announcements/modern-horizons-3-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.050",
+      "name": "Graveyard Overdrive Collector's Edition",
+      "set_code": "M3C",
+      "release_date": "2024-06-14",
+      "source": "https://magic.wizards.com/en/news/announcements/modern-horizons-3-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.051",
+      "name": "Tricky Terrain Collector's Edition",
+      "set_code": "M3C",
+      "release_date": "2024-06-14",
+      "source": "https://magic.wizards.com/en/news/announcements/modern-horizons-3-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.040",
+      "name": "Avengers Assemble Collector's Edition",
+      "set_code": "MSC",
+      "release_date": "2026-06-26",
+      "source": "https://magic.wizards.com/en/news/announcements/marvel-super-heroes-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.039",
+      "name": "Doom Prevails Collector's Edition",
+      "set_code": "MSC",
+      "release_date": "2026-06-26",
+      "source": "https://magic.wizards.com/en/news/announcements/marvel-super-heroes-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.038",
+      "name": "The Fantastic Four Collector's Edition",
+      "set_code": "MSC",
+      "release_date": "2026-06-26",
+      "source": "https://magic.wizards.com/en/news/announcements/marvel-super-heroes-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.041",
+      "name": "Wakanda Forever Collector's Edition",
+      "set_code": "MSC",
+      "release_date": "2026-06-26",
+      "source": "https://magic.wizards.com/en/news/announcements/marvel-super-heroes-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.042",
+      "name": "Federation Fleet Collector's Edition",
+      "set_code": "TRC",
+      "release_date": "2026-11-13",
+      "source": "https://magic.wizards.com/en/news/announcements/star-trek-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.044",
+      "name": "Klingon Fury Collector's Edition",
+      "set_code": "TRC",
+      "release_date": "2026-11-13",
+      "source": "https://magic.wizards.com/en/news/announcements/star-trek-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.043",
+      "name": "Landing Party Collector's Edition",
+      "set_code": "TRC",
+      "release_date": "2026-11-13",
+      "source": "https://magic.wizards.com/en/news/announcements/star-trek-commander-decklists",
+      "classification": "collectors_edition"
+    },
+    {
+      "deck_id": "PC-001.045",
+      "name": "We Are the Borg Collector's Edition",
+      "set_code": "TRC",
+      "release_date": "2026-11-13",
+      "source": "https://magic.wizards.com/en/news/announcements/star-trek-commander-decklists",
+      "classification": "collectors_edition"
+    }
+  ],
+  "scope": "Coverage by distinct stock product name against dated MTGJSON index. Edition printings and unofficial, digital-only, and non-Commander products are separate. Index completeness does not prove global release completeness."
+}

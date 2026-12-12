@@ -1,0 +1,113 @@
+{
+  "schema": "pc-001-phase2-exceptions/3",
+  "publisher": [
+    {
+      "deck_id": "PC-001.004",
+      "name": "Power Hungry",
+      "status": "original_publisher_evidence_gap",
+      "evidence_gap": "Publisher overview has 98 named cards and one unnamed commander slot. Fixture and MTGJSON supply Prossh and Savage Lands. No original primary list corroborating those two entries was recovered.",
+      "original_publisher_lead": "https://magic.wizards.com/en/content/power-hungry-commander-2013-card-set-archive",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/PowerHungry_C13.json",
+      "secondary_sha256": "1b38fbaa038bda96b47920293348f6b6423c03f8a74b74e11c9f994ab2c9d4ce"
+    },
+    {
+      "deck_id": "PC-001.127",
+      "name": "Built from Scratch",
+      "status": "original_publisher_evidence_gap",
+      "evidence_gap": "Wizards’ 2018 Commander Anthology Volume II list matches all 100 names and counts. The original 2014 deck page returned no usable listing. Reprint evidence is kept separate.",
+      "original_publisher_lead": "https://magic.wizards.com/en/products/card-set-archive/commander-2014/built-from-scratch",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/BuiltFromScratch_C14.json",
+      "secondary_sha256": "d6f39564c2192e1be4570c8d1c92f6398f0141a44a8d0fe2e6876af407bde51b"
+    },
+    {
+      "deck_id": "PC-001.128",
+      "name": "Forged in Stone",
+      "status": "original_publisher_evidence_gap",
+      "evidence_gap": "Wizards’ 2014 release notes confirm the deck and 100-card product. The original deck archive URL returned no usable card-level list. Pinned MTGJSON matches the 100-card fixture.",
+      "original_publisher_lead": "https://magic.wizards.com/en/products/card-set-archive/commander-2014/forged-in-stone",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/ForgedInStone_C14.json",
+      "secondary_sha256": "3e5fc514ec892d6e8c7c680b6b0ab00a21616d15aeaefba711f7f477ae05773c"
+    },
+    {
+      "deck_id": "PC-001.129",
+      "name": "Guided by Nature",
+      "status": "original_publisher_evidence_gap",
+      "evidence_gap": "Wizards’ 2014 release notes confirm the deck and 100-card product. The original deck archive URL returned no usable card-level list. Pinned MTGJSON matches the 100-card fixture.",
+      "original_publisher_lead": "https://magic.wizards.com/en/products/card-set-archive/commander-2014/guided-by-nature",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/GuidedByNature_C14.json",
+      "secondary_sha256": "f5d355ce1345173e285f9d86957edf6053b21d078f9bb61feaf67d5214e7addc"
+    },
+    {
+      "deck_id": "PC-001.130",
+      "name": "Peer Through Time",
+      "status": "original_publisher_evidence_gap",
+      "evidence_gap": "Wizards’ 2014 release notes confirm the deck and 100-card product. The original deck archive URL returned no usable card-level list. Pinned MTGJSON matches the 100-card fixture.",
+      "original_publisher_lead": "https://magic.wizards.com/en/products/card-set-archive/commander-2014/peer-through-time",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/PeerThroughTime_C14.json",
+      "secondary_sha256": "501cdf6a51825809eb6f8d54629a0b5a43584b4146f77e7b34920b233afbbcf0"
+    },
+    {
+      "deck_id": "PC-001.131",
+      "name": "Sworn to Darkness",
+      "status": "original_publisher_evidence_gap",
+      "evidence_gap": "Wizards’ 2014 release notes confirm the deck and 100-card product. The original deck archive URL returned no usable card-level list. Pinned MTGJSON matches the 100-card fixture.",
+      "original_publisher_lead": "https://magic.wizards.com/en/products/card-set-archive/commander-2014/sworn-to-darkness",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/SwornToDarkness_C14.json",
+      "secondary_sha256": "1d7f26b573060ccf7a1af0ee4ea9f04e66947170d99867a2ed0ce656d4544c2a"
+    },
+    {
+      "deck_id": "PC-001.132",
+      "name": "Evasive Maneuvers",
+      "status": "original_publisher_evidence_gap",
+      "evidence_gap": "99 named library cards match plus an unnamed publisher commander slot. A primary source naming Derevi in this specific original deck slot was not recovered.",
+      "original_publisher_lead": "https://magic.wizards.com/en/content/evasive-maneuvers-commander-2013-card-set-archive",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/EvasiveManeuvers_C13.json",
+      "secondary_sha256": "0950b2b0a2ac9d0df2712ebcc0d151396687950360889ac903476923b130dbd6"
+    },
+    {
+      "deck_id": "PC-001.134",
+      "name": "Mind Seize",
+      "status": "original_publisher_evidence_gap",
+      "evidence_gap": "99 named library cards match plus an unnamed publisher commander slot. A primary source naming Jeleva in this specific original deck slot was not recovered.",
+      "original_publisher_lead": "https://magic.wizards.com/en/content/mind-seize-commander-2013-card-set-archive",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/MindSeize_C13.json",
+      "secondary_sha256": "522cdc51fb7fc89581c0782914432725150e5a29214686c3b05c547db370e197"
+    },
+    {
+      "deck_id": "PC-001.135",
+      "name": "Nature of the Beast",
+      "status": "original_publisher_evidence_gap",
+      "evidence_gap": "99 named library cards match plus an unnamed publisher commander slot. A primary source naming Marath in this specific original deck slot was not recovered.",
+      "original_publisher_lead": "https://magic.wizards.com/en/content/nature-beast-commander-2013-card-set-archive",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/NatureOfTheBeast_C13.json",
+      "secondary_sha256": "ed3503a11a9e0ac8a946daca49cdfc7e57bb7abcd639c50ebe13ed2b3190ea5f"
+    }
+  ],
+  "angels": {
+    "deck_id": "PC-001.161",
+    "status": "publisher_single_designation_unattested",
+    "product": {
+      "url": "https://secretlair.wizards.com/us/en/product/865725/angels-they-re-just-like-us-but-cooler-and-with-wings",
+      "sha256": "0ddf93e29f30244ae5d9fbb2da96c7b78431f82f289682a5248acbf194865578"
+    },
+    "wizards_announcement": "https://magic.wizards.com/en/news/announcements/secret-lairs-next-commander-deck-takes-flight",
+    "publisher_contents": "Both foil meld components are included in the 100 and two display cards are separate. Gisela appears first in the store contents. Neither page explicitly identifies a single designated commander.",
+    "fingerprint_and_mtgjson_label": "Gisela, the Broken Blade",
+    "precon_catalog_label": "Bruna, the Fading Light",
+    "membership": "Both playable cards appear once, independently. Do not infer a paired commander configuration from the two display cards."
+  },
+  "other": [
+    {
+      "status": "blocked",
+      "detail": "Existing Codespace sign-in blocker. Archive bytes unavailable. Strict manifest verification pending."
+    },
+    {
+      "status": "pending",
+      "detail": "Original Archivist payload and rulings snapshot remain unavailable."
+    },
+    {
+      "status": "pending",
+      "detail": "Exact printings, Oracle resolution, rulings and semantic verification are separate tasks."
+    }
+  ]
+}
