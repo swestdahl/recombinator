@@ -1,0 +1,115 @@
+{
+  "schema": "pc-001-provisional/1",
+  "date": "2026-12-12",
+  "classification": "PROVISIONAL_LEAK",
+  "canonical_coverage_delta": 0,
+  "source_urls": [
+    "https://www.mtgoracle.gg/news/nauctis-commander-decklists-leaked",
+    "https://mtgrocks.com/mtg-nauctis-commander-leaks/"
+  ],
+  "source_status": "secondary reporting only; raw inventories not acquired",
+  "decks": [
+    {
+      "id": "PC-001-P.001",
+      "name": "Seal the Deal",
+      "reported_quantity": 100,
+      "commanders": [
+        "Gallorte, Hard Bargainer",
+        "The Cephaloporium"
+      ],
+      "hypotheses": [
+        "Symmetrical Treasure generation and asymmetric payoff conversion",
+        "Recipient identity constraints require final text",
+        "Ral noncreature throughput"
+      ],
+      "limits": [
+        "Opponent resource gain",
+        "Scheduled refresh"
+      ],
+      "stock_verified": false,
+      "oracle_verified": false,
+      "loop_status": "unqueried for exhaustive search; no verified loop",
+      "audit_status": "reconnaissance",
+      "commander_designation_verified": false
+    },
+    {
+      "id": "PC-001-P.002",
+      "name": "Merfolk Regiment",
+      "reported_quantity": 100,
+      "commanders": [
+        "Captain Hanno Corolean",
+        "Bala, Hammer of Halsia"
+      ],
+      "hypotheses": [
+        "Tapped end-step predicate; premature untap can disable deployment",
+        "Convoke as alternate tapping cost",
+        "Counter-to-token conversion"
+      ],
+      "limits": [
+        "Trigger order",
+        "Nontoken restriction reported for schooling"
+      ],
+      "stock_verified": false,
+      "oracle_verified": false,
+      "loop_status": "unqueried for exhaustive search; no verified loop",
+      "audit_status": "reconnaissance",
+      "commander_designation_verified": false
+    },
+    {
+      "id": "PC-001-P.003",
+      "name": "Blood in the Water",
+      "reported_quantity": 101,
+      "commanders": [
+        "Shredmouth, Captain's Shark",
+        "Carcha, War-Blooded"
+      ],
+      "hypotheses": [
+        "Command-zone resource generation",
+        "Blood discard into land-discard Shark payoff"
+      ],
+      "limits": [
+        "Mana, hand size, combat, readiness",
+        "Surplus entry unresolved"
+      ],
+      "stock_verified": false,
+      "oracle_verified": false,
+      "loop_status": "unqueried for exhaustive search; no verified loop",
+      "audit_status": "reconnaissance",
+      "commander_designation_verified": false
+    },
+    {
+      "id": "PC-001-P.004",
+      "name": "Terrors of the Abyss",
+      "reported_quantity": 61,
+      "commanders": [
+        "The Noble Serpent",
+        "Xeketh, Revenist Faithful"
+      ],
+      "hypotheses": [
+        "Reanimation versus emerge conversion",
+        "Delve competes for graveyard inventory",
+        "Hullbreaker Horror mana-positive loop search",
+        "Spiny Shipwrecker scheduled counter liquidation"
+      ],
+      "limits": [
+        "Missing inventory",
+        "Colored mana",
+        "Sacrifice availability"
+      ],
+      "stock_verified": false,
+      "oracle_verified": false,
+      "loop_status": "unqueried for exhaustive search; no verified loop",
+      "audit_status": "reconnaissance",
+      "commander_designation_verified": false
+    }
+  ],
+  "promotion_gates": [
+    "Acquire and preserve raw leak lists with provenance",
+    "Reconcile official exact quantities and variants",
+    "Verify commander designation and Oracle identities",
+    "Trace costs, starting states, ordinary and degraded cycles, closure and payoff",
+    "Repeat affected tests against final rules",
+    "Review explicit mapping to canonical IDs; no automatic merge"
+  ],
+  "production_validation": false
+}
