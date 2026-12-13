@@ -1,0 +1,62 @@
+{
+  "source": {
+    "pdf": "AAA Combos.pdf",
+    "sha256": "a7784f922db1b1c2c596e988d3ff6cafc466ed129a70bc6b2dc18b4d7c941411",
+    "pages": [
+      22,
+      35
+    ],
+    "card_snapshot": "card_database.json (user library, 2026-09-25)",
+    "card_sha256": "c0c6aa94b4568327585b1dba7a8501d077c3687e35b7a0a7962f3ba7745362e7",
+    "limitation": "Not verified against Fingerprint manifest; all 14 named records retrieved."
+  },
+  "status": "bounded arithmetic ledger executed; not full rules simulator",
+  "initial": {
+    "generic": 20,
+    "white": 1,
+    "opponent_life": 3,
+    "library": [],
+    "bounce_creature": "hand",
+    "altar": "battlefield",
+    "skulkin": "battlefield",
+    "chalice": "untapped",
+    "vessel": "untapped",
+    "ornament": "untapped",
+    "assumptions": "own creatures, main phase, no interference, no other Ornament controller"
+  },
+  "steps": [
+    "cast creature, tap Chalice before bounce",
+    "recast Chalice; opponent loses 1",
+    "pay 2 grant persist",
+    "sacrifice for CC, persist returns new object with -1/-1 counter; tap Vessel before bounce",
+    "sacrifice returned creature for CC",
+    "recast Vessel, bottom creature",
+    "pay 4 and tap Ornament; draw creature"
+  ],
+  "results": [
+    {
+      "name": "Glint Hawk",
+      "generic_delta": -6,
+      "white_delta": -1
+    },
+    {
+      "name": "Kor Skyfisher",
+      "generic_delta": -7,
+      "white_delta": -1
+    },
+    {
+      "name": "Aviary Mechanic",
+      "generic_delta": -7,
+      "white_delta": -1
+    }
+  ],
+  "closure": "Library and hand restored; Ornament tapped, so requires renewable untap before next cycle. Chalice and Vessel return untapped. No claim of standalone sustainable loop.",
+  "route_a": "Ghostly Flicker costs 2U; tapping Chalice before flicker yields C, net 1U with untapped Chalice restored. Flicker in graveyard before Archaeomancer trigger target selection. Life loss not damage.",
+  "negative_controls": [
+    "empty library draw before Vessel resolution loses game at next SBA",
+    "opponent controlling Ornament also draws",
+    "persist fails with preexisting -1/-1 counter",
+    "no untap means second Ornament activation unavailable"
+  ],
+  "next": "Integrate Dross untap scheduling, verify rules snapshot and Fingerprint manifest, execute full finite-life witness; reconcile existing assignments."
+}
