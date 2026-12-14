@@ -72,6 +72,17 @@ notes = {
 }
 ends = [2,5,8,11,14,17,20,23,27,31,34,37,41,45,46,49,52,56,60,64,67,71,74,83]
 batches = {b["batch"]:Path(b["path"]).name for b in p["batches"]}
+def screen(counts):
+    names=set(counts)
+    hits=sorted(names & gc)
+    quick=sorted(names & fast)
+    lands=sorted(names & set(rules["land_screen"]))
+    issues=sorted(names & set(rules["named_bans"]))
+    issues += [f"{n} x{q}" for n,q in counts.items() if q>1 and n.removeprefix("Snow-Covered ") not in "Forest Mountain Island Swamp Plains Wastes".split()]
+    base=5 if lands or len(hits)>6 or len(quick)>3 else 4 if quick or len(hits)>3 else 3 if hits else 2
+    return hits,quick,lands,issues,base
+
+
 rows = []
 for deck in sorted(decks,key=lambda x:x["id"]):
     i = int(deck["id"].split(".")[1])
@@ -86,13 +97,22 @@ for deck in sorted(decks,key=lambda x:x["id"]):
     for e in deck["entries"]:
         counts[e["name"].replace("’","'").split(" //")[0]] += e["quantity"]
     assert counts.total()==100
+    hits,quick,lands,issues,base = screen(counts)
+    if i == 168:
+        league = counts.copy()
+        remove, add = "Mossfire Valley", "Nissa, Voice of Zendikar"
+        assert league[remove] == 2 and not league[add]
+        league[remove] -= 1
+        league[add] += 1
+        assert league.total() == 100 and league[remove] == league[add] == 1
+        lgc, lfast, llands, problems, bracket = screen(league)
+        assert not (lgc or lfast or llands or problems) and bracket == 2
+        with open("br-001-league-overrides.csv","w",newline="",encoding="utf8") as stream:
+            writer = csv.writer(stream,lineterminator="\n")
+            writer.writerow(["id","deck","remove_one","add_one","total","list_screen","basis"])
+            writer.writerow([deck["id"],deck["name"],remove,add,league.total(),f"B{bracket}",
+                             "League restoration. Card identity inferred from missing Nissa story."])
     names=set(counts)
-    hits=sorted(names & gc)
-    quick=sorted(names & fast)
-    lands=sorted(names & set(rules["land_screen"]))
-    issues=sorted(names & set(rules["named_bans"]))
-    issues += [f"{n} x{q}" for n,q in counts.items() if q>1 and n.removeprefix("Snow-Covered ") not in "Forest Mountain Island Swamp Plains Wastes".split()]
-    base=5 if lands or len(hits)>6 or len(quick)>3 else 4 if quick or len(hits)>3 else 3 if hits else 2
     call="Hold" if issues else "B"+str(max(base,4 if i in pairs else 3 if i in clash or i in review else 2))
     reason=notes.get(i,clash.get(i,""))
     flag="List only"
