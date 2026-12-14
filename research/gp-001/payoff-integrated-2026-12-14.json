@@ -1,0 +1,4941 @@
+{
+  "source": {
+    "pdf_sha256": "a7784f922db1b1c2c596e988d3ff6cafc466ed129a70bc6b2dc18b4d7c941411",
+    "card_database_sha256": "c0c6aa94b4568327585b1dba7a8501d077c3687e35b7a0a7962f3ba7745362e7",
+    "pages": [
+      1,
+      63
+    ],
+    "prior": "2dac5aec20392a7257ecd585331c2c7ff13edd51"
+  },
+  "scope": "Executed abstract event/resource ledger, not full rules engine. Assumes already assembled AAA, Dross, unrestricted rock capable of C and W, payoff permanents; Prototype white, one +1 counter, Skulkin legal modular target; no interference, one opponent, same main phase. No-Dross control receives external mana to isolate untap. Rock C/W capability is an explicit abstract assumption, not a named card claim. No full stack simulation.",
+  "runs": [
+    {
+      "variant": "Glint Hawk",
+      "dross": true,
+      "stop": "opponent loses at SBA",
+      "final": {
+        "C": 18,
+        "W": 0,
+        "life": 0,
+        "ownLife": 23,
+        "ornamentReady": true,
+        "library": [],
+        "hand": null,
+        "prototypeCounters": 1,
+        "skulkinCounters": 33,
+        "chaliceReady": true,
+        "vesselReady": true,
+        "rockReady": false,
+        "serial": 35
+      },
+      "trace": [
+        {
+          "event": "initial; external two colorless and one white",
+          "state": {
+            "C": 2,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 0
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 3,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 0
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 3,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 1,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 1
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 4,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 1,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 1
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 4,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 2,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 2
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 5,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 2,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 2
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 5,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 3,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 3
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 6,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 3,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 3
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 6,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 4,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 4
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 7,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 4,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 4
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 7,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 5,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 5
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 8,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 5,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 5
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 8,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 6,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 6
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 9,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 6,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 6
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 9,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 7,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 7
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 10,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 7,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 7
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 10,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 8,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 8
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 11,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 8,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 8
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 11,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 9
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 12,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 9
+          }
+        },
+        {
+          "event": "cast creature, tap and bounce Chalice",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": false,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 9
+          }
+        },
+        {
+          "event": "Chalice enters, life loss",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 9
+          }
+        },
+        {
+          "event": "grant persist, sacrifice, return fresh creature with -1/-1",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 10
+          }
+        },
+        {
+          "event": "tap and bounce Vessel",
+          "state": {
+            "C": 11,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": false,
+            "serial": 10
+          }
+        },
+        {
+          "event": "sacrifice fresh creature, no persist",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": false,
+            "serial": 10
+          }
+        },
+        {
+          "event": "Vessel bottoms creature",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [
+              "Glint Hawk"
+            ],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 10
+          }
+        },
+        {
+          "event": "Ornament draw",
+          "state": {
+            "C": 6,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": false,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 10
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross ornament",
+          "state": {
+            "C": 6,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 10,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 11
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 6,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 11,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 12
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 7,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 11,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 12
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 7,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 12,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 13
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 8,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 12,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 13
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 8,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 13,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 14
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 13,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 14
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 14,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 15
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 14,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 15
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 15,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 16
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 11,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 15,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 16
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 11,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 16,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 17
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 16,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 17
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 17,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 18
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 17,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 18
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 18,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 19
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 14,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 18,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 19
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 14,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 19,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 20
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 19,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 20
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 20,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 21
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 16,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 20,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 21
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 16,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 22
+          }
+        },
+        {
+          "event": "cast creature, tap and bounce Chalice",
+          "state": {
+            "C": 17,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": false,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 22
+          }
+        },
+        {
+          "event": "Chalice enters, life loss",
+          "state": {
+            "C": 14,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 22
+          }
+        },
+        {
+          "event": "grant persist, sacrifice, return fresh creature with -1/-1",
+          "state": {
+            "C": 14,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 23
+          }
+        },
+        {
+          "event": "tap and bounce Vessel",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": false,
+            "serial": 23
+          }
+        },
+        {
+          "event": "sacrifice fresh creature, no persist",
+          "state": {
+            "C": 17,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": false,
+            "serial": 23
+          }
+        },
+        {
+          "event": "Vessel bottoms creature",
+          "state": {
+            "C": 14,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [
+              "Glint Hawk"
+            ],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 23
+          }
+        },
+        {
+          "event": "Ornament draw",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": false,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 23
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross ornament",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 22,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 24
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 23,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 25
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 11,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 23,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 25
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 11,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 24,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 26
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 24,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 26
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 25,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 27
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 25,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 27
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 26,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 28
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 14,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 26,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 28
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 14,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 27,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 29
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 27,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 29
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 28,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 30
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 16,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 28,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 30
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 16,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 29,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 31
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 17,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 29,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 31
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 17,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 30,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 32
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 18,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 30,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 32
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 18,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 31,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 33
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 19,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 31,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 33
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 19,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 32,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 34
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 20,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 32,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 34
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 20,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 33,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 35
+          }
+        },
+        {
+          "event": "cast creature, tap and bounce Chalice",
+          "state": {
+            "C": 21,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 33,
+            "chaliceReady": false,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 35
+          }
+        },
+        {
+          "event": "Chalice enters, life loss",
+          "state": {
+            "C": 18,
+            "W": 0,
+            "life": 0,
+            "ownLife": 23,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 33,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 35
+          }
+        }
+      ]
+    },
+    {
+      "variant": "Glint Hawk",
+      "dross": false,
+      "stop": "Ornament tapped",
+      "final": {
+        "C": 6,
+        "W": 0,
+        "life": 2,
+        "ownLife": 21,
+        "ornamentReady": false,
+        "library": [],
+        "hand": "Glint Hawk",
+        "prototypeCounters": 1,
+        "skulkinCounters": 0,
+        "chaliceReady": true,
+        "vesselReady": true,
+        "rockReady": true,
+        "serial": 1
+      },
+      "trace": [
+        {
+          "event": "initial; external two colorless and one white",
+          "state": {
+            "C": 2,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 0
+          }
+        },
+        {
+          "event": "cast creature, tap and bounce Chalice",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": false,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 0
+          }
+        },
+        {
+          "event": "Chalice enters, life loss",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 0
+          }
+        },
+        {
+          "event": "grant persist, sacrifice, return fresh creature with -1/-1",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 1
+          }
+        },
+        {
+          "event": "tap and bounce Vessel",
+          "state": {
+            "C": 11,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": true,
+            "serial": 1
+          }
+        },
+        {
+          "event": "sacrifice fresh creature, no persist",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": true,
+            "serial": 1
+          }
+        },
+        {
+          "event": "Vessel bottoms creature",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [
+              "Glint Hawk"
+            ],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 1
+          }
+        },
+        {
+          "event": "Ornament draw",
+          "state": {
+            "C": 6,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": false,
+            "library": [],
+            "hand": "Glint Hawk",
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 1
+          }
+        }
+      ]
+    },
+    {
+      "variant": "Kor Skyfisher",
+      "dross": true,
+      "stop": "opponent loses at SBA",
+      "final": {
+        "C": 15,
+        "W": 0,
+        "life": 0,
+        "ownLife": 23,
+        "ornamentReady": true,
+        "library": [],
+        "hand": null,
+        "prototypeCounters": 1,
+        "skulkinCounters": 33,
+        "chaliceReady": true,
+        "vesselReady": true,
+        "rockReady": false,
+        "serial": 35
+      },
+      "trace": [
+        {
+          "event": "initial; external two colorless and one white",
+          "state": {
+            "C": 2,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 0
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 3,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 0
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 3,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 1,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 1
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 4,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 1,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 1
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 4,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 2,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 2
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 5,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 2,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 2
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 5,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 3,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 3
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 6,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 3,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 3
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 6,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 4,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 4
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 7,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 4,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 4
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 7,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 5,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 5
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 8,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 5,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 5
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 8,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 6,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 6
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 9,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 6,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 6
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 9,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 7,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 7
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 10,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 7,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 7
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 10,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 8,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 8
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 11,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 8,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 8
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 11,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 9
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 12,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 9
+          }
+        },
+        {
+          "event": "cast creature, tap and bounce Chalice",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": false,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 9
+          }
+        },
+        {
+          "event": "Chalice enters, life loss",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 9
+          }
+        },
+        {
+          "event": "grant persist, sacrifice, return fresh creature with -1/-1",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 10
+          }
+        },
+        {
+          "event": "tap and bounce Vessel",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": false,
+            "serial": 10
+          }
+        },
+        {
+          "event": "sacrifice fresh creature, no persist",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": false,
+            "serial": 10
+          }
+        },
+        {
+          "event": "Vessel bottoms creature",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [
+              "Kor Skyfisher"
+            ],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 10
+          }
+        },
+        {
+          "event": "Ornament draw",
+          "state": {
+            "C": 5,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": false,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 10
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross ornament",
+          "state": {
+            "C": 5,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 10,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 11
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 5,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 11,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 12
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 6,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 11,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 12
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 6,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 12,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 13
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 7,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 12,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 13
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 7,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 13,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 14
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 8,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 13,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 14
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 8,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 14,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 15
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 14,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 15
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 15,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 16
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 15,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 16
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 16,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 17
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 11,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 16,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 17
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 11,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 17,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 18
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 17,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 18
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 18,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 19
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 18,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 19
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 19,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 20
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 14,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 19,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 20
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 14,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 20,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 21
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 20,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 21
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 22
+          }
+        },
+        {
+          "event": "cast creature, tap and bounce Chalice",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": false,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 22
+          }
+        },
+        {
+          "event": "Chalice enters, life loss",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 22
+          }
+        },
+        {
+          "event": "grant persist, sacrifice, return fresh creature with -1/-1",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 23
+          }
+        },
+        {
+          "event": "tap and bounce Vessel",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": false,
+            "serial": 23
+          }
+        },
+        {
+          "event": "sacrifice fresh creature, no persist",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": false,
+            "serial": 23
+          }
+        },
+        {
+          "event": "Vessel bottoms creature",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [
+              "Kor Skyfisher"
+            ],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 23
+          }
+        },
+        {
+          "event": "Ornament draw",
+          "state": {
+            "C": 8,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": false,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 23
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross ornament",
+          "state": {
+            "C": 8,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 22,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 24
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 8,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 23,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 25
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 23,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 25
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 24,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 26
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 24,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 26
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 25,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 27
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 11,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 25,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 27
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 11,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 26,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 28
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 26,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 28
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 27,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 29
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 27,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 29
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 28,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 30
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 14,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 28,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 30
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 14,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 29,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 31
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 29,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 31
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 30,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 32
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 16,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 30,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 32
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 16,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 31,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 33
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 17,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 31,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 33
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 17,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 32,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 34
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 18,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 32,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 34
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 18,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 33,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 35
+          }
+        },
+        {
+          "event": "cast creature, tap and bounce Chalice",
+          "state": {
+            "C": 18,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 33,
+            "chaliceReady": false,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 35
+          }
+        },
+        {
+          "event": "Chalice enters, life loss",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 0,
+            "ownLife": 23,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 33,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 35
+          }
+        }
+      ]
+    },
+    {
+      "variant": "Kor Skyfisher",
+      "dross": false,
+      "stop": "Ornament tapped",
+      "final": {
+        "C": 5,
+        "W": 0,
+        "life": 2,
+        "ownLife": 21,
+        "ornamentReady": false,
+        "library": [],
+        "hand": "Kor Skyfisher",
+        "prototypeCounters": 1,
+        "skulkinCounters": 0,
+        "chaliceReady": true,
+        "vesselReady": true,
+        "rockReady": true,
+        "serial": 1
+      },
+      "trace": [
+        {
+          "event": "initial; external two colorless and one white",
+          "state": {
+            "C": 2,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 0
+          }
+        },
+        {
+          "event": "cast creature, tap and bounce Chalice",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": false,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 0
+          }
+        },
+        {
+          "event": "Chalice enters, life loss",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 0
+          }
+        },
+        {
+          "event": "grant persist, sacrifice, return fresh creature with -1/-1",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 1
+          }
+        },
+        {
+          "event": "tap and bounce Vessel",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": true,
+            "serial": 1
+          }
+        },
+        {
+          "event": "sacrifice fresh creature, no persist",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": true,
+            "serial": 1
+          }
+        },
+        {
+          "event": "Vessel bottoms creature",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [
+              "Kor Skyfisher"
+            ],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 1
+          }
+        },
+        {
+          "event": "Ornament draw",
+          "state": {
+            "C": 5,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": false,
+            "library": [],
+            "hand": "Kor Skyfisher",
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 1
+          }
+        }
+      ]
+    },
+    {
+      "variant": "Aviary Mechanic",
+      "dross": true,
+      "stop": "opponent loses at SBA",
+      "final": {
+        "C": 15,
+        "W": 0,
+        "life": 0,
+        "ownLife": 23,
+        "ornamentReady": true,
+        "library": [],
+        "hand": null,
+        "prototypeCounters": 1,
+        "skulkinCounters": 33,
+        "chaliceReady": true,
+        "vesselReady": true,
+        "rockReady": false,
+        "serial": 35
+      },
+      "trace": [
+        {
+          "event": "initial; external two colorless and one white",
+          "state": {
+            "C": 2,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 0
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 3,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 0
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 3,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 1,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 1
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 4,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 1,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 1
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 4,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 2,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 2
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 5,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 2,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 2
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 5,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 3,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 3
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 6,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 3,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 3
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 6,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 4,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 4
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 7,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 4,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 4
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 7,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 5,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 5
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 8,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 5,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 5
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 8,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 6,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 6
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 9,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 6,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 6
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 9,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 7,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 7
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 10,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 7,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 7
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 10,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 8,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 8
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 11,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 8,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 8
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 11,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 9
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 12,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 9
+          }
+        },
+        {
+          "event": "cast creature, tap and bounce Chalice",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": false,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 9
+          }
+        },
+        {
+          "event": "Chalice enters, life loss",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 9
+          }
+        },
+        {
+          "event": "grant persist, sacrifice, return fresh creature with -1/-1",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 10
+          }
+        },
+        {
+          "event": "tap and bounce Vessel",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": false,
+            "serial": 10
+          }
+        },
+        {
+          "event": "sacrifice fresh creature, no persist",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": false,
+            "serial": 10
+          }
+        },
+        {
+          "event": "Vessel bottoms creature",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [
+              "Aviary Mechanic"
+            ],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 10
+          }
+        },
+        {
+          "event": "Ornament draw",
+          "state": {
+            "C": 5,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": false,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 9,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 10
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross ornament",
+          "state": {
+            "C": 5,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 10,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 11
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 5,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 11,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 12
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 6,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 11,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 12
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 6,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 12,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 13
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 7,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 12,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 13
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 7,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 13,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 14
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 8,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 13,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 14
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 8,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 14,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 15
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 14,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 15
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 15,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 16
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 15,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 16
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 16,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 17
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 11,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 16,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 17
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 11,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 17,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 18
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 17,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 18
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 18,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 19
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 18,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 19
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 19,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 20
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 14,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 19,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 20
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 14,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 20,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 21
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 20,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 21
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 22
+          }
+        },
+        {
+          "event": "cast creature, tap and bounce Chalice",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": false,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 22
+          }
+        },
+        {
+          "event": "Chalice enters, life loss",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 22
+          }
+        },
+        {
+          "event": "grant persist, sacrifice, return fresh creature with -1/-1",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 23
+          }
+        },
+        {
+          "event": "tap and bounce Vessel",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": false,
+            "serial": 23
+          }
+        },
+        {
+          "event": "sacrifice fresh creature, no persist",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": false,
+            "serial": 23
+          }
+        },
+        {
+          "event": "Vessel bottoms creature",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [
+              "Aviary Mechanic"
+            ],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 23
+          }
+        },
+        {
+          "event": "Ornament draw",
+          "state": {
+            "C": 8,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": false,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 21,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 23
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross ornament",
+          "state": {
+            "C": 8,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 22,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 24
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 8,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 23,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 25
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 23,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 25
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 24,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 26
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 24,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 26
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 25,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 27
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 11,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 25,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 27
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 11,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 26,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 28
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 26,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 28
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 27,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 29
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 27,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 29
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 13,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 28,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 30
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 14,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 28,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 30
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 14,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 29,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 31
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 29,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 31
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 30,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 32
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 16,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 30,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 32
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 16,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 31,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 33
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 17,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 31,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 33
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 17,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 32,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 34
+          }
+        },
+        {
+          "event": "tap unrestricted mana rock for colorless",
+          "state": {
+            "C": 18,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 32,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 34
+          }
+        },
+        {
+          "event": "Prototype persist and modular to Skulkin; Dross rock",
+          "state": {
+            "C": 18,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 33,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 35
+          }
+        },
+        {
+          "event": "cast creature, tap and bounce Chalice",
+          "state": {
+            "C": 18,
+            "W": 0,
+            "life": 1,
+            "ownLife": 22,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 33,
+            "chaliceReady": false,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 35
+          }
+        },
+        {
+          "event": "Chalice enters, life loss",
+          "state": {
+            "C": 15,
+            "W": 0,
+            "life": 0,
+            "ownLife": 23,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 33,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": false,
+            "serial": 35
+          }
+        }
+      ]
+    },
+    {
+      "variant": "Aviary Mechanic",
+      "dross": false,
+      "stop": "Ornament tapped",
+      "final": {
+        "C": 5,
+        "W": 0,
+        "life": 2,
+        "ownLife": 21,
+        "ornamentReady": false,
+        "library": [],
+        "hand": "Aviary Mechanic",
+        "prototypeCounters": 1,
+        "skulkinCounters": 0,
+        "chaliceReady": true,
+        "vesselReady": true,
+        "rockReady": true,
+        "serial": 1
+      },
+      "trace": [
+        {
+          "event": "initial; external two colorless and one white",
+          "state": {
+            "C": 2,
+            "W": 1,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 0
+          }
+        },
+        {
+          "event": "cast creature, tap and bounce Chalice",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 3,
+            "ownLife": 20,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": false,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 0
+          }
+        },
+        {
+          "event": "Chalice enters, life loss",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 0
+          }
+        },
+        {
+          "event": "grant persist, sacrifice, return fresh creature with -1/-1",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 1
+          }
+        },
+        {
+          "event": "tap and bounce Vessel",
+          "state": {
+            "C": 10,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": true,
+            "serial": 1
+          }
+        },
+        {
+          "event": "sacrifice fresh creature, no persist",
+          "state": {
+            "C": 12,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": false,
+            "rockReady": true,
+            "serial": 1
+          }
+        },
+        {
+          "event": "Vessel bottoms creature",
+          "state": {
+            "C": 9,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": true,
+            "library": [
+              "Aviary Mechanic"
+            ],
+            "hand": null,
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 1
+          }
+        },
+        {
+          "event": "Ornament draw",
+          "state": {
+            "C": 5,
+            "W": 0,
+            "life": 2,
+            "ownLife": 21,
+            "ornamentReady": false,
+            "library": [],
+            "hand": "Aviary Mechanic",
+            "prototypeCounters": 1,
+            "skulkinCounters": 0,
+            "chaliceReady": true,
+            "vesselReady": true,
+            "rockReady": true,
+            "serial": 1
+          }
+        }
+      ]
+    }
+  ],
+  "alternative_arithmetic": [
+    {
+      "reduction": 0,
+      "cost": 5,
+      "net": -1
+    },
+    {
+      "reduction": 1,
+      "cost": 3,
+      "net": 1
+    },
+    {
+      "reduction": 2,
+      "cost": 1,
+      "net": 3
+    }
+  ],
+  "source_corrections": [
+    "p42 must recast Myr Retriever, not Workshop Assistant, to close alternating recursion",
+    "p53 and p61 repeated Cryogen Relic draw finite without replenishment",
+    "p19 repeated search opportunities not infinite acquisitions",
+    "p45 commander tax grows by two per command-zone cast; finite mana reserve bounds repetitions",
+    "p48 Drake threshold four total mana with two blue sufficient for blue surplus; p55 Reversal threshold six total three blue sufficient for blue surplus; both manual derivations pending card authentication"
+  ],
+  "next": "Authenticate alternative cards and run exact startup and finite tutor witnesses; reconcile FP-SYS and XRA, then benchmark. Rules snapshot not independently re-read this run."
+}
