@@ -1,0 +1,179 @@
+id,deck,list_screen,initial,historical_factory,historical_league,revised_factory,revised_league,game_changers,factory_issue,land_review,turn_review,routes,assessment,evidence,source
+PC-001.001,Counter Blitz,B3,B3,B3,B3,B3,B3,Farewell,,,unassessed,,"Ballista, Gatta and Luzzu and Hardened Scales require three specific pieces. Farewell sets the list floor.",name_quantity_match,pc-001-batch-001.md
+PC-001.002,Family Matters,B2,B4,B4,B4,B4,B4,,,,unassessed,helm — renewable pair,equip before combat and exert each fresh copy,name_quantity_match,pc-001-batch-001.md
+PC-001.003,Blight Curse,B2,B3,B3,B3,B3,B3,,,,unassessed,snakes — assisted,hit self with first counter then kill spare body on second hit. Target old Snake before creating next. Ool draws can cap line,publisher_label_delta_stock_membership_corroborated,pc-001-batch-002.md
+PC-001.004,Power Hungry,B2,B3,B3,B3,B3,B3,,,,unassessed,beasts — assisted,Prossh can supply both. Net zero bodies,original_publisher_evidence_gap,pc-001-batch-002.md
+PC-001.005,Miracle Worker,B2,B4,B4,B4,B4,B4,,,,unassessed,arcade — renewable pair,each copy sees itself enter. Decline to stop,name_quantity_match,pc-001-batch-002.md
+PC-001.006,Animated Army,B2,B3,B3,B3,B3,B3,,,,unassessed,,"Kodama, Gruul Turf and Rampaging Baloths can recur. Warstorm Surge converts entries.",publisher_label_delta_stock_membership_corroborated,pc-001-batch-003.md
+PC-001.007,Mind Flayarrrs,B2,B3,B3,B3,B3,B3,,,,unassessed,,Hullbreaker and Sol Ring need a third spell. Unkicked Everflowing Chalice makes the cycle mana-positive.,name_quantity_match,pc-001-batch-003.md
+PC-001.008,Fae Dominion,B2,B3,B3,B3,B3,B3,,,,unassessed,,Hullbreaker and Ring need a third spell. Cloud of Faeries plus renewable lands changes the mana balance.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-003.md
+PC-001.009,Creative Energy,B3,B3,B4,B4,B4,B4,Farewell,,,unassessed,satya — renewable pair,bank 2 with Satya alone then 4 together. Let first token go. Resolve Satya before paying last Runner,name_quantity_match,pc-001-batch-004.md
+PC-001.010,Living Energy,B2,B3,B3,B3,B3,B3,,,,unassessed,basker — assisted,resolve Basker first with six creatures. Five spends one reserve each time,name_quantity_match,pc-001-batch-004.md
+PC-001.011,Squirreled Away,B2,B3,B3,B3,B3,B3,,,,unassessed,,"Brewmaster, Goose, Talent and Manufactor enable token recycling. Requires multiple specific pieces.",name_quantity_match,pc-001-batch-004.md
+PC-001.012,Mystic Intellect,Hold,Hold,Hold,Hold,Hold,Hold,,Dockside Extortionist,,unassessed,,Sevinne copy recursion also requires a seed spell. Reassess after legality repair.,name_quantity_match,pc-001-batch-005.md
+PC-001.013,Jeskai Striker,B2,B3,B3,B3,B3,B3,,,,unassessed,expansion — assisted,target seed with E then reverse E. Recast E at lower copy. Each top copy targets lower one. Retain seed target to stop,name_quantity_match,pc-001-batch-005.md
+PC-001.014,Multiverse Reforged,B2,B3,B4,B4,B4,B4,,,,unassessed,venser — renewable pair,N opponents. Entry controller retains trigger after donation. Target donated original and use spare trigger before renewal. No exit risks forced loop,published_stock_recovered_from_documented_league_build,pc-001-batch-005.md
+PC-001.015,Goblin Storm,B2,B3,B4,B4,B4,B4,,,,unassessed,haze — renewable pair,minimum 10 / 7 / 5 / 4 at 0 / 1 / 2 / 3+ prior spells. Artist cast this turn plus seven costs eleven total,publisher_label_delta_stock_membership_corroborated,pc-001-batch-006.md
+PC-001.016,World Shaper,B2,B2,B2,B2,B2,B2,,,,unassessed,,Gitrog and Dakmor cleanup milling depletes the library. No automatic unbounded cycle.,publisher_stock_recovered_by_delta,pc-001-batch-006.md
+PC-001.017,Draconic Rage,B2,B2,B2,B2,B2,B2,,,,unassessed,,Vrondiss needs a survival effect. The two named pieces alone do not close the loop.,name_quantity_match,pc-001-batch-006.md
+PC-001.018,Riders of Rohan,B2,B2,B2,B2,B2,B2,,,,unassessed,,Gilraen and Village Bell-Ringer lack the renewable creature mana in the reviewed list.,name_quantity_match,pc-001-batch-007.md
+PC-001.019,Blast from the Past,B2,B2,B2,B2,B2,B2,,,,unassessed,,Adric needs renewable creature mana to copy the Doctor trigger repeatedly.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-007.md
+PC-001.020,Counter Intelligence,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-007.md
+PC-001.021,Food and Fellowship,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-008.md
+PC-001.022,Elven Council,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-008.md
+PC-001.023,The Hosts of Mordor,B3,B3,B3,B3,B3,B3,Notion Thief,,,unassessed,,Game Changer minimum only.,name_quantity_match,pc-001-batch-008.md
+PC-001.024,Necron Dynasties,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-009.md
+PC-001.025,The Ruinous Powers,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-009.md
+PC-001.026,Forces of the Imperium,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-009.md
+PC-001.027,Tyranid Swarm,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-009.md
+PC-001.028,Scrappy Survivors,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-010.md
+PC-001.029,Mutant Menace,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-010.md
+PC-001.030,Science!,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-010.md
+PC-001.031,"Hail, Caesar",B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-010.md
+PC-001.032,Timey-Wimey,B3,B3,B3,B3,B3,B3,Farewell,,,unassessed,,Game Changer minimum only.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-011.md
+PC-001.033,Paradox Power,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-011.md
+PC-001.034,Masters of Evil,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-011.md
+PC-001.035,Limit Break,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-012.md
+PC-001.036,Revival Trance,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-012.md
+PC-001.037,Scions & Spellcraft,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-012.md
+PC-001.038,The Fantastic Four,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-013.md
+PC-001.039,Doom Prevails,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-013.md
+PC-001.040,Avengers Assemble,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-013.md
+PC-001.041,Wakanda Forever,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-013.md
+PC-001.042,Federation Fleet,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-014.md
+PC-001.043,Landing Party,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-014.md
+PC-001.044,Klingon Fury,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-014.md
+PC-001.045,We Are the Borg,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-014.md
+PC-001.046,Peace Offering,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-015.md
+PC-001.047,Death Toll,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-016.md
+PC-001.048,Endless Punishment,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-016.md
+PC-001.049,Jump Scare!,B2,B3,B3,B3,B3,B3,,,,unassessed,,Zimone land and face-up recurrence needs multiple specific pieces. Stock damage conversion available.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-016.md
+PC-001.050,Graveyard Overdrive,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-017.md
+PC-001.051,Tricky Terrain,B2,B2,B2,B2,B2,B2,,,Terastodon — limited three total per entry,unassessed,stage — finite threat | mirror — finite threat,keep counter-free copy under legend rule. Sacrifice on resolution | keep counter-free Mirror under legend rule. Copy Land enters with counters instead,name_quantity_match,pc-001-batch-017.md
+PC-001.052,Eldrazi Incursion,B2,B3,B3,B3,B3,B3,,,,unassessed,,Ulalek and Glaring Fleshraker need additional spells and stack setup to regenerate Spawn.,name_quantity_match,pc-001-batch-017.md
+PC-001.053,Quick Draw,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-018.md
+PC-001.054,Most Wanted,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-018.md
+PC-001.055,Grand Larceny,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-018.md
+PC-001.056,Desert Bloom,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-018.md
+PC-001.057,Deadly Disguise,B3,B3,B3,B3,B3,B3,Jeska's Will | Seedborn Muse,,,unassessed,,Game Changer minimum only.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-019.md
+PC-001.058,Revenant Recon,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-019.md
+PC-001.059,Deep Clue Sea,B3,B3,B3,B3,B3,B3,Farewell,,,unassessed,,Game Changer minimum only.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-019.md
+PC-001.060,Blame Game,B2,B3,B3,B3,B3,B3,,,,unassessed,reckoner — assisted,target self then exit to player. Goad cannot force a block,publisher_label_delta_stock_membership_corroborated,pc-001-batch-019.md
+PC-001.061,Veloci-Ramp-Tor,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-020.md
+PC-001.062,Blood Rites,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-020.md
+PC-001.063,Ahoy Mateys,B2,B2,B2,B2,B2,B2,,,,Navigator recycling,,Timestream Navigator warrants a repeated-turn check if deliberately recycled.,name_quantity_match,pc-001-batch-020.md
+PC-001.064,Explorers of the Deep,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-020.md
+PC-001.065,Witherbloom Pestilence,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-021.md
+PC-001.066,Virtue and Valor,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-021.md
+PC-001.067,20 Ways to Win,B3,B4,B4,B4,B4,B4,Seedborn Muse,,,unassessed,vision — finite win | growth — finite win | aria — finite win | life — finite win,keep at least four through end step trigger resolution | X=20 burst example. Resolve growth trigger before upkeep and retain counters | X=19 burst example. At upkeep Aria adds one before final check | X=5 before upkeep. Maintain 50 through trigger resolution,name_quantity_match,pc-001-batch-021.md
+PC-001.068,Quandrix Unlimited,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-022.md
+PC-001.069,Everyone's Invited!,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-022.md
+PC-001.070,Dance of the Elements,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-022.md
+PC-001.071,Turtle Power!,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-022.md
+PC-001.072,Lorehold Spirit,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-023.md
+PC-001.073,Prismari Artistry,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-023.md
+PC-001.074,Silverquill Influence,B2,B3,B3,B3,B3,B3,,,,unassessed,,"Fallen Ideal, Screams from Within and Ajani's Chosen form a three-piece line.",publisher_label_delta_stock_membership_corroborated,pc-001-batch-023.md
+PC-001.075,Eldrazi Unbound,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-phase2-eldrazi-unbound-audit-v1.md
+PC-001.076,Enduring Enchantments,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-phase2-enduring-enchantments-audit-v1.md
+PC-001.077,Planeswalker Party,B3,B3,B3,B3,B3,B3,"Narset, Parter of Veils",,,unassessed,,Game Changer minimum only.,name_quantity_match,pc-001-phase2-planeswalker-party-audit-v1.md
+PC-001.078,Sliver Swarm,B2,B3,B3,B3,B3,B3,,,,unassessed,,"Sliver grants, life, haste and a recastable body compete for resources. See the Phase II audit.",name_quantity_match,pc-001-phase2-sliver-swarm-audit-v1.md
+PC-001.079,Obscura Operation,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-phase2-obscura-operation-audit-v1.md
+PC-001.080,Maestros Massacre,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-phase2-maestros-massacre-audit-v1.md
+PC-001.081,Riveteers Rampage,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-phase2-riveteers-rampage-audit-v1.md
+PC-001.082,Cabaretti Cacophony,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-phase2-cabaretti-cacophony-audit-v1.md
+PC-001.083,Bedecked Brokers,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-continuation-024-025.md
+PC-001.084,Coven Counters,B2,B2,B2,B2,B2,B2,,,,unassessed,,One Enduring Scalelord. The reviewed interaction lacks the second copy.,name_quantity_match,pc-001-batch-026.md
+PC-001.085,Undead Unleashed,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-026.md
+PC-001.086,Spirit Squadron,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-026.md
+PC-001.087,Vampiric Bloodline,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-026.md
+PC-001.088,Aura of Courage,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-027.md
+PC-001.089,Dungeons of Death,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,direct_publisher_match,pc-001-batch-027.md
+PC-001.090,Planar Portal,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-027.md
+PC-001.091,Lorehold Legacies,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-028.md
+PC-001.092,Prismari Performance,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-028.md
+PC-001.093,Silverquill Statement,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-028.md
+PC-001.094,Quantum Quandrix,B2,B2,B2,B2,B2,B2,,,Terastodon — limited three total per entry,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-028.md
+PC-001.095,Witherbloom Witchcraft,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-028.md
+PC-001.096,Elven Empire,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-029.md
+PC-001.097,Phantom Premonition,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-029.md
+PC-001.098,Land's Wrath,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-029.md
+PC-001.099,Sneak Attack,B3,B3,B3,B3,B3,B3,Notion Thief,,,Throng prowl and recursion,,Notorious Throng gives a conditional turn. Repeated use would require separate review.,name_quantity_match,pc-001-batch-029.md
+PC-001.100,Arm for Battle,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-030.md
+PC-001.101,Reap the Tides,B2,B2,B2,B2,B2,B2,,,Terastodon — limited three total per entry,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-030.md
+PC-001.102,Enhanced Evolution,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,primary_name_quantity_match,pc-001-batch-030.md
+PC-001.103,Symbiotic Swarm,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,direct_publisher_match,pc-001-batch-030.md
+PC-001.104,Timeless Wisdom,B3,B3,B3,B3,B3,B3,Fierce Guardianship,,,unassessed,,Game Changer minimum only.,primary_name_quantity_match,pc-001-batch-030.md
+PC-001.105,Arcane Maelstrom,B3,B3,B3,B3,B3,B3,Crop Rotation,,,unassessed,,"Recheck PC-D307. Dualcaster Mage has flash, but copying an ordinary instant does not itself close the loop.",direct_publisher_match,pc-001-batch-030.md
+PC-001.106,Faceless Menace,B3,B3,B3,B3,B3,B3,Seedborn Muse,,,unassessed,,Game Changer minimum only.,name_quantity_match,pc-001-batch-031.md
+PC-001.107,Merciless Rage,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-031.md
+PC-001.108,Primal Genesis,B2,B2,B2,B2,B2,B2,,,Tectonic Hellion — limited land leaders sacrifice two per attack,unassessed,,Tectonic Hellion pressures land leaders. Review repeated attacks separately.,name_quantity_match,pc-001-batch-031.md
+PC-001.109,Adaptive Enchantment,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-032.md
+PC-001.110,Exquisite Invention,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,direct_publisher_match,pc-001-batch-032.md
+PC-001.111,Nature's Vengeance,B2,B2,B2,B2,B3,B3,,,,unassessed,fury — assisted,target seed then target original Fury with cast-trigger copy. Repeat targeting original. Retain seed target to exit,publisher_label_delta_stock_membership_corroborated,pc-001-batch-032.md
+PC-001.112,Subjective Reality,B2,B2,B2,B2,B2,B2,,,Magus of the Balance — review disparity and deliberate sacrifice plan,unassessed,,Magus of the Balance can force broad land sacrifices given a large land disparity. Discuss B5.,name_quantity_match,pc-001-batch-032.md
+PC-001.113,Draconic Domination,B2,B3,B3,B3,B3,B3,,,,unassessed,,Charger costs seven and Ventmaw supplies six. A third enabler is needed to close the deficit.,name_quantity_match,pc-001-batch-033.md
+PC-001.114,Feline Ferocity,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-033.md
+PC-001.115,Vampiric Bloodlust,B3,B3,B3,B3,B3,B3,Teferi's Protection,,,unassessed,tribute — assisted,kick and target same player with Bond,name_quantity_match,pc-001-batch-033.md
+PC-001.116,Arcane Wizardry,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-033.md
+PC-001.117,Breed Lethality,B2,B3,B3,B3,B3,B3,,,,unassessed,image — assisted,existing counters do not copy. Ghave can supply seed after copy,name_quantity_match,pc-001-batch-034.md
+PC-001.118,Invent Superiority,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-034.md
+PC-001.119,Entropic Uprising,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-034.md
+PC-001.120,Open Hostility,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-034.md
+PC-001.121,Stalwart Unity,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,direct_publisher_match,pc-001-batch-034.md
+PC-001.122,Call the Spirits,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-035.md
+PC-001.123,Seize Control,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-035.md
+PC-001.124,Plunder the Graves,B2,B2,B2,B2,B2,B2,,,Terastodon — limited three total per entry,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-035.md
+PC-001.125,Wade into Battle,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-035.md
+PC-001.126,Swell the Host,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-035.md
+PC-001.127,Built from Scratch,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,original_publisher_evidence_gap,pc-001-batch-036.md
+PC-001.128,Forged in Stone,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,original_publisher_evidence_gap,pc-001-batch-036.md
+PC-001.129,Guided by Nature,B2,B2,B2,B2,B2,B2,,,Terastodon — limited three total per entry | Wave of Vitriol — review basic supply after sacrifices,unassessed,,No screened escalation. Gameplay pace unmeasured.,original_publisher_evidence_gap,pc-001-batch-036.md
+PC-001.130,Peer Through Time,B3,B3,B3,B3,B3,B3,Cyclonic Rift,,,unassessed,,Game Changer minimum only.,original_publisher_evidence_gap,pc-001-batch-036.md
+PC-001.131,Sworn to Darkness,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,original_publisher_evidence_gap,pc-001-batch-036.md
+PC-001.132,Evasive Maneuvers,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,original_publisher_evidence_gap,pc-001-batch-037.md
+PC-001.133,Eternal Bargain,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,direct_publisher_match,pc-001-batch-037.md
+PC-001.134,Mind Seize,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,original_publisher_evidence_gap,pc-001-batch-037.md
+PC-001.135,Nature of the Beast,B2,B2,B2,B2,B2,B2,,,From the Ashes — review basic supply after destruction,unassessed,,From the Ashes offers replacement basics. Check the table's exposure.,original_publisher_evidence_gap,pc-001-batch-037.md
+PC-001.136,Heavenly Inferno,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,direct_publisher_match,pc-001-batch-038.md
+PC-001.137,Mirror Mastery,B5,B5,B5,B5,B5,B5,,,Ruination — B5 explicit mass destruction,unassessed,,"Ruination destroys nonbasic lands, a published example of mass land denial.",direct_publisher_match,pc-001-batch-038.md
+PC-001.138,Counterpunch,B3,B3,B3,B3,B3,B3,Aura Shards,,,unassessed,,Game Changer minimum only.,direct_publisher_match,pc-001-batch-038.md
+PC-001.139,Political Puppets,Hold,Hold,Hold,Hold,Hold,Hold,,Trade Secrets,"Numot, the Devastator — limited two per hit",unassessed,,Repair the list and rerun.,direct_publisher_match,pc-001-batch-038.md
+PC-001.140,Devour for Power,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,direct_publisher_match_explicit_face_label,pc-001-batch-038.md
+PC-001.141,Call for Backup,B2,B3,B3,B3,B3,B3,,,,unassessed,flame — assisted,Township before token exile. Decline to stop,publisher_label_delta_stock_membership_corroborated,pc-001-batch-039.md
+PC-001.142,Cavalry Charge,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-039.md
+PC-001.143,Divine Convocation,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-039.md
+PC-001.144,Growing Threat,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-039.md
+PC-001.145,Tinker Time,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-039.md
+PC-001.146,First Flight,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-040.md
+PC-001.147,Grave Danger,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-040.md
+PC-001.148,Chaos Incarnate,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-040.md
+PC-001.149,Draconic Destruction,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-040.md
+PC-001.150,Token Triumph,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-040.md
+PC-001.151,Calling All Angels,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-041.md
+PC-001.152,Keen Engineering,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-041.md
+PC-001.153,Wretched Ranks,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-041.md
+PC-001.154,Reign of Dragons,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-041.md
+PC-001.155,Tramplesaurus Rex,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-041.md
+PC-001.156,Draconic Dissent,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-042.md
+PC-001.157,Exit from Exile,B3,B3,B3,B3,B3,B3,Jeska's Will,,,unassessed,,Game Changer minimum only.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-042.md
+PC-001.158,Party Time,B2,B2,B2,B2,B2,B2,,,Magus of the Balance — review disparity and deliberate sacrifice plan,unassessed,,Magus of the Balance can force broad land sacrifices given a large land disparity. Discuss B5.,name_quantity_match,pc-001-batch-042.md
+PC-001.159,Eternal Might,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-043.md
+PC-001.160,Ruthless Regiment,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,primary_name_quantity_match,pc-001-batch-043.md
+PC-001.161,Angels: They're Just Like Us but Cooler and with Wings,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,primary_name_quantity_match_face_label_open,pc-001-batch-044.md
+PC-001.162,From Cute to Brute,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-044.md
+PC-001.163,Hatsune Miku,B5,B5,B5,B5,B5,B5,,,"Vorinclex, Voice of Hunger — B5 inferred recurrent untap suppression",unassessed,,Vorinclex can keep every opposing land tapped for mana from untapping next turn. Conservative land-denial call.,name_quantity_match,pc-001-batch-044.md
+PC-001.164,"Heads I Win, Tails You Lose",B3,B3,B3,B3,B3,B3,Gamble,,,Ral ultimate alone insufficient,,Ral Zarek alone does not demonstrate a plan for multiple extra turns.,name_quantity_match,pc-001-batch-044.md
+PC-001.165,Odds and Ends,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-044.md
+PC-001.166,Raining Cats and Dogs,B2,B2,B2,B2,B2,B2,,,Warp World — review asymmetric reset and replacement variance,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-044.md
+PC-001.167,Buckle Up,B2,B2,B2,B2,B2,B2,,,,unassessed,,Shorikai draws and makes Pilots. Drumbellower needs a creature at untap. Crew expires at end of turn.,direct_publisher_match,pc-001-batch-045.md
+PC-001.168,Upgrades Unleashed,Hold,Hold,Hold,B2,Hold,B2,,Mossfire Valley x2,,unassessed,,Repair the list and rerun.,name_quantity_match,pc-001-batch-045.md
+PC-001.169,Corrupting Influence,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-045.md
+PC-001.170,Rebellion Rising,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-045.md
+PC-001.171,Legends' Legacy,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-046.md
+PC-001.172,Painbow,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-046.md
+PC-001.173,Mishra's Burnished Banner,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-046.md
+PC-001.174,Urza's Iron Alliance,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-046.md
+PC-001.175,Abzan Armor,B3,B3,B3,B3,B3,B3,Seedborn Muse,,,unassessed,,Game Changer minimum only.,name_quantity_match,pc-001-batch-047.md
+PC-001.176,Mardu Surge,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-047.md
+PC-001.177,Sultai Arisen,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,name_quantity_match,pc-001-batch-047.md
+PC-001.178,Temur Roar,B2,B2,B2,B2,B2,B2,,,,unassessed,,No screened escalation. Gameplay pace unmeasured.,publisher_label_delta_stock_membership_corroborated,pc-001-batch-047.md
