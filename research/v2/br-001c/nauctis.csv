@@ -1,0 +1,5 @@
+id,deck,reported_before,observed,status,league,game_changers,named_bans,land_watch,issue,alias_100_scenario,floor,discussion,planned_pairs,routes
+PC-001-P.001,Seal the Deal,100,100,PROVISIONAL_LEAK,unlisted,,,,,,B2,B2,0,bargain;forge;tyrant
+PC-001-P.002,Merfolk Regiment,100,100,PROVISIONAL_LEAK,unlisted,,,,,,B2,B2,0,hanno;school;pilgrimage
+PC-001-P.003,Blood in the Water,101,101,PROVISIONAL_LEAK,unlisted,,,,unresolved quantity and duplicate Spawn of Kalekao / Jaws,B2,Hold,Hold,0,blood;echo
+PC-001-P.004,Terrors of the Abyss,61,100,PROVISIONAL_LEAK,unlisted,,,,,,B2,B3,0,serpent;rocks

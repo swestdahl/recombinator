@@ -1,0 +1,1286 @@
+[
+  {
+    "id": "PC-001-P.001",
+    "name": "Seal the Deal",
+    "prior_report": 100,
+    "entries": [
+      [
+        1,
+        "Gallorte, Hard Bargainer"
+      ],
+      [
+        1,
+        "Academy Manufactor"
+      ],
+      [
+        1,
+        "Agitator Ant"
+      ],
+      [
+        1,
+        "Angel of Indemnity"
+      ],
+      [
+        1,
+        "Angel of the Ruins"
+      ],
+      [
+        1,
+        "Combustible Gearhulk"
+      ],
+      [
+        1,
+        "Crime Novelist"
+      ],
+      [
+        1,
+        "Fiendish Duo"
+      ],
+      [
+        1,
+        "Generous Plunderer"
+      ],
+      [
+        1,
+        "Gisela, Blade of Goldnight"
+      ],
+      [
+        1,
+        "Hellkite Tyrant"
+      ],
+      [
+        1,
+        "Highcliff Felidar"
+      ],
+      [
+        1,
+        "Orthion, Hero of Lavabrink"
+      ],
+      [
+        1,
+        "Orzhov Advokist"
+      ],
+      [
+        1,
+        "Pain Distributor"
+      ],
+      [
+        1,
+        "Reckless Fireweaver"
+      ],
+      [
+        1,
+        "Sardian Avenger"
+      ],
+      [
+        1,
+        "Sonya Gomez, Learning Together"
+      ],
+      [
+        1,
+        "Zetalpa, Primal Dawn"
+      ],
+      [
+        1,
+        "Anzrag's Rampage"
+      ],
+      [
+        1,
+        "Cut a Deal"
+      ],
+      [
+        1,
+        "Excavation Technique"
+      ],
+      [
+        1,
+        "Promise of Loyalty"
+      ],
+      [
+        1,
+        "Secret Rendezvous"
+      ],
+      [
+        1,
+        "Seize the Spoils"
+      ],
+      [
+        1,
+        "Starfall Invocation"
+      ],
+      [
+        1,
+        "Tempt with Bunnies"
+      ],
+      [
+        1,
+        "Big Score"
+      ],
+      [
+        1,
+        "Generous Gift"
+      ],
+      [
+        1,
+        "Perch Protection"
+      ],
+      [
+        1,
+        "Alchemist's Talent"
+      ],
+      [
+        1,
+        "Ghirapur Aether Grid"
+      ],
+      [
+        1,
+        "Noble Heritage"
+      ],
+      [
+        1,
+        "Rain of Riches"
+      ],
+      [
+        1,
+        "Shiny Impetus"
+      ],
+      [
+        1,
+        "Showdown of the Skalds"
+      ],
+      [
+        1,
+        "Smuggler's Share"
+      ],
+      [
+        1,
+        "Spiteful Banditry"
+      ],
+      [
+        1,
+        "Arcane Signet"
+      ],
+      [
+        1,
+        "Collector's Cage"
+      ],
+      [
+        1,
+        "Cursed Mirror"
+      ],
+      [
+        1,
+        "Inspiring Statuary"
+      ],
+      [
+        1,
+        "Noble's Purse"
+      ],
+      [
+        1,
+        "Sol Ring"
+      ],
+      [
+        1,
+        "Tarrian's Soulcleaver"
+      ],
+      [
+        1,
+        "Tempting Contract"
+      ],
+      [
+        1,
+        "The Reaver Cleaver"
+      ],
+      [
+        1,
+        "Thought Vessel"
+      ],
+      [
+        1,
+        "Trading Post"
+      ],
+      [
+        1,
+        "Battlefield Forge"
+      ],
+      [
+        1,
+        "Clifftop Retreat"
+      ],
+      [
+        1,
+        "Command Tower"
+      ],
+      [
+        1,
+        "Demolition Field"
+      ],
+      [
+        1,
+        "Exotic Orchard"
+      ],
+      [
+        1,
+        "Field of Ruin"
+      ],
+      [
+        1,
+        "Furycalm Snarl"
+      ],
+      [
+        1,
+        "Glittering Massif"
+      ],
+      [
+        1,
+        "Guildmages' Forum"
+      ],
+      [
+        1,
+        "Opal Palace"
+      ],
+      [
+        1,
+        "Radiant Summit"
+      ],
+      [
+        1,
+        "Rogue's Passage"
+      ],
+      [
+        1,
+        "Rugged Prairie"
+      ],
+      [
+        1,
+        "Sunscorched Divide"
+      ],
+      [
+        1,
+        "Temple of Triumph"
+      ],
+      [
+        1,
+        "Turbulent Steppe"
+      ],
+      [
+        12,
+        "Mountain"
+      ],
+      [
+        12,
+        "Plains"
+      ],
+      [
+        1,
+        "Acolyte of Cambra"
+      ],
+      [
+        1,
+        "Anthrozoan"
+      ],
+      [
+        1,
+        "Careful Crafter"
+      ],
+      [
+        1,
+        "Catamarine Covenant"
+      ],
+      [
+        1,
+        "Hulldown Artisan"
+      ],
+      [
+        1,
+        "Lure of Riches"
+      ],
+      [
+        1,
+        "Mobile Emporium"
+      ],
+      [
+        1,
+        "Pinneon Negotiators"
+      ],
+      [
+        1,
+        "Ral, Charting a Course"
+      ],
+      [
+        1,
+        "Ruptra, the Righteous Fury"
+      ],
+      [
+        1,
+        "The Cephaloporium"
+      ]
+    ]
+  },
+  {
+    "id": "PC-001-P.002",
+    "name": "Merfolk Regiment",
+    "prior_report": 100,
+    "entries": [
+      [
+        1,
+        "Captain Hanno Corolean"
+      ],
+      [
+        1,
+        "Cold-Eyed Selkie"
+      ],
+      [
+        1,
+        "Deepchannel Duelist"
+      ],
+      [
+        1,
+        "Deeproot Elite"
+      ],
+      [
+        1,
+        "Deeproot Historian"
+      ],
+      [
+        1,
+        "Eclipsed Merrow"
+      ],
+      [
+        1,
+        "Emperor Mihail II"
+      ],
+      [
+        1,
+        "Floodpits Drowner"
+      ],
+      [
+        1,
+        "Hakbal of the Surging Soul"
+      ],
+      [
+        1,
+        "Kumena, Tyrant of Orazca"
+      ],
+      [
+        1,
+        "Masked Vandal"
+      ],
+      [
+        1,
+        "Master of the Pearl Trident"
+      ],
+      [
+        1,
+        "Meanders Guide"
+      ],
+      [
+        1,
+        "Merfolk Mistbinder"
+      ],
+      [
+        1,
+        "Merfolk Sovereign"
+      ],
+      [
+        1,
+        "Merrow Reejerey"
+      ],
+      [
+        1,
+        "Mirror Entity"
+      ],
+      [
+        1,
+        "Mist Dancer"
+      ],
+      [
+        1,
+        "Omni-Changeling"
+      ],
+      [
+        1,
+        "Prime Speaker Zegana"
+      ],
+      [
+        1,
+        "Realmwalker"
+      ],
+      [
+        1,
+        "Seafloor Oracle"
+      ],
+      [
+        1,
+        "Singer of Swift Rivers"
+      ],
+      [
+        1,
+        "Stonybrook Banneret"
+      ],
+      [
+        1,
+        "Svyelun of Sea and Sky"
+      ],
+      [
+        1,
+        "Sygg, River Guide"
+      ],
+      [
+        1,
+        "Tatyova, Benthic Druid"
+      ],
+      [
+        1,
+        "Thieving Skydiver"
+      ],
+      [
+        1,
+        "Tishana's Tidebinder"
+      ],
+      [
+        1,
+        "Tishana, Voice of Thunder"
+      ],
+      [
+        1,
+        "True-Name Nemesis"
+      ],
+      [
+        1,
+        "Vodalian Hexcatcher"
+      ],
+      [
+        1,
+        "Vodalian Wave-Knight"
+      ],
+      [
+        1,
+        "Austere Command"
+      ],
+      [
+        1,
+        "Chart a Course"
+      ],
+      [
+        1,
+        "Cleansing Nova"
+      ],
+      [
+        1,
+        "Farseek"
+      ],
+      [
+        1,
+        "Nature's Lore"
+      ],
+      [
+        1,
+        "Three Visits"
+      ],
+      [
+        1,
+        "Benefactor's Draught"
+      ],
+      [
+        1,
+        "Meeting of Minds"
+      ],
+      [
+        1,
+        "Path to Exile"
+      ],
+      [
+        1,
+        "Swords to Plowshares"
+      ],
+      [
+        1,
+        "Deeproot Pilgrimage"
+      ],
+      [
+        1,
+        "Deeproot Waters"
+      ],
+      [
+        1,
+        "Merrow Commerce"
+      ],
+      [
+        1,
+        "Arcane Signet"
+      ],
+      [
+        1,
+        "Herald's Horn"
+      ],
+      [
+        1,
+        "Patchwork Banner"
+      ],
+      [
+        1,
+        "Sol Ring"
+      ],
+      [
+        1,
+        "Vanquisher's Banner"
+      ],
+      [
+        1,
+        "Canopy Vista"
+      ],
+      [
+        1,
+        "Command Tower"
+      ],
+      [
+        1,
+        "Eclipsed Realms"
+      ],
+      [
+        1,
+        "Exotic Orchard"
+      ],
+      [
+        1,
+        "Irrigated Farmland"
+      ],
+      [
+        1,
+        "Prairie Stream"
+      ],
+      [
+        1,
+        "Rain-Slicked Copse"
+      ],
+      [
+        1,
+        "Scattered Groves"
+      ],
+      [
+        1,
+        "Secluded Courtyard"
+      ],
+      [
+        1,
+        "Sodden Verdure"
+      ],
+      [
+        1,
+        "Unclaimed Territory"
+      ],
+      [
+        1,
+        "Wanderwine Hub"
+      ],
+      [
+        8,
+        "Forest"
+      ],
+      [
+        9,
+        "Island"
+      ],
+      [
+        8,
+        "Plains"
+      ],
+      [
+        1,
+        "Bala, Hammer of Halsia"
+      ],
+      [
+        1,
+        "Commander's Rally"
+      ],
+      [
+        1,
+        "Diluvian Gyreblade"
+      ],
+      [
+        1,
+        "Maratheon Spectacle"
+      ],
+      [
+        1,
+        "Pelagic Standard"
+      ],
+      [
+        1,
+        "Reven's Strategist"
+      ],
+      [
+        1,
+        "Sea's Tithe"
+      ],
+      [
+        1,
+        "Seasoned Swordsmer"
+      ],
+      [
+        1,
+        "Synchronized Swim"
+      ],
+      [
+        1,
+        "Tideturner Lyrist"
+      ],
+      [
+        1,
+        "Turbulent Fields"
+      ],
+      [
+        1,
+        "Wildwater Druid"
+      ]
+    ]
+  },
+  {
+    "id": "PC-001-P.003",
+    "name": "Blood in the Water",
+    "prior_report": 101,
+    "entries": [
+      [
+        1,
+        "Shredmouth, Captain's Shark"
+      ],
+      [
+        1,
+        "Anger"
+      ],
+      [
+        1,
+        "Captain Howler, Sea Scourge"
+      ],
+      [
+        1,
+        "Chasm Skulker"
+      ],
+      [
+        1,
+        "Chrome Host Seedshark"
+      ],
+      [
+        1,
+        "Hammerhead Shark"
+      ],
+      [
+        1,
+        "Impulsive Pilferer"
+      ],
+      [
+        1,
+        "Inti, Seneschal of the Sun"
+      ],
+      [
+        1,
+        "Ivora, Insatiable Heir"
+      ],
+      [
+        2,
+        "Spawn of Kalekao"
+      ],
+      [
+        1,
+        "Lady Loki's Manifestation"
+      ],
+      [
+        1,
+        "Malcolm, Alluring Scoundrel"
+      ],
+      [
+        1,
+        "Marauding Mako"
+      ],
+      [
+        1,
+        "Omni-Changeling"
+      ],
+      [
+        1,
+        "Shapesharer"
+      ],
+      [
+        1,
+        "Shoreline Looter"
+      ],
+      [
+        1,
+        "Sizzling Changeling"
+      ],
+      [
+        1,
+        "Taurean Mauler"
+      ],
+      [
+        1,
+        "Voracious Greatshark"
+      ],
+      [
+        1,
+        "Wonder"
+      ],
+      [
+        1,
+        "Blasphemous Act"
+      ],
+      [
+        1,
+        "Change of Fortune"
+      ],
+      [
+        1,
+        "Deep Analysis"
+      ],
+      [
+        1,
+        "Faithless Looting"
+      ],
+      [
+        1,
+        "Ill-Timed Explosion"
+      ],
+      [
+        1,
+        "Kindred Charge"
+      ],
+      [
+        1,
+        "Pyretic Charge"
+      ],
+      [
+        1,
+        "Reforge the Soul"
+      ],
+      [
+        1,
+        "Aetherspouts"
+      ],
+      [
+        1,
+        "Arcane Denial"
+      ],
+      [
+        1,
+        "Chaos Warp"
+      ],
+      [
+        1,
+        "Prismari Command"
+      ],
+      [
+        1,
+        "Think Twice"
+      ],
+      [
+        1,
+        "Arterial Alchemy"
+      ],
+      [
+        1,
+        "Bitter Reunion"
+      ],
+      [
+        1,
+        "Molten Echoes"
+      ],
+      [
+        1,
+        "Shark Typhoon"
+      ],
+      [
+        1,
+        "Arcane Signet"
+      ],
+      [
+        1,
+        "Cursed Mirror"
+      ],
+      [
+        1,
+        "Fellwar Stone"
+      ],
+      [
+        1,
+        "Izzet Signet"
+      ],
+      [
+        1,
+        "Lightning Greaves"
+      ],
+      [
+        1,
+        "Patchwork Banner"
+      ],
+      [
+        1,
+        "Sol Ring"
+      ],
+      [
+        1,
+        "Talisman of Creativity"
+      ],
+      [
+        1,
+        "Thought Vessel"
+      ],
+      [
+        1,
+        "Cascade Bluffs"
+      ],
+      [
+        1,
+        "Coastal Peak"
+      ],
+      [
+        1,
+        "Command Tower"
+      ],
+      [
+        1,
+        "Exotic Orchard"
+      ],
+      [
+        1,
+        "Fomori Vault"
+      ],
+      [
+        1,
+        "Forgotten Cave"
+      ],
+      [
+        1,
+        "Frostboil Snarl"
+      ],
+      [
+        1,
+        "Galactic Menagerie"
+      ],
+      [
+        1,
+        "Geier Reach Sanitarium"
+      ],
+      [
+        1,
+        "Lonely Sandbar"
+      ],
+      [
+        1,
+        "Path of Ancestry"
+      ],
+      [
+        1,
+        "Scorched Geyser"
+      ],
+      [
+        1,
+        "Shivan Reef"
+      ],
+      [
+        1,
+        "Sulfur Falls"
+      ],
+      [
+        1,
+        "Temple of Epiphany"
+      ],
+      [
+        12,
+        "Island"
+      ],
+      [
+        12,
+        "Mountain"
+      ],
+      [
+        1,
+        "Apex Extortionist"
+      ],
+      [
+        1,
+        "Captain of the Onslaught"
+      ],
+      [
+        1,
+        "Carcha, War-Blooded"
+      ],
+      [
+        1,
+        "Chordatan Shallows"
+      ],
+      [
+        1,
+        "Chum Casters"
+      ],
+      [
+        1,
+        "Deepwater Prowler"
+      ],
+      [
+        1,
+        "Feastmount Arbiter"
+      ],
+      [
+        1,
+        "Harnessed Typhoon"
+      ],
+      [
+        1,
+        "Restrained Brute"
+      ],
+      [
+        1,
+        "Riptide Rider"
+      ],
+      [
+        1,
+        "Shark Pup"
+      ],
+      [
+        1,
+        "Ship in a Bottle"
+      ],
+      [
+        1,
+        "Thrashing Triad"
+      ],
+      [
+        1,
+        "Unflinching Shark"
+      ],
+      [
+        1,
+        "Wobbegong"
+      ]
+    ]
+  },
+  {
+    "id": "PC-001-P.004",
+    "name": "Terrors of the Abyss",
+    "prior_report": 61,
+    "entries": [
+      [
+        1,
+        "The Noble Serpent"
+      ],
+      [
+        1,
+        "Aftermath Analyst"
+      ],
+      [
+        1,
+        "Arixmethes, Slumbering Isle"
+      ],
+      [
+        1,
+        "Benthic Anomaly"
+      ],
+      [
+        1,
+        "Bramble Familiar"
+      ],
+      [
+        1,
+        "Brinelin, the Moon Kraken"
+      ],
+      [
+        1,
+        "Ethereal Forager"
+      ],
+      [
+        1,
+        "Glarb, Calamity's Augur"
+      ],
+      [
+        1,
+        "Gyruda, Doom of Depths"
+      ],
+      [
+        1,
+        "Hedron Crab"
+      ],
+      [
+        1,
+        "Hullbreaker Horror"
+      ],
+      [
+        1,
+        "Inkwell Leviathan"
+      ],
+      [
+        1,
+        "Kiora, Sovereign of the Deep"
+      ],
+      [
+        1,
+        "Kiora, the Rising Tide"
+      ],
+      [
+        1,
+        "Koma, World-Eater"
+      ],
+      [
+        1,
+        "Marvo, Deep Operative"
+      ],
+      [
+        1,
+        "Masked Vandal"
+      ],
+      [
+        1,
+        "Sakura-Tribe Elder"
+      ],
+      [
+        1,
+        "Serpent of Yawning Depths"
+      ],
+      [
+        1,
+        "Spawning Kraken"
+      ],
+      [
+        1,
+        "Springbloom Druid"
+      ],
+      [
+        1,
+        "Stitcher's Supplier"
+      ],
+      [
+        1,
+        "Stormtide Leviathan"
+      ],
+      [
+        1,
+        "Tasigur, the Golden Fang"
+      ],
+      [
+        1,
+        "Wrexial, the Risen Deep"
+      ],
+      [
+        1,
+        "Charnel Serenade"
+      ],
+      [
+        1,
+        "Escape Containment"
+      ],
+      [
+        1,
+        "Farseek"
+      ],
+      [
+        1,
+        "Far Wanderings"
+      ],
+      [
+        1,
+        "Feed the Swarm"
+      ],
+      [
+        1,
+        "Painful Truths"
+      ],
+      [
+        1,
+        "Persist"
+      ],
+      [
+        1,
+        "Treasure Cruise"
+      ],
+      [
+        1,
+        "Victimize"
+      ],
+      [
+        1,
+        "Whelming Wave"
+      ],
+      [
+        1,
+        "Bitter Triumph"
+      ],
+      [
+        1,
+        "Dig Through Time"
+      ],
+      [
+        1,
+        "Flotsam // Jetsam"
+      ],
+      [
+        1,
+        "Return of the Wildspeaker"
+      ],
+      [
+        1,
+        "Cemetery Tampering"
+      ],
+      [
+        1,
+        "Dredger's Insight"
+      ],
+      [
+        1,
+        "Quest for Ula's Temple"
+      ],
+      [
+        1,
+        "Ripples of Undeath"
+      ],
+      [
+        1,
+        "Arcane Signet"
+      ],
+      [
+        1,
+        "Perpetual Timepiece"
+      ],
+      [
+        1,
+        "Sol Ring"
+      ],
+      [
+        1,
+        "Bojuka Bog"
+      ],
+      [
+        1,
+        "Choked Estuary"
+      ],
+      [
+        1,
+        "Command Tower"
+      ],
+      [
+        1,
+        "Darkwater Catacombs"
+      ],
+      [
+        1,
+        "Drowned Catacomb"
+      ],
+      [
+        1,
+        "Exotic Orchard"
+      ],
+      [
+        1,
+        "Festering Thicket"
+      ],
+      [
+        1,
+        "Fetid Pools"
+      ],
+      [
+        1,
+        "Hinterland Harbor"
+      ],
+      [
+        1,
+        "Port of Karfell"
+      ],
+      [
+        1,
+        "Rain-Slicked Copse"
+      ],
+      [
+        1,
+        "Restless Reef"
+      ],
+      [
+        1,
+        "Sodden Verdure"
+      ],
+      [
+        1,
+        "Sunken Hollow"
+      ],
+      [
+        1,
+        "Temple of the False God"
+      ],
+      [
+        1,
+        "Vernal Fen"
+      ],
+      [
+        7,
+        "Forest"
+      ],
+      [
+        8,
+        "Island"
+      ],
+      [
+        8,
+        "Swamp"
+      ],
+      [
+        1,
+        "Beckoned Monstrosity"
+      ],
+      [
+        1,
+        "Call Forth the Deep"
+      ],
+      [
+        1,
+        "Deepdrinker"
+      ],
+      [
+        1,
+        "Disciple of Scales"
+      ],
+      [
+        1,
+        "Drown in Ink"
+      ],
+      [
+        1,
+        "Envelop in Darkness"
+      ],
+      [
+        1,
+        "Hulking Kelpshell"
+      ],
+      [
+        1,
+        "Kraken Sentinel"
+      ],
+      [
+        1,
+        "Lodea, the Storied Grace"
+      ],
+      [
+        1,
+        "Relic of Dominance"
+      ],
+      [
+        1,
+        "Rise from Below"
+      ],
+      [
+        1,
+        "Spiny Shipwrecker"
+      ],
+      [
+        1,
+        "Vengeful Monstrosity"
+      ],
+      [
+        1,
+        "Vivien, Stranders' Hope"
+      ],
+      [
+        1,
+        "Xeketh, Revenist Faithful"
+      ]
+    ]
+  }
+]
