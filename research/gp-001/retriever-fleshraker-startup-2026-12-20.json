@@ -1,0 +1,4551 @@
+{
+  "date": "2026-12-20",
+  "scope": "bounded resource/zone model, not full rules simulator",
+  "source": "QS-DATA-001 at 24b2cb99ee1ab1ba35ca89d1092b5db24738c327; previously authenticated Retriever family and Fleshraker",
+  "baseline": "3572611d5e8c0a308e810e8be461875530e1e581",
+  "rules": [
+    "601.2 payment precedes cast trigger",
+    "603 triggered abilities",
+    "605 mana abilities"
+  ],
+  "initial": "active main phase empty stack, Altar and optional Fleshraker/reducer battlefield, first creature battlefield second graveyard, zero floating C; no interaction",
+  "notes": [
+    "Spawn mana 1 represents native ability or KCI case; 2 represents Ashnod sacrifice; never both",
+    "Spawn created only after spell paid; resolve entry damage before sacrificing Spawn; resolve creature then entry damage",
+    "token ceases to exist as SBA after sacrifice; returning cards are new objects; damage counter is potential damage before terminal game state",
+    "20 half cycles maximum; damage prevention and opponent elimination not modeled"
+  ],
+  "results": [
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "spawnMana": 0,
+      "reducer": 0,
+      "completed": 0,
+      "finalMana": 2,
+      "damage": 0,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "blocked_cast",
+          "cost": 3,
+          "m": 2
+        }
+      ]
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "spawnMana": 0,
+      "reducer": 1,
+      "completed": 20,
+      "finalMana": 10,
+      "damage": 0,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 2,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 1,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 3,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 1,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 3,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 2,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 4,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 2,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 4,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 3,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 5,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 3,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 5,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 4,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 6,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 4,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 6,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 5,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 7,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 5,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 7,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 6,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 8,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 6,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 8,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 7,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 9,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 7,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 9,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 8,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 10,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 8,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 10,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 9,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 11,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 9,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 11,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 10,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "spawnMana": 1,
+      "reducer": 0,
+      "completed": 0,
+      "finalMana": 2,
+      "damage": 0,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "blocked_cast",
+          "cost": 3,
+          "m": 2
+        }
+      ]
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "spawnMana": 1,
+      "reducer": 1,
+      "completed": 20,
+      "finalMana": 30,
+      "damage": 40,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 1,
+          "damage": 2,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 3,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 3,
+          "damage": 4,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 5,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 4,
+          "damage": 6,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 6,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 6,
+          "damage": 8,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 8,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 7,
+          "damage": 10,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 9,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 9,
+          "damage": 12,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 11,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 10,
+          "damage": 14,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 12,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 12,
+          "damage": 16,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 14,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 13,
+          "damage": 18,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 15,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 15,
+          "damage": 20,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 17,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 16,
+          "damage": 22,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 18,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 18,
+          "damage": 24,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 20,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 19,
+          "damage": 26,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 21,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 21,
+          "damage": 28,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 23,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 22,
+          "damage": 30,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 24,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 24,
+          "damage": 32,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 26,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 25,
+          "damage": 34,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 27,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 27,
+          "damage": 36,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 29,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 28,
+          "damage": 38,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 30,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 30,
+          "damage": 40,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "spawnMana": 2,
+      "reducer": 0,
+      "completed": 0,
+      "finalMana": 2,
+      "damage": 0,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "blocked_cast",
+          "cost": 3,
+          "m": 2
+        }
+      ]
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "spawnMana": 2,
+      "reducer": 1,
+      "completed": 20,
+      "finalMana": 50,
+      "damage": 40,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 2,
+          "damage": 2,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 4,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 5,
+          "damage": 4,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 7,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 7,
+          "damage": 6,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 9,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 10,
+          "damage": 8,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 12,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 12,
+          "damage": 10,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 14,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 15,
+          "damage": 12,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 17,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 17,
+          "damage": 14,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 19,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 20,
+          "damage": 16,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 22,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 22,
+          "damage": 18,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 24,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 25,
+          "damage": 20,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 27,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 27,
+          "damage": 22,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 29,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 30,
+          "damage": 24,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 32,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 32,
+          "damage": 26,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 34,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 35,
+          "damage": 28,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 37,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 37,
+          "damage": 30,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 39,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 40,
+          "damage": 32,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 42,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 42,
+          "damage": 34,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 44,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 45,
+          "damage": 36,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 47,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 47,
+          "damage": 38,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 49,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 50,
+          "damage": 40,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "spawnMana": 0,
+      "reducer": 0,
+      "completed": 1,
+      "finalMana": 2,
+      "damage": 0,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 2,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "blocked_cast",
+          "cost": 3,
+          "m": 2
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "spawnMana": 0,
+      "reducer": 1,
+      "completed": 20,
+      "finalMana": 10,
+      "damage": 0,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 1,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 3,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 1,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 3,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 2,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 4,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 2,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 4,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 3,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 5,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 3,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 5,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 4,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 6,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 4,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 6,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 5,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 7,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 5,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 7,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 6,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 8,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 6,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 8,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 7,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 9,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 7,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 9,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 8,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 10,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 8,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 10,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 9,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 11,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 9,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 11,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 10,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 12,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 10,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "spawnMana": 1,
+      "reducer": 0,
+      "completed": 20,
+      "finalMana": 10,
+      "damage": 40,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 1,
+          "damage": 2,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 3,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 1,
+          "damage": 4,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 3,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 2,
+          "damage": 6,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 4,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 2,
+          "damage": 8,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 4,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 3,
+          "damage": 10,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 5,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 3,
+          "damage": 12,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 5,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 4,
+          "damage": 14,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 6,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 4,
+          "damage": 16,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 6,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 5,
+          "damage": 18,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 7,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 5,
+          "damage": 20,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 7,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 6,
+          "damage": 22,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 8,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 6,
+          "damage": 24,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 8,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 7,
+          "damage": 26,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 9,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 7,
+          "damage": 28,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 9,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 8,
+          "damage": 30,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 10,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 8,
+          "damage": 32,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 10,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 9,
+          "damage": 34,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 11,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 9,
+          "damage": 36,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 11,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 10,
+          "damage": 38,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 12,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 10,
+          "damage": 40,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "spawnMana": 1,
+      "reducer": 1,
+      "completed": 20,
+      "finalMana": 30,
+      "damage": 40,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 2,
+          "damage": 2,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 4,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 3,
+          "damage": 4,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 5,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 5,
+          "damage": 6,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 7,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 6,
+          "damage": 8,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 8,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 8,
+          "damage": 10,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 10,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 9,
+          "damage": 12,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 11,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 11,
+          "damage": 14,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 13,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 12,
+          "damage": 16,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 14,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 14,
+          "damage": 18,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 16,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 15,
+          "damage": 20,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 17,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 17,
+          "damage": 22,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 19,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 18,
+          "damage": 24,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 20,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 20,
+          "damage": 26,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 22,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 21,
+          "damage": 28,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 23,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 23,
+          "damage": 30,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 25,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 24,
+          "damage": 32,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 26,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 26,
+          "damage": 34,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 28,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 27,
+          "damage": 36,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 29,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 29,
+          "damage": 38,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 31,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 30,
+          "damage": 40,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "spawnMana": 2,
+      "reducer": 0,
+      "completed": 20,
+      "finalMana": 30,
+      "damage": 40,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 2,
+          "damage": 2,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 4,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 3,
+          "damage": 4,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 5,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 5,
+          "damage": 6,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 7,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 6,
+          "damage": 8,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 8,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 8,
+          "damage": 10,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 10,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 9,
+          "damage": 12,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 11,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 11,
+          "damage": 14,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 13,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 12,
+          "damage": 16,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 14,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 14,
+          "damage": 18,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 16,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 15,
+          "damage": 20,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 17,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 17,
+          "damage": 22,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 19,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 18,
+          "damage": 24,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 20,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 20,
+          "damage": 26,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 22,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 21,
+          "damage": 28,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 23,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 23,
+          "damage": 30,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 25,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 24,
+          "damage": 32,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 26,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 26,
+          "damage": 34,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 28,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 27,
+          "damage": 36,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 29,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 29,
+          "damage": 38,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 31,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 30,
+          "damage": 40,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "spawnMana": 2,
+      "reducer": 1,
+      "completed": 20,
+      "finalMana": 50,
+      "damage": 40,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 3,
+          "damage": 2,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 5,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 5,
+          "damage": 4,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 7,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 8,
+          "damage": 6,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 10,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 10,
+          "damage": 8,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 12,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 13,
+          "damage": 10,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 15,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 15,
+          "damage": 12,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 17,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 18,
+          "damage": 14,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 20,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 20,
+          "damage": 16,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 22,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 23,
+          "damage": 18,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 25,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 25,
+          "damage": 20,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 27,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 28,
+          "damage": 22,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 30,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 30,
+          "damage": 24,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 32,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 33,
+          "damage": 26,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 35,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 35,
+          "damage": 28,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 37,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 38,
+          "damage": 30,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 40,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 40,
+          "damage": 32,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 42,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 43,
+          "damage": 34,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 45,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 45,
+          "damage": 36,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 47,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 48,
+          "damage": 38,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 50,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 50,
+          "damage": 40,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "spawnMana": 0,
+      "reducer": 0,
+      "completed": 0,
+      "finalMana": 2,
+      "damage": 0,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "blocked_cast",
+          "cost": 3,
+          "m": 2
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "spawnMana": 0,
+      "reducer": 1,
+      "completed": 20,
+      "finalMana": 0,
+      "damage": 0,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 2,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 2,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 2,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 2,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 2,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 2,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 2,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 2,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 2,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 2,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 0,
+          "damage": 0,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "spawnMana": 1,
+      "reducer": 0,
+      "completed": 0,
+      "finalMana": 2,
+      "damage": 0,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "blocked_cast",
+          "cost": 3,
+          "m": 2
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "spawnMana": 1,
+      "reducer": 1,
+      "completed": 20,
+      "finalMana": 20,
+      "damage": 40,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 1,
+          "damage": 2,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 3,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 2,
+          "damage": 4,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 4,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 3,
+          "damage": 6,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 5,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 4,
+          "damage": 8,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 6,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 5,
+          "damage": 10,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 7,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 6,
+          "damage": 12,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 8,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 7,
+          "damage": 14,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 9,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 8,
+          "damage": 16,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 10,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 9,
+          "damage": 18,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 11,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 10,
+          "damage": 20,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 12,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 11,
+          "damage": 22,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 13,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 12,
+          "damage": 24,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 14,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 13,
+          "damage": 26,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 15,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 14,
+          "damage": 28,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 16,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 15,
+          "damage": 30,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 17,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 16,
+          "damage": 32,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 18,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 17,
+          "damage": 34,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 19,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 18,
+          "damage": 36,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 20,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 19,
+          "damage": 38,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 21,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 20,
+          "damage": 40,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "spawnMana": 2,
+      "reducer": 0,
+      "completed": 0,
+      "finalMana": 2,
+      "damage": 0,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "blocked_cast",
+          "cost": 3,
+          "m": 2
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "spawnMana": 2,
+      "reducer": 1,
+      "completed": 20,
+      "finalMana": 40,
+      "damage": 40,
+      "trace": [
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 2,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 2,
+          "damage": 2,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 4,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 4,
+          "damage": 4,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 6,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 6,
+          "damage": 6,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 8,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 8,
+          "damage": 8,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 10,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 10,
+          "damage": 10,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 12,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 12,
+          "damage": 12,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 14,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 14,
+          "damage": 14,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 16,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 16,
+          "damage": 16,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 18,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 18,
+          "damage": 18,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 20,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 20,
+          "damage": 20,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 22,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 22,
+          "damage": 22,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 24,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 24,
+          "damage": 24,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 26,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 26,
+          "damage": 26,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 28,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 28,
+          "damage": 28,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 30,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 30,
+          "damage": 30,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 32,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 32,
+          "damage": 32,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 34,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 34,
+          "damage": 34,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 36,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 36,
+          "damage": 36,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 0,
+          "m": 38,
+          "zone": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 1,
+          "m": 38,
+          "damage": 38,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "action": "sacrifice_and_resolve_recovery",
+          "j": 1,
+          "m": 40,
+          "zone": [
+            "hand",
+            "graveyard"
+          ]
+        },
+        {
+          "action": "cast_resolve_spawn_then_creature",
+          "k": 0,
+          "m": 40,
+          "damage": 40,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    }
+  ]
+}
