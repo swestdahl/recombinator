@@ -1,0 +1,2844 @@
+{
+  "date": "2026-12-21",
+  "scope": "bounded deterministic resource/zone recurrence; no interaction",
+  "source": {
+    "commit": "24b2cb99ee1ab1ba35ca89d1092b5db24738c327",
+    "oracleId": "8e96c09f-c064-4dd8-85ee-0f48d86ab670",
+    "ruling": "2011-01-01",
+    "prior": "research/gp-001/retriever-fleshraker-startup-2026-12-20.json"
+  },
+  "initial": "first creature battlefield second graveyard, foundry and altar battlefield; charge 0-2; main phase empty stack",
+  "policy": "sacrifice first for CC, resolve recovery, pay cast, resolve optional charge trigger, at three activate foundry and resolve token, sacrifice token for CC, resolve creature; new object; token ceases in graveyard SBA; no other resources",
+  "closure": "same orientation and charge with nondecreasing mana; six casts restore orientation and charge; negative net cannot sustain finite reserve",
+  "results": [
+    {
+      "costs": [
+        2,
+        2
+      ],
+      "reducer": 0,
+      "charge": 0,
+      "min": 0,
+      "trace": [
+        {
+          "i": 0,
+          "m": 0,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 0,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 2,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 4,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 0,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 0,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 2,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 4,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        2,
+        2
+      ],
+      "reducer": 0,
+      "charge": 1,
+      "min": 0,
+      "trace": [
+        {
+          "i": 0,
+          "m": 0,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 2,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 4,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 4,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 0,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 2,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 4,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 4,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        2,
+        2
+      ],
+      "reducer": 0,
+      "charge": 2,
+      "min": 0,
+      "trace": [
+        {
+          "i": 0,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 2,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 4,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 4,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 4,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 2,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 4,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 4,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 4,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        2,
+        2
+      ],
+      "reducer": 1,
+      "charge": 0,
+      "min": 0,
+      "trace": [
+        {
+          "i": 0,
+          "m": 1,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 2,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 5,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 6,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 7,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 10,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 1,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 2,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 5,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 6,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 7,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 10,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        2,
+        2
+      ],
+      "reducer": 1,
+      "charge": 1,
+      "min": 0,
+      "trace": [
+        {
+          "i": 0,
+          "m": 1,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 4,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 5,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 6,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 9,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 10,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 1,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 4,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 5,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 6,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 9,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 10,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        2,
+        2
+      ],
+      "reducer": 1,
+      "charge": 2,
+      "min": 0,
+      "trace": [
+        {
+          "i": 0,
+          "m": 3,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 4,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 5,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 8,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 9,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 10,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 3,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 4,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 5,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 8,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 9,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 10,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "reducer": 0,
+      "charge": 0,
+      "min": 2,
+      "trace": [
+        {
+          "i": 0,
+          "m": 1,
+          "c": 1,
+          "cost": 3,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 1,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 2,
+          "c": 0,
+          "cost": 3,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 1,
+          "c": 2,
+          "cost": 3,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 3,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 2,
+          "c": 0,
+          "cost": 3,
+          "blocked": true
+        }
+      ]
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "reducer": 0,
+      "charge": 1,
+      "min": 1,
+      "trace": [
+        {
+          "i": 0,
+          "m": 0,
+          "c": 2,
+          "cost": 3,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 1,
+          "c": 1,
+          "cost": 3,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 1,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 2,
+          "c": 0,
+          "cost": 3,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 2,
+          "c": 1,
+          "cost": 3,
+          "blocked": true
+        }
+      ]
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "reducer": 0,
+      "charge": 2,
+      "min": 1,
+      "trace": [
+        {
+          "i": 0,
+          "m": 2,
+          "c": 0,
+          "cost": 3,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 1,
+          "c": 2,
+          "cost": 3,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 3,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 2,
+          "c": 1,
+          "cost": 3,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 2,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 2,
+          "c": 2,
+          "cost": 3,
+          "blocked": true
+        }
+      ]
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "reducer": 1,
+      "charge": 0,
+      "min": 0,
+      "trace": [
+        {
+          "i": 0,
+          "m": 0,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 1,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 3,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 4,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 4,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 7,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 0,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 1,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 3,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 4,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 4,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 7,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "reducer": 1,
+      "charge": 1,
+      "min": 0,
+      "trace": [
+        {
+          "i": 0,
+          "m": 0,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 3,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 3,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 4,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 6,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 7,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 0,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 3,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 3,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 4,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 6,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 7,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "reducer": 1,
+      "charge": 2,
+      "min": 0,
+      "trace": [
+        {
+          "i": 0,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 3,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 3,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 6,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 6,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 7,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 3,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 3,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 6,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 6,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 7,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "reducer": 0,
+      "charge": 0,
+      "min": 1,
+      "trace": [
+        {
+          "i": 0,
+          "m": 1,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 0,
+          "c": 2,
+          "cost": 3,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 1,
+          "c": 1,
+          "cost": 3,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 1,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 2,
+          "c": 0,
+          "cost": 3,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 0,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 2,
+          "c": 1,
+          "cost": 3,
+          "blocked": true
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "reducer": 0,
+      "charge": 1,
+      "min": 1,
+      "trace": [
+        {
+          "i": 0,
+          "m": 1,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 2,
+          "c": 0,
+          "cost": 3,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 1,
+          "c": 2,
+          "cost": 3,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 3,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 2,
+          "c": 1,
+          "cost": 3,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 0,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 2,
+          "c": 2,
+          "cost": 3,
+          "blocked": true
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "reducer": 0,
+      "charge": 2,
+      "min": 0,
+      "trace": [
+        {
+          "i": 0,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 1,
+          "c": 1,
+          "cost": 3,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 1,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 2,
+          "c": 0,
+          "cost": 3,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 1,
+          "c": 2,
+          "cost": 3,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 1,
+          "c": 1,
+          "cost": 3,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 1,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 2,
+          "c": 0,
+          "cost": 3,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 1,
+          "c": 2,
+          "cost": 3,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "reducer": 1,
+      "charge": 0,
+      "min": 0,
+      "trace": [
+        {
+          "i": 0,
+          "m": 1,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 1,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 4,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 4,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 5,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 7,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 1,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 1,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 4,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 4,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 5,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 7,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "reducer": 1,
+      "charge": 1,
+      "min": 0,
+      "trace": [
+        {
+          "i": 0,
+          "m": 1,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 3,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 4,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 4,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 7,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 7,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 1,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 3,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 4,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 4,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 7,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 7,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "reducer": 1,
+      "charge": 2,
+      "min": 0,
+      "trace": [
+        {
+          "i": 0,
+          "m": 3,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 3,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 4,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 6,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 7,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 7,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 3,
+          "c": 0,
+          "cost": 1,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 3,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 4,
+          "c": 2,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 6,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 7,
+          "c": 1,
+          "cost": 1,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 7,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "reducer": 0,
+      "charge": 0,
+      "min": null,
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 2,
+          "c": 0,
+          "cost": 3,
+          "blocked": true
+        }
+      ],
+      "netPerSix": -2
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "reducer": 0,
+      "charge": 1,
+      "min": null,
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 2,
+          "c": 1,
+          "cost": 3,
+          "blocked": true
+        }
+      ],
+      "netPerSix": -2
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "reducer": 0,
+      "charge": 2,
+      "min": null,
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 2,
+          "c": 2,
+          "cost": 3,
+          "blocked": true
+        }
+      ],
+      "netPerSix": -2
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "reducer": 1,
+      "charge": 0,
+      "min": 0,
+      "trace": [
+        {
+          "i": 0,
+          "m": 0,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 0,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 2,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 4,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 0,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 0,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 2,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 4,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "reducer": 1,
+      "charge": 1,
+      "min": 0,
+      "trace": [
+        {
+          "i": 0,
+          "m": 0,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 2,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 4,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 4,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 0,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 2,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 4,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 4,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "reducer": 1,
+      "charge": 2,
+      "min": 0,
+      "trace": [
+        {
+          "i": 0,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 2,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 4,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 4,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 4,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ],
+      "zeroTrace": [
+        {
+          "i": 0,
+          "m": 2,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 1,
+          "m": 2,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 2,
+          "m": 2,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 3,
+          "m": 4,
+          "c": 0,
+          "cost": 2,
+          "token": true,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        },
+        {
+          "i": 4,
+          "m": 4,
+          "c": 1,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "graveyard",
+            "battlefield"
+          ]
+        },
+        {
+          "i": 5,
+          "m": 4,
+          "c": 2,
+          "cost": 2,
+          "token": false,
+          "zone": [
+            "battlefield",
+            "graveyard"
+          ]
+        }
+      ]
+    }
+  ]
+}
