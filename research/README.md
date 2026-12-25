@@ -1,0 +1,20 @@
+# Research guide
+
+Resolve main and retain its SHA. Use [manifest.json](manifest.json) for paths relative to this directory and [acceptance.json](acceptance.json) for original heads. Read the dated record for a claim before using it. The shared command checks preserved evidence and executable controls. Manual judgments require reading their sources.
+
+## Which evidence to use
+
+* [REC-001 closeout](v2/rec-001-closeout-2026-12-18.md) defines the frozen comparison. Pairing scores measure tag overlap. The older HTML and early pairing audits remain historical.
+* [PC-001 closure](v2/pc-001-closure/FINAL-REPORT.md) and [reconciliation v3](v2/pc-001-phase2-reconciliation-v3.md) distinguish catalog, editions and unresolved provenance. Use [stock v3](v2/pc-001-fp-evid-stock-v3.json.gz) with [integrity metadata](v2/pc-001-fp-evid-stock-v3-integrity.json). Preserve all quantities. Inventory and resolution parts are addressed by their manifests. Supplement v4 builds on earlier hashed observations. Candidate observations do not establish validated combinations.
+* [PC-001-P](v2/pc-001-nauctis-provisional-cohort-02-sanity-audit.md) and [BR-001C](v2/br-001c/README.md) keep the four leaked lists separate. Preserve the 101-card observation and alias sensitivity. Use the [original intake](https://github.com/swestdahl/recombinator/blob/07c7d43df17d2aa16bcc35aa39bac839a90c4bec/research/v2/provisional/nauctis/intake-v1.json) only for provenance.
+* [BR-001](v2/BR-001.md) records the December screen. [Revision B](v2/br-001b/README.md) reclassifies assisted routes. Use C for count, support and intent. Keep the factory duplicate, inferred league substitution and hypothetical repair distinct. [BR-002](v2/br-002/README.md) separates restoration and conversion.
+* [XRA-001](v2/xra-001-engine-consolidation-v3.md) and [XRA-002](v2/xra-002-cross-thread-sweep-v1.md) track earlier evidence. Consult [XRA-003](XRA-003.md) for later availability, FP-EVID selectors, FP-SYS and PH boundaries.
+* [GP-001](gp-001/checkpoint-2026-12-25.json) records the latest bounded control. Retain earlier startup, payoff and production traces. [PRICE-001](gp-001/price-001/README.md) uses archived offers. Do not refresh prices during replay.
+
+## Retired work lists
+
+The [v1 queue](https://github.com/swestdahl/recombinator/blob/c7bd8576f703307166ab06e90c401c812c55a8bc/research/v2/pc-001-phase2-unresolved-v1.json) held 76 tasks. The [v2 queue](https://github.com/swestdahl/recombinator/blob/c7bd8576f703307166ab06e90c401c812c55a8bc/research/v2/pc-001-phase2-unresolved-v2.json) retained 21 publisher checks, Angels designation and five shared tasks. Twelve publisher comparisons subsequently matched. Use [exceptions](v2/pc-001-phase2-exceptions-v3.json), the [closing ledger](v2/pc-001-closure/closing-ledger-v1.json) and XRA-003 for current status. Nine publisher gaps remain. Preserve the original designation uncertainty for Bruna and Gisela.
+
+## Quantum Deckbuilding
+
+Use Fingerprint research/qs-data-001 for historical comparisons and research/qs-data-002 for the newer research snapshot. Resolve names by initial, cards and rulings by two Oracle ID digits, printings and fingerprints by three. Match the full ID and retain the snapshot pin. Keep comparative screens, mechanical evidence and QS hypotheses distinct.
