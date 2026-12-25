@@ -1,0 +1,280 @@
+{
+  "schema": "pc-001-closing-ledger/1",
+  "date": "2026-12-18",
+  "status": "closed_bounded_incomplete_semantic_coverage",
+  "refs": {
+    "main": "9569f68e5e41ddc5cf763a11a065df38ecf49f21",
+    "phase2": "67085d506865e6065f8f89015759e47641de0bb6",
+    "provisional": "07c7d43df17d2aa16bcc35aa39bac839a90c4bec",
+    "fingerprint": "d0dc131df318779aab5ed711ff1b4a891ac43297",
+    "br001c": "41de64b11ce391126cd3ee2d891823b33611a27a",
+    "br002": "ff1a328911dd85e4274b13ae18b7f0369c20147f"
+  },
+  "phase1": {
+    "ledger": "research/v2/pc-001-phase1-consolidated-v1.json",
+    "blob": "a290cff5c29fe8306af9bdb4ad6915f5e120b8c4",
+    "unique_decks": 178,
+    "batches": 47,
+    "batch_unique_ids": 673,
+    "unique_ids_including_supplements": 675,
+    "declared_findings": 675,
+    "status": "initial_targeting_complete_not_validated"
+  },
+  "phase2": {
+    "ledger": "research/v2/pc-001-phase2-engine-supplement-v4.json",
+    "blob": "7a95ed6c75079425d5b9071d839be0b472715bf2",
+    "audit_count": 8,
+    "findings": 79,
+    "new_ids": 43,
+    "audits": {
+      "PC-001.075": {
+        "audit": "research/v2/pc-001-phase2-eldrazi-unbound-audit-v1.md",
+        "audit_sha256": "eb8d106b3abfe749bc53f63be6f904d2a18a61173c21efd5ab1a9629f284d9fb",
+        "fixture_path": "fixtures/precon_decks/eldrazi-unbound.json",
+        "fixture_blob": "d73bd1d8e2072ac2e991f9b80e1a5c3e6d0928f1",
+        "publisher_cards": 100,
+        "mtgjson": {
+          "url": "https://mtgjson.com/api/v5/decks/EldraziUnbound_CMM.json",
+          "sha256": "c57581aa1eaa96e11a274d5e04f9ca0222990b333b8418354e38a12a0bad63cf",
+          "date": "2026-12-09",
+          "version": "5.3.0+20261209"
+        }
+      },
+      "PC-001.076": {
+        "audit": "research/v2/pc-001-phase2-enduring-enchantments-audit-v1.md",
+        "audit_sha256": "f17e303d91ce86a62b8dd4c481effcb77ad6942e4f1ace5ba181b5a1009fbe01",
+        "fixture_path": "fixtures/precon_decks/enduring-enchantments.json",
+        "fixture_blob": "4cd4f310481763dd5d2ef7551a18ed8384cf5222",
+        "publisher_cards": 100,
+        "mtgjson": {
+          "url": "https://mtgjson.com/api/v5/decks/EnduringEnchantments_CMM.json",
+          "sha256": "332063e6f8ba52aa9b44a6e404cf933f39e29ab49ac45be288234287fc4617b3",
+          "date": "2026-12-09",
+          "version": "5.3.0+20261209"
+        }
+      },
+      "PC-001.077": {
+        "audit": "research/v2/pc-001-phase2-planeswalker-party-audit-v1.md",
+        "audit_sha256": "3f526a479df1f1d155382dfb09cbc03f05539cae85e524d421b937a418d1500e",
+        "fixture_path": "fixtures/precon_decks/planeswalker-party.json",
+        "fixture_blob": "66b2ff45270f8b34d318645454a24ea2d55fe5d0",
+        "publisher_cards": 100,
+        "mtgjson": {
+          "url": "https://mtgjson.com/api/v5/decks/PlaneswalkerParty_CMM.json",
+          "sha256": "6593db88cbeb9c86bbff657a2431c87879810609657e73d91a4ceda5a8607acd",
+          "date": "2026-12-09",
+          "version": "5.3.0+20261209"
+        }
+      },
+      "PC-001.078": {
+        "audit": "research/v2/pc-001-phase2-sliver-swarm-audit-v1.md",
+        "audit_sha256": "b67e64f9bfb9083a8ef0470ab9b5b89e49dcba64227d589fd4ac96fc4dafba4c",
+        "fixture_path": "fixtures/precon_decks/sliver-swarm.json",
+        "fixture_blob": "a5d156f30f061fa243a7f127a48b9025908f51a6",
+        "publisher_cards": 100,
+        "mtgjson": {
+          "url": "https://mtgjson.com/api/v5/decks/SliverSwarm_CMM.json",
+          "sha256": "5a41677255d2e6cee19cfdbcce3a2e4999d6b0001ab3491dcaeea0ba9a3792fb",
+          "date": "2026-12-09",
+          "version": "5.3.0+20261209"
+        }
+      },
+      "PC-001.079": {
+        "audit": "research/v2/pc-001-phase2-obscura-operation-audit-v1.md",
+        "audit_sha256": "9266676721c532618033b4ceea63883b5f38ee356592886a1175be9f67ef69df",
+        "fixture_path": "fixtures/precon_decks/obscura-operation.json",
+        "fixture_blob": "72af412caea4b7c166f3af703e33ae4c47690d3c",
+        "publisher_cards": 100,
+        "publisher_decklists": {
+          "url": "https://magic.wizards.com/en/news/feature/streets-of-new-capenna-commander-decklists",
+          "html_sha256": "dfabf42760249491975d858b36dece78658e860cae9654d24385af08c9582d72"
+        },
+        "mtgjson": {
+          "url": "https://mtgjson.com/api/v5/decks/ObscuraOperation_NCC.json",
+          "sha256": "6040924bd16a8628e5adc5afdcbb0ce4ad4cc7b7c1564deff7012c32cfcd54ba",
+          "date": "2026-12-09",
+          "version": "5.3.0+20261209"
+        }
+      },
+      "PC-001.080": {
+        "audit": "research/v2/pc-001-phase2-maestros-massacre-audit-v1.md",
+        "audit_sha256": "567373207bbe7aef323f4245b87c85445b3ea0a768fccaab411a5cc5e983c1c4",
+        "fixture_path": "fixtures/precon_decks/maestros-massacre.json",
+        "fixture_blob": "d8569e711cb98b69adde3c9f6a0f712321ccb711",
+        "publisher_cards": 100,
+        "publisher_decklists": {
+          "url": "https://magic.wizards.com/en/news/feature/streets-of-new-capenna-commander-decklists",
+          "html_sha256": "dfabf42760249491975d858b36dece78658e860cae9654d24385af08c9582d72"
+        },
+        "mtgjson": {
+          "url": "https://mtgjson.com/api/v5/decks/MaestrosMassacre_NCC.json",
+          "sha256": "e04c8ca4c89a02253224630002eb4fc64ce92aa5428c9608740b690297a25327",
+          "date": "2026-12-09",
+          "version": "5.3.0+20261209"
+        }
+      },
+      "PC-001.081": {
+        "audit": "research/v2/pc-001-phase2-riveteers-rampage-audit-v1.md",
+        "audit_sha256": "19e5bda5b1b0a46334e13d274d97213c2b01ba41f93ec1e8459299976cbc31d3",
+        "fixture_path": "fixtures/precon_decks/riveteers-rampage.json",
+        "fixture_blob": "a4fa0c4e56e953c8985d688dca10229b37e0b404",
+        "publisher_cards": 100,
+        "publisher_decklists": {
+          "url": "https://magic.wizards.com/en/news/feature/streets-of-new-capenna-commander-decklists",
+          "html_sha256": "dfabf42760249491975d858b36dece78658e860cae9654d24385af08c9582d72",
+          "widget_title": "Riveteer Rampage"
+        },
+        "mtgjson": {
+          "url": "https://mtgjson.com/api/v5/decks/RiveteersRampage_NCC.json",
+          "sha256": "d5259367e8a5ce15a410c38bfe677fce8f5473e63e022dd8bcfbd6fb15e2c2e6",
+          "date": "2026-12-10",
+          "version": "5.3.0+20261210"
+        }
+      },
+      "PC-001.082": {
+        "audit": "research/v2/pc-001-phase2-cabaretti-cacophony-audit-v1.md",
+        "audit_sha256": "b5481b8f6636320f1f7c59f0f8b304a2d4b4e1a5a49bd5bf70582b706496ac45",
+        "fixture_path": "fixtures/precon_decks/cabaretti-cacophony.json",
+        "fixture_blob": "8f101d204b1d2e0b3dddbf54f8c143cd66203358",
+        "publisher_cards": 100,
+        "publisher_decklists": {
+          "url": "https://magic.wizards.com/en/news/feature/streets-of-new-capenna-commander-decklists",
+          "html_sha256": "dfabf42760249491975d858b36dece78658e860cae9654d24385af08c9582d72",
+          "widget_title": "Cabaretti Cacophony"
+        },
+        "mtgjson": {
+          "url": "https://mtgjson.com/api/v5/decks/CabarettiCacophony_NCC.json",
+          "sha256": "38eb97a678a4853d6ca01971bff3adbcc8c042ac19408bb89812c44be08fb08b",
+          "date": "2026-12-10",
+          "version": "5.3.0+20261210"
+        }
+      }
+    },
+    "validation": {
+      "kind": "manual stock and rules traces",
+      "production_tests": 0,
+      "verified_stock_cards_per_deck": 100,
+      "pending": [
+        "Full Fingerprint Oracle-store verification",
+        "Untraced Starfield and devotion type-layer ordering",
+        "Exhaustive loop coverage"
+      ],
+      "new_cohort": {
+        "publisher_name_quantity_matches": 2,
+        "scope": "Manual Oracle and rules traces with arithmetic and stock checks. No production execution."
+      },
+      "ncc_cohort": {
+        "deck_count": 2,
+        "publisher_name_quantity_matches": 2,
+        "scope": "Manual traces and arithmetic assertions. Full store verification and exhaustive state search pending."
+      },
+      "ncc_second_cohort": {
+        "deck_count": 2,
+        "publisher_name_quantity_matches": 2,
+        "scope": "Manual stock and rules traces with arithmetic and stock checks. Full store verification and exhaustive state search pending."
+      }
+    }
+  },
+  "stock": {
+    "report": "research/v2/pc-001-phase2-reconciliation-v3.md",
+    "integrity": "research/v2/pc-001-fp-evid-stock-v3-integrity.json",
+    "normalized_decks": 178,
+    "copies": 17800,
+    "rows": 15007,
+    "fixture_paths": 189,
+    "aliases": 11,
+    "edition_records_not_separately_verified": 28,
+    "original_publisher_gaps": 9,
+    "designation_gap": "Angels",
+    "status": "reported parser/loader checks; archive-backed Oracle verification not performed here"
+  },
+  "unfinished": {
+    "deck": "Bedecked Brokers",
+    "fixture_blob": "5297ff0e2051d04cf8705eb5e0f43f1b404c2ef5",
+    "status": "manual reconnaissance, not substantive audit",
+    "candidates": [
+      "Devoted Druid + Power Conduit: finite extra mana, conduit readiness not restored",
+      "Perrie: counter diversity differs from quantity and distribution",
+      "Midnight Clock versus Oracle's Vault: threshold liquidation versus retained permission",
+      "Wall of Roots: per-turn permission distinct from untapping"
+    ],
+    "limitations": [
+      "No complete commander configuration audit",
+      "No full Oracle verification or executable traces",
+      "No new finding IDs assigned"
+    ]
+  },
+  "provisional": {
+    "path": "research/v2/provisional/nauctis/intake-v1.json",
+    "canonical_delta": 0,
+    "classification": "PROVISIONAL_LEAK",
+    "later_reference": "research/v2/br-001c/provisional.json; research/v2/br-002/provisional.jsonl"
+  },
+  "handoff": {
+    "br001": "research/v2/br-001c/README.md",
+    "br002": "research/v2/br-002/README.md",
+    "status": "branch heads and changed file paths verified; no duplicate validation claimed"
+  },
+  "limitations": [
+    "All eight Phase II audit files retrieved; not a fresh independent replay",
+    "Phase I ledger counted, not all 47 reports reread",
+    "Stock manifest integrity record retrieved, compressed bytes not independently rehashed",
+    "No production tests executed",
+    "No exhaustive semantic coverage claim"
+  ],
+  "decision": "Close as bounded empirical research; no new cohorts or baseline changes.",
+  "checkpoint": "2f2a90565492407db7cf3b347458eb08233e5707",
+  "distinct_finding_ids": 718,
+  "substantive_audits_remaining": 170,
+  "bracket": {
+    "policy_date": "2026-12-14",
+    "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+    "source_checked": "2026-12-18",
+    "factory_planned": [
+      134,
+      33,
+      6,
+      2,
+      3
+    ],
+    "league_planned": [
+      135,
+      33,
+      6,
+      2,
+      2
+    ],
+    "league_documented_intent_only": [
+      135,
+      39,
+      0,
+      2,
+      2
+    ],
+    "order": [
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "hold"
+    ],
+    "status": "local_screen_not_official_rating_or_fresh_replay"
+  },
+  "br002": {
+    "stock_witnesses": 43,
+    "decks": 24,
+    "neutral": 22,
+    "positive": 21,
+    "intrinsic": 4,
+    "deterministic_extension": 16,
+    "conditional": 18,
+    "no_established_scaling_kill": 5
+  },
+  "closure": {
+    "new_cohorts": 0,
+    "new_finding_ids": 0,
+    "production_tests": 0,
+    "recurrence": "end",
+    "report": "FINAL-REPORT.md"
+  }
+}
