@@ -1,0 +1,212 @@
+{
+  "integration": "c7bd8576f703307166ab06e90c401c812c55a8bc",
+  "path_base": "research/",
+  "external": {
+    "Fingerprint": "https://github.com/swestdahl/mtg-fingerprint",
+    "main": "e3c6891a251d6ede95608f2a00171efa3f2ea196",
+    "fixtures": "d0dc131df318779aab5ed711ff1b4a891ac43297",
+    "AAA": "f76452c66c0274624dfc2bf788f88e6df42267de",
+    "QS_DATA_001": "24b2cb99ee1ab1ba35ca89d1092b5db24738c327",
+    "QS_DATA_002_1": "437b329fd3104f41ba826b9b6690ac4c3ee06f3f"
+  },
+  "projects": {
+    "REC-001": {
+      "title": "Commander pairing",
+      "status": "frozen",
+      "scope": "Original tag assignments",
+      "entry": "v2/rec-001-closeout-2026-12-18.md",
+      "evidence": [
+        "../index.html",
+        "v2/ontology-draft-01.md",
+        "v2/fi-001-rec-001-next-phase-plan-01.md"
+      ],
+      "source": "2f1e66a8457feedb3740080f60f52b7acc520221",
+      "dependencies": [],
+      "check": "python3 -B research/verify.py",
+      "limitations": "Overlap proxy",
+      "open_question": "How well does overlap predict play?"
+    },
+    "PC-001": {
+      "title": "Preconstructed inventory",
+      "status": "bounded closure",
+      "scope": "178 stock decks",
+      "entry": "v2/pc-001-closure/FINAL-REPORT.md",
+      "evidence": [
+        "v2/pc-001-closure/closing-ledger-v1.json",
+        "v2/pc-001-phase2-source-manifest-v1.json",
+        "v2/pc-001-fp-evid-stock-v3.json.gz",
+        "v2/pc-001-phase2-exceptions-v3.json"
+      ],
+      "source": "5d163315fc39b6e23215aee8669f9cb3679007d9",
+      "dependencies": [
+        "Fingerprint",
+        "FP-EVID"
+      ],
+      "check": "python3 -B research/verify.py",
+      "limitations": "Nine publisher gaps",
+      "open_question": "Can original lists and Angels designation be attested?"
+    },
+    "PC-001-P": {
+      "title": "Provisional Nauctis",
+      "status": "isolated",
+      "scope": "Four inventories",
+      "entry": "v2/pc-001-nauctis-provisional-cohort-02-sanity-audit.md",
+      "evidence": [
+        "v2/br-001c/provisional.json"
+      ],
+      "source": "41de64b11ce391126cd3ee2d891823b33611a27a",
+      "dependencies": [
+        "PC-001"
+      ],
+      "check": "python3 -B research/verify.py",
+      "limitations": "Leaked data",
+      "open_question": "Which quantities and aliases will be confirmed?",
+      "external_intake": "07c7d43df17d2aa16bcc35aa39bac839a90c4bec"
+    },
+    "BR-001": {
+      "title": "December bracket screen",
+      "status": "historical",
+      "scope": "Factory and league",
+      "entry": "v2/BR-001.md",
+      "evidence": [
+        "v2/br-001-rules.json",
+        "v2/br-001-stock.csv",
+        "v2/BR-001-pairs.md"
+      ],
+      "source": "f41d64b1c637a27a83aa57001819dbdba5fa69ab",
+      "dependencies": [
+        "PC-001"
+      ],
+      "check": "python3 -B research/verify.py",
+      "limitations": "Dated rules",
+      "open_question": "Which routes require support? See B."
+    },
+    "BR-001B": {
+      "title": "Route revision",
+      "status": "historical",
+      "scope": "Seed and intent",
+      "entry": "v2/br-001b/README.md",
+      "evidence": [
+        "v2/br-001b/routes.psv",
+        "v2/br-001b/totals.csv"
+      ],
+      "source": "4367ba5bd2fb7767fd5b7c041ae43da7b1185c4f",
+      "dependencies": [
+        "BR-001"
+      ],
+      "check": "python3 -B research/verify.py",
+      "limitations": "Inferred league change",
+      "open_question": "How does cardinality affect calls? See C."
+    },
+    "BR-001C": {
+      "title": "Stock and provisional screens",
+      "status": "accepted bounded",
+      "scope": "Count, support and intent",
+      "entry": "v2/br-001c/README.md",
+      "evidence": [
+        "v2/br-001c/stock.csv",
+        "v2/br-001c/nauctis.csv"
+      ],
+      "source": "41de64b11ce391126cd3ee2d891823b33611a27a",
+      "dependencies": [
+        "BR-001B",
+        "PC-001-P"
+      ],
+      "check": "python3 -B research/verify.py",
+      "limitations": "Separate cohorts",
+      "open_question": "Can inferred substitutions be confirmed?"
+    },
+    "BR-002": {
+      "title": "Engine and outlet audit",
+      "status": "accepted bounded",
+      "scope": "Recurrence and conversion",
+      "entry": "v2/br-002/README.md",
+      "evidence": [
+        "v2/br-002/PH-004.md",
+        "v2/br-002/stock.jsonl",
+        "v2/br-002/provisional.jsonl"
+      ],
+      "source": "ff1a328911dd85e4274b13ae18b7f0369c20147f",
+      "dependencies": [
+        "BR-001C",
+        "PH-004"
+      ],
+      "check": "python3 -B research/verify.py",
+      "limitations": "Synthetic controls",
+      "open_question": "Which contracts survive live execution?"
+    },
+    "XRA-001": {
+      "title": "Engine consolidation",
+      "status": "historical",
+      "scope": "Fingerprint comparisons",
+      "entry": "v2/xra-001-engine-consolidation-v3.md",
+      "evidence": [
+        "v2/xra-001-acceptance-boundary-v2.md"
+      ],
+      "source": "ae1c000019a70c0de611553d2095667f3b3b5211",
+      "dependencies": [
+        "Fingerprint",
+        "FP-SYS"
+      ],
+      "check": "python3 -B research/verify.py",
+      "limitations": "Dated availability",
+      "open_question": "Which capabilities transfer?"
+    },
+    "XRA-002": {
+      "title": "Cross-thread reconciliation",
+      "status": "historical",
+      "scope": "Capability gaps",
+      "entry": "v2/xra-002-cross-thread-sweep-v1.md",
+      "evidence": [
+        "v2/fp-sys-005-acceptance-and-cd10-closure-v1.md"
+      ],
+      "source": "ae1c000019a70c0de611553d2095667f3b3b5211",
+      "dependencies": [
+        "XRA-001",
+        "FP-SYS"
+      ],
+      "check": "python3 -B research/verify.py",
+      "limitations": "Bounded witness",
+      "open_question": "Can finite crew resources be exhausted?"
+    },
+    "XRA-003": {
+      "title": "Cross-project acceptance",
+      "status": "bounded",
+      "scope": "Bidirectional source checks",
+      "entry": "XRA-003.md",
+      "evidence": [
+        "acceptance.json"
+      ],
+      "source": "c7bd8576f703307166ab06e90c401c812c55a8bc",
+      "dependencies": [
+        "XRA-002",
+        "FP-EVID",
+        "FP-SYS",
+        "PH-004",
+        "QS-001"
+      ],
+      "check": "python3 -B research/verify.py",
+      "limitations": "Snapshot-specific",
+      "open_question": "Which printing and execution gaps remain?"
+    },
+    "GP-001": {
+      "title": "Guidelight Engine Assembly",
+      "status": "paused",
+      "scope": "Startup, removal and valuation controls",
+      "entry": "gp-001/checkpoint-2026-12-25.json",
+      "evidence": [
+        "gp-001/production-transition-2026-12-22.json",
+        "gp-001/price-001-benchmark-manifest.json",
+        "gp-001/price-001/README.md"
+      ],
+      "source": "e03fac8211de803af426e30650a430866a1ad433",
+      "dependencies": [
+        "Fingerprint",
+        "AAA"
+      ],
+      "check": "python3 -B research/verify.py",
+      "limitations": "Bounded arithmetic and archived offers",
+      "open_question": "How do pending obligations change across interruptions?"
+    }
+  }
+}
