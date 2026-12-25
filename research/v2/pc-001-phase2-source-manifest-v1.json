@@ -1,0 +1,631 @@
+{
+  "schema": "pc-001-phase2-source-manifest/1",
+  "date": "2026-12-10",
+  "inputs": {
+    "baseline": {
+      "path": "research/v2/pc-001-phase1-consolidated-v1.json",
+      "git_blob": "a290cff5c29fe8306af9bdb4ad6915f5e120b8c4",
+      "repo": "swestdahl/recombinator",
+      "ref": "49d11d5eb3220d35e4e804282cc807e19bec02e8"
+    },
+    "catalog": {
+      "path": "index.html",
+      "git_blob": "ae552ad9d1aa523cbe5a7e5e73163efc4d3259bd",
+      "repo": "swestdahl/PreCon"
+    },
+    "fingerprint": {
+      "repo": "swestdahl/mtg-fingerprint",
+      "ref": "d0dc131df318779aab5ed711ff1b4a891ac43297",
+      "manifest_git_blob": "128f9593024416447bc01e1608bc11c9944f8f5a",
+      "manifest": {
+        "project": "mtg-fingerprint",
+        "generated_at": "2026-11-29",
+        "root_was": "archived export root (not preserved)",
+        "files": {
+          "abilities.jsonl.gz": {
+            "bytes": 3368532,
+            "sha256": "5fa7867d9b7b821819fea6430ed474639762d4063b5b9fa11508821df8b4af5f"
+          },
+          "abilities_v2.jsonl.gz": {
+            "bytes": 7668368,
+            "sha256": "0ea4bfe5a4a0842b84656fd49b451ef46a81ab9e82e52d93d4ea60eb2d1c09b9"
+          },
+          "card_tags.jsonl": {
+            "bytes": 9184339,
+            "sha256": "7f774aedd7f0ea63cdc9eb63a9312d289094d63ca0c8aa78b2013a53ac2dddd0"
+          },
+          "cards.jsonl": {
+            "bytes": 48821842,
+            "sha256": "22c2f22b5b79cecc468fd6222ea16e252ce3a1e0593f5e52cf0a56c5e07dede5"
+          },
+          "name_aliases.jsonl": {
+            "bytes": 21791791,
+            "sha256": "e953ab7050ca1d3c00f8168723af878d9ba80d720b4db8838b8250c109428fa7"
+          },
+          "nonplayable.jsonl": {
+            "bytes": 739665,
+            "sha256": "1a10b4cdff280772f89abecdf697f0af9c0877fccf4f3a7b902a42cda56c8fe9"
+          },
+          "printings.jsonl": {
+            "bytes": 50061257,
+            "sha256": "871b0c1df1ccb93e4edd70f22217ab0ceb17fc3d1a162c8d1da368e552342899"
+          },
+          "tag_hierarchy.json": {
+            "bytes": 660954,
+            "sha256": "1bab31a1ddad5115f89a2c1e4a116c38c26719f6e84f6f260a0d1fa965be52f6"
+          },
+          "tag_vocab.json": {
+            "bytes": 1093130,
+            "sha256": "f3dd5fc756d0dd5c8ac8ecab3bccc9c08273b948808ae25f6b24a4eebbbceb4e"
+          },
+          "tokens.jsonl": {
+            "bytes": 252630,
+            "sha256": "0b5eed42a9ce7f740c84253d8b7e6e1fd19d154902674d803fed0479788d2f73"
+          },
+          "taxonomy/card_categories_v1.json": {
+            "bytes": 1734084,
+            "sha256": "d3110c73360551dae52880746cf579048daaf832cb131ce3ec4e7477e9922740"
+          },
+          "index/meta.pkl": {
+            "bytes": 49,
+            "sha256": "e7d2c47dc51fe56cd733d6711f108e30c317967fd568e78eb12375cf8f0110b5"
+          },
+          "index/tags.pkl": {
+            "bytes": 14655121,
+            "sha256": "74d7cd6e42311a083fb75634e5e84c017c881e0624e6240f3099b70cdbd82e95"
+          },
+          "index/text.pkl": {
+            "bytes": 9312326,
+            "sha256": "5c4dd6c679a386a0af5f64088e5b4fcfc2289473ade443145223ac65f7aba827"
+          },
+          "index/p2a/facts.jsonl": {
+            "bytes": 47399398,
+            "sha256": "c6130c3e93776a30396d20a6a51c4d6cd42670d46a75b071aa5cc8df55296cea"
+          },
+          "index/p2a/inverted.json": {
+            "bytes": 3814604,
+            "sha256": "c1332107c64f8b16f09385ffad6f6c06693479cc9253d822bcdd635a7bf9d2ed"
+          },
+          "index/p2a/offsets.json": {
+            "bytes": 1762719,
+            "sha256": "8222175e7cceff57a96be9ae0f9197a3574f41be50987928cdefdfaa6b2c35ec"
+          },
+          "index/p2a/edges_sample.bin": {
+            "bytes": 6291456,
+            "sha256": "7d713576a0a97bfe497c1d60985c67e9acb557fa3a3f31b6699313d19d44f3b1"
+          }
+        },
+        "version": "2026-11-29",
+        "notes": {
+          "purpose": "Generated datasets and indexes for the MTG Mechanical Fingerprinting project.",
+          "restore": "scripts/restore_datasets.sh <archive>  (extract at repo root, then verify)",
+          "verify": "python3 scripts/verify_datasets.py",
+          "caveat_abilities_v2": "abilities_v2.jsonl.gz was produced 2026-11-27 by an uncommitted driver. build/build_abilities_v2.py reconstructs the same record structure but not byte-identical output: parse/semantics.py later stopped emitting a spurious MANA cost on {T}-only activated abilities. Indexes were compiled from this artifact, so artifact and index are consistent with each other. Rebuilding changes both together.",
+          "not_included": "reports/ (regenerable), logs, edge bulk binary from the aborted corpus build (deliberately not preserved except a 6.3 MB sample)"
+        }
+      },
+      "migration_baseline_git_blob": "48e04b00e1e2c13229b8c13c10df2c7b430bf78c",
+      "manifest_runtime_status": "archive_unavailable_in_current_workspace",
+      "historical_migration_attestation": {
+        "verified": 18,
+        "missing": 0,
+        "mismatched": 0,
+        "scope": "prior 2026-11-29 migration baseline"
+      },
+      "archive_last_observed": {
+        "environment": "prior Codespace, Copilot session file storage",
+        "relative_suffix": "files/mtg-fingerprint-data.tar.gz",
+        "log_library_file_id": "libfile_baabe01958c881918c13a43c906dcb5a"
+      }
+    },
+    "contract": {
+      "path": "research/v2/pc-001-phase2-evidence-infrastructure-v1.md",
+      "git_blob": "0b8978b1605d00754c1f8b2f41a070912237de98"
+    },
+    "phase1_research_docs": [
+      {
+        "path": "research/v2/pc-001-batch-001.md",
+        "git_blob": "11d6c0f4751e351457d15e015e2e3038308ba2bf"
+      },
+      {
+        "path": "research/v2/pc-001-batch-002.md",
+        "git_blob": "92d7277e122ded4de6903c66a6a22b4189011c31"
+      },
+      {
+        "path": "research/v2/pc-001-batch-003.md",
+        "git_blob": "002b38f9209f7d6b86137311b19fbbfbb5eac1b5"
+      },
+      {
+        "path": "research/v2/pc-001-batch-004.md",
+        "git_blob": "9931eb1166bb53ebede2c032a5fcee6b68183cb8"
+      },
+      {
+        "path": "research/v2/pc-001-batch-005.md",
+        "git_blob": "f2777d178706117ee3e7629dc2dbcc8ea3ddd7b3"
+      },
+      {
+        "path": "research/v2/pc-001-batch-006.md",
+        "git_blob": "e8d0077d4b176a8c6f43e95614c20058781081fb"
+      },
+      {
+        "path": "research/v2/pc-001-batch-007.md",
+        "git_blob": "94b41a78b0f2eaa045edb0ec2649dfc48ff15efd"
+      },
+      {
+        "path": "research/v2/pc-001-batch-008.md",
+        "git_blob": "c9fcc686fc33f15a482c83ef82163f888b1ef64b"
+      },
+      {
+        "path": "research/v2/pc-001-batch-009.md",
+        "git_blob": "9141b467fdd2dc285819f07993f941947ad024af"
+      },
+      {
+        "path": "research/v2/pc-001-batch-010.md",
+        "git_blob": "a9d8f35c4e8992d6d1d8a2c3bb09c2f822fbf8f4"
+      },
+      {
+        "path": "research/v2/pc-001-batch-011.md",
+        "git_blob": "b8f950ddbe4b9ef27136ca17093276b06246c281"
+      },
+      {
+        "path": "research/v2/pc-001-batch-012.md",
+        "git_blob": "0c806cda02bd51bec15d83acaf799163109e55ce"
+      },
+      {
+        "path": "research/v2/pc-001-batch-013.md",
+        "git_blob": "8c1c9dc09136682f7263d78785585c1eea0cae16"
+      },
+      {
+        "path": "research/v2/pc-001-batch-014.md",
+        "git_blob": "b8b99b4bf0bed14d99f8112695e0a21d85f2a79a"
+      },
+      {
+        "path": "research/v2/pc-001-batch-015.md",
+        "git_blob": "a0fbfbaa0f46430accfaa568f7c1bfc5c866e6b7"
+      },
+      {
+        "path": "research/v2/pc-001-batch-016.md",
+        "git_blob": "263bcf9c91966920e05520dfd25027c6966d97a9"
+      },
+      {
+        "path": "research/v2/pc-001-batch-017.md",
+        "git_blob": "1af8110fb3a2a58d8d3d0bcda42e80e97d9a9e2c"
+      },
+      {
+        "path": "research/v2/pc-001-batch-018.md",
+        "git_blob": "06e2b1b8034e83b65efc42fbd9c5d571ff445b6d"
+      },
+      {
+        "path": "research/v2/pc-001-batch-019.md",
+        "git_blob": "843144789b286283171c81312d00610eaf7e9e17"
+      },
+      {
+        "path": "research/v2/pc-001-batch-020.md",
+        "git_blob": "63a7cb2ff48188f4f35cffa793e5c341e5e555a9"
+      },
+      {
+        "path": "research/v2/pc-001-batch-021.md",
+        "git_blob": "e6780b78f34c3aea2941434beaf9c808ce50fa5d"
+      },
+      {
+        "path": "research/v2/pc-001-batch-022.md",
+        "git_blob": "63c0edf18610b8bc77362c1a49f79336d03eed7b"
+      },
+      {
+        "path": "research/v2/pc-001-batch-023.md",
+        "git_blob": "0a310a13125b559df2bc6f4df095fdce40f810e7"
+      },
+      {
+        "path": "research/v2/pc-001-continuation-024-025.md",
+        "git_blob": "fcbdf17168780e567b34bafa2e5cf2a7120836b6"
+      },
+      {
+        "path": "research/v2/pc-001-batch-026.md",
+        "git_blob": "43ffe59dd090adbe1c1902709c96ac23acb204e2"
+      },
+      {
+        "path": "research/v2/pc-001-batch-027.md",
+        "git_blob": "6bed153783b2f05417e5ffb227723a5351e23336"
+      },
+      {
+        "path": "research/v2/pc-001-batch-028.md",
+        "git_blob": "e22289af688c8ce0ef709705e8b976b523951a17"
+      },
+      {
+        "path": "research/v2/pc-001-batch-029.md",
+        "git_blob": "266d02af06f538a0b7fd5548a6100101552d48e5"
+      },
+      {
+        "path": "research/v2/pc-001-batch-030.md",
+        "git_blob": "239363b33d206a5d4dd61f98ac84311f354c59a1"
+      },
+      {
+        "path": "research/v2/pc-001-batch-031.md",
+        "git_blob": "dfaa7a5417fdb1f7fd36c50350679e880febd656"
+      },
+      {
+        "path": "research/v2/pc-001-batch-032.md",
+        "git_blob": "e36304d0c563495b8d6854fb6a1d5cd5f349e25f"
+      },
+      {
+        "path": "research/v2/pc-001-batch-033.md",
+        "git_blob": "6da22a5f1e97de148083d549f4316877d1d5c7f0"
+      },
+      {
+        "path": "research/v2/pc-001-batch-034.md",
+        "git_blob": "575b62716b9115e7ce895fd723c3d693b617eeeb"
+      },
+      {
+        "path": "research/v2/pc-001-batch-035.md",
+        "git_blob": "8651b56641a8637ea972644b6621a710ddb8aa14"
+      },
+      {
+        "path": "research/v2/pc-001-batch-036.md",
+        "git_blob": "b25061cc128d7ee837ed50893bd7e3e4cce204cd"
+      },
+      {
+        "path": "research/v2/pc-001-batch-037.md",
+        "git_blob": "33dde428b9c7a8746805ea5a1010a08afa7c49c6"
+      },
+      {
+        "path": "research/v2/pc-001-batch-038.md",
+        "git_blob": "ed221ad414bbe6258d724bf4527b5cdf47ed3100"
+      },
+      {
+        "path": "research/v2/pc-001-batch-039.md",
+        "git_blob": "04bdaf267d1ac7048118c8d3a0de6fa2bcd78d70"
+      },
+      {
+        "path": "research/v2/pc-001-batch-040.md",
+        "git_blob": "aebe8a3a3e6ee76218012fead4dfa97670211269"
+      },
+      {
+        "path": "research/v2/pc-001-batch-041.md",
+        "git_blob": "e6479530cb5cbe4b4cb8ae02684fb64a5de2d87a"
+      },
+      {
+        "path": "research/v2/pc-001-batch-042.md",
+        "git_blob": "0bf44717166efca583c8a2194d116b55178e72c6"
+      },
+      {
+        "path": "research/v2/pc-001-batch-043.md",
+        "git_blob": "6815e71ac0d69ef7c706cdb1b444bc1b9e3f6e11"
+      },
+      {
+        "path": "research/v2/pc-001-batch-044.md",
+        "git_blob": "5e8c827aa1a45f34e85d8e2308d96fea3b2aa546"
+      },
+      {
+        "path": "research/v2/pc-001-batch-045.md",
+        "git_blob": "1030d4833935f9b45b0c66b80ec5b6c3085f9865"
+      },
+      {
+        "path": "research/v2/pc-001-batch-046.md",
+        "git_blob": "a4cef181b1d7242d77182d318ae25cc2c202b55b"
+      },
+      {
+        "path": "research/v2/pc-001-batch-047.md",
+        "git_blob": "d414e621b59f5d92df9c67be3734a913614c3549"
+      }
+    ],
+    "publisher_html": [
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/adventures-forgotten-realms-commander-decklists-2021-07-09",
+        "sha256": "e7620c8fbfd6edbb2cfcc0ed0354f1937717c474fa044272e4498a5626a4dcce",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/aetherdrift-commander-decklists",
+        "sha256": "189a0a84d6b35dc049a653c079715bcf12a0c78566d56a9c3152631364cdb51b",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/bloomburrow-commander-decklists",
+        "sha256": "e36fb53e167e6422a342ee103391680eaf40f34fef44c62fd04601b846465376",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/brothers-war-commander-decklists-2022-10-28",
+        "sha256": "d0fdf9934d14d52d349eaf2f6b9438ab88177441a4963bc6a1d1182904a1f5ed",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/commander-2014-edition-decklists-2014-10-31",
+        "sha256": null,
+        "status": "fetch_failed"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/commander-2016-edition-decklists-2016-10-28",
+        "sha256": "f6b991b24a6c3cf3bb4eb20802fd7d82369f9f96a08e6477babf19f76301adb0",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/commander-2017-edition-decklists",
+        "sha256": null,
+        "status": "fetch_failed"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/commander-2018-edition-decklists",
+        "sha256": null,
+        "status": "fetch_failed"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/commander-2020-edition-decklists",
+        "sha256": null,
+        "status": "fetch_failed"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/commander-2020-edition-decklists-2020-04-06",
+        "sha256": null,
+        "status": "fetch_failed"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/commander-2021-edition-decklists-2021-04-05",
+        "sha256": "0434efcdd88e2ec14027a90615df9f77b49d6e564ed2545b0fb5518632651851",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/commander-legends-commander-decklists",
+        "sha256": null,
+        "status": "fetch_failed"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/commander-masters-commander-decklists",
+        "sha256": "081b31e26ff65123b36b988653cdd4920996002477c7146c5851c4b4a45b4772",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/commander-returns-to-secret-lair-with-from-cute-to-brute",
+        "sha256": "0f0df2d3fe047a832d5cf375be5bd95c27fb1ba5eda7b0c2709ab83398de36b9",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/duskmourn-house-of-horror-commander-decklists",
+        "sha256": "d1d184ee573dfc9270cca783976eea1f3231b7a73f9aa43a52365b109a01a0fb",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/edge-of-eternities-commander-decklists",
+        "sha256": "6b31cd6f11e18a22476de1c64ffd98bd6ae693aeb25665cd3849892d6079618e",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+        "sha256": "2c13165488fe9f7020b55e41ec0df68470c552fa9422fb54694bf84007d5fdd7",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/foundations-commander-decklists",
+        "sha256": "50d21f4cb99325df4c65177d91d4412b6ce4a8256fc0430e340daf9d49d872a1",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/heads-i-win-tails-you-lose-commander-decklist-2021-11-18",
+        "sha256": "e1bd3a96fde34277b4ae3b6405d374cd4ac633bdf1ae1659f14e59d97d687bb1",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/innistrad-midnight-hunt-commander-decklists",
+        "sha256": "9f8f8f3cb63c493bce2afdfea2a89ec8db022faee270c19b79fde75aa1428caf",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/lorwyn-eclipsed-commander-decklists",
+        "sha256": "e6a9f4f52528472597b4ff88fbb8ed1d86508e975e15a8d0c44c3d47ca62d879",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/magic-the-gathering-doctor-who-commander-decklists",
+        "sha256": "ce8e5da4d48c0e9a3d0a2e774530b65ff21aa18f875212ca757e317baae483e9",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/magic-the-gathering-fallout-commander-decklists",
+        "sha256": "114c40d8fa1ae906e226a9735129c77acb4e4282066252c329415d571dbbb435",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/march-of-the-machine-commander-decklists",
+        "sha256": "ebec97c1c85c9f456d689cfcbd497d0e019cf8ab742d9899343715ff3aefd799",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/marvel-super-heroes-commander-decklists",
+        "sha256": "ec89c5482ad66ed5630209eddb2238b6ceb6b801135f8db2f24a1357680f5e94",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/modern-horizons-3-commander-decklists",
+        "sha256": "6357490990b2b0c8810f25d5a3b0b8a1a796a1d476330835870f8bc325c2f92b",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/murders-at-karlov-manor-commander-decklists",
+        "sha256": "f09647a481fd667be39639b95f9dc13ed382d67ace79fae7271e5fbc0b05b466",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/outlaws-of-thunder-junction-commander-decklists",
+        "sha256": "a33064b3f94f1c100325cedac4e3856e38083d4713c4dc1db7958c30110fbb78",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/phyrexia-all-will-be-one-commander-decklists",
+        "sha256": "ad1da6777ac9b83b40a1f30de6b1d8fb87e21d05bb870df61643e38c32aa7263",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/reality-fracture-multiverse-reforged-commander-decklist",
+        "sha256": "6145cd019f66c9f044434ec0c42ffa129a22051d28aae25b548e9b3173c09f04",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/secret-lair-commander-deck-20-ways-to-win-full-decklist",
+        "sha256": "facffe1469b084dd45661f8809de596d0039480249fc1a681a5d8ab54ce08332",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/secret-lair-commander-deck-goblin-storm-decklist",
+        "sha256": "992176ea6dff9eeeaccc36f114c39a4d4bc7081a6ff21fd337f5de06b5b30a6b",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/secret-lair-commander-deck-hatsune-miku-decklist",
+        "sha256": "749d7411ec9264ae3a12c05a9f0f366807c0e3353b9e6ef70e642b85100bfb8d",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/secret-lair-commander-deck-odds-and-ends-decklist",
+        "sha256": "7c187a2aafbfe001d170e3cd62ac971d3c429d6c5afc848737ded14d69050897",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/secret-lair-commander-deck-raining-cats-and-dogs",
+        "sha256": "e95522c93efac430f74773bf1e09b59fac87af11a4a61c0ba15360bd0e02f982",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/secret-lair-everyones-invited-commander-decklist",
+        "sha256": "a5732752866c1dea2b7c7171c257e342c7ac914014119e5889887f3c2cc03d6a",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/secret-lairs-next-commander-deck-takes-flight",
+        "sha256": "caae42bd280f4ca663ee9972cbdac15f5ad96c0f2825ed7045d7c5e77cf2b8b3",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/secrets-of-strixhaven-commander-decklists",
+        "sha256": "253b1d8610039d3219949a28396605be9261325dbeac039861c730b5cb9f3a87",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/star-trek-commander-decklists",
+        "sha256": "5bd64f74c029da86559dcaa89465bd9fef8de18ea03f3fb8be149d6e3a326347",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/starter-commander-decks-decklists-2022-10-20",
+        "sha256": "23a7c2204886cb85ddc72e573e3593dc59dfd66847a873cef6410469e1d08ba9",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/tarkir-dragonstorm-commander-decklists",
+        "sha256": "6739c393ff8a08946394d2e976455c1e91c0990d3a804e3108ca85e420e18bca",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/teenage-mutant-ninja-turtles-commander-decklist",
+        "sha256": "485db5ac7bf236f8d4ad65bcf324611c5673544ee0d6fb2336fd7910828c03b4",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/the-lord-of-the-rings-tales-of-middle-earth-commander-decklists",
+        "sha256": "89c3fc9630e9e8bde54d66bfa59b856f0ec431b7138ef27267cc2f3ad50e47fd",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/the-lost-caverns-of-ixalan-commander-decklists",
+        "sha256": "16e729631d01f4d413777cec2df5321e04eac8b9db21e32a3345181faae59d49",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/warhammer-40000-commander-decklists",
+        "sha256": "6245c14e66041cbe338f90776f919dbde4f136fc91d6a24b648218454c7d9e06",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/announcements/wilds-of-eldraine-commander-decklists",
+        "sha256": "5bc61fc66d07efd9503e574367dafc87e20fad052751016f0d987d4c1626e83f",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/card-preview/kaldheim-commander-decklists-2021-01-20",
+        "sha256": "63e8f26bd1ee67e7e0f2e2f89e8cb9dec177bb0feb423035e0042c20fb824be4",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/card-preview/zendikar-rising-commander-decklists-2020-09-09",
+        "sha256": "1da4e45d1e9e2deb2ed2c56a907f76b478048e724be8cd7f3722c8fd05f325a2",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/feature/commander-2015-edition-decklists-2015-11-06",
+        "sha256": "ff5693f3cf7fce72ecc1ddb428ab174e41bedec783eb524630a214a5beb97e2a",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/feature/commander-2017-edition-decklists-2017-08-11",
+        "sha256": "d6ab16c8ed74b219a1d954841dadceae3bac0a44f52a4b868d4f2505bdd4bbf7",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/feature/commander-2018-edition-decklists-and-tokens-2018-07-27",
+        "sha256": "aa20b4fbdbde74b7f848809a12c0bd7e81c7fb2acab450257469038ee1517b40",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/feature/commander-legends-battle-for-baldurs-gate-commander-decklists",
+        "sha256": "d6dc98eb66d836266112290af88c13c32c4eb5cd6dd5dd58c5d01307d14bd80d",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/feature/commander-legends-commander-decklists-2020-11-05",
+        "sha256": "47815dbd8a7c760b768951c6c5e98d2cc7153cc1e2dcb5b3c3d5077c3191a192",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/feature/decks-commander-2019-edition-2019-08-08",
+        "sha256": "be051310fcbfb02a7204b1cafd1fe7270002d262e45d41d56b9b3da347b0f1fd",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/feature/dominaria-united-commander-decklists-2022-08-19",
+        "sha256": "a3c61db73f7e58c7f8fdf3141e7de9c220160e4c8bf62b7349bab56893197ab4",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/feature/innistrad-crimson-vow-commander-decklists-2021-11-08",
+        "sha256": "a05423446a3d2c436d49a8faf0a4343c2f25cf0a6b595629b7ef9a035492dfff",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/feature/kamigawa-neon-dynasty-commander-decklists-2022-02-07",
+        "sha256": "8f26129f07753ba9123f6841312cdd69d1793ae0d24140183c526e40238e5b5f",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/feature/magic-gathering-commander-decklists-2011-06-14",
+        "sha256": "11edb08c205419cd3155abe93cfadc01144d469812a5d66adb69af8d3c3b269d",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/feature/streets-of-new-capenna-commander-decklists",
+        "sha256": "bd6deeb45c6afd8f5418ea62e6f2cf64db275ef5453d69a6d398d2711a06dc00",
+        "status": "retrieved"
+      },
+      {
+        "url": "https://magic.wizards.com/en/news/making-magic/all-five-commander-decklists-2013-10-18",
+        "sha256": "477179695683d1674e902164c4b8345ffc7df0d5fbe864dc0c8e2d34f87c8727",
+        "status": "retrieved"
+      }
+    ],
+    "rules_snapshot": {
+      "url": "https://media.wizards.com/2026/downloads/MagicCompRules%2020261106.txt",
+      "effective": "2026-11-06",
+      "bytes": 985613,
+      "sha256": "524f5195a1e5f54bb13c735edf399ac717a4458e2713f398d1a3e6877186b829"
+    },
+    "rulings": {
+      "status": "no_reusable_snapshot_recovered",
+      "manifest_contains_rulings": false
+    }
+  },
+  "fixture_hashes": "pc-001-phase2-inventory-v1.json",
+  "replay": {
+    "fixture_bytes": "Read each inventory fixture path at fingerprint_commit, then verify Git blob and SHA-256 over raw bytes.",
+    "publisher_bytes": "Request each listed URL and compare SHA-256 before replay. A changed page is a new observation.",
+    "comparison": "Parse main-deck rows or named legacy overview rows. Keep explicit quantities and strip bracketed publisher row identifiers. Normalize NFKC and curly apostrophes, casefold names, sum duplicate rows, and compare counters. Accept complete, named 100-card publisher lists only. Preserve remaining differences for identity resolution.",
+    "fingerprint_archive": "In an isolated checkout at the pinned commit, run scripts/restore_datasets.sh with the preserved archive, then python3 scripts/verify_datasets.py without --allow-missing."
+  }
+}
