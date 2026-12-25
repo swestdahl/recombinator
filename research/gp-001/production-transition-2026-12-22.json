@@ -1,0 +1,1481 @@
+{
+  "date": "2026-12-22",
+  "prior": "93e79806df64e686283f0ea5303a7f2c380638f4",
+  "canonical": "24b2cb99ee1ab1ba35ca89d1092b5db24738c327",
+  "scope": "zero reserve, predeployed both outlets and producers, one removal before first sacrifice, no reducer; six casts; deterministic resource model",
+  "rules": "601.2,603,605,400.7,704",
+  "policy": "sacrifice recovery creature, resolve targeted return, pay spell before cast triggers; resolve Spawn and Foundry triggers, create Golem at three counters, sacrifice tokens immediately, resolve spell; each return new object; token ceases in graveyard; damage counted but elimination not simulated",
+  "counts": {
+    "both": 3,
+    "noFoundry": 3,
+    "noFleshraker": 1,
+    "noAltar": 3,
+    "noIronworks": 3,
+    "neitherOutlet": 0
+  },
+  "results": [
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 0,
+      "mode": "both",
+      "ok": false,
+      "m": 2,
+      "c": 0,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 0,
+      "mode": "noFoundry",
+      "ok": false,
+      "m": 2,
+      "c": 0,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 0,
+      "mode": "noFleshraker",
+      "ok": false,
+      "m": 2,
+      "c": 0,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 0,
+      "mode": "noAltar",
+      "ok": false,
+      "m": 2,
+      "c": 0,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 0,
+      "mode": "noIronworks",
+      "ok": false,
+      "m": 2,
+      "c": 0,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 0,
+      "mode": "neitherOutlet",
+      "ok": false,
+      "m": 0,
+      "c": 0,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 1,
+      "mode": "both",
+      "ok": false,
+      "m": 2,
+      "c": 1,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 1,
+      "mode": "noFoundry",
+      "ok": false,
+      "m": 2,
+      "c": 1,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 1,
+      "mode": "noFleshraker",
+      "ok": false,
+      "m": 2,
+      "c": 1,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 1,
+      "mode": "noAltar",
+      "ok": false,
+      "m": 2,
+      "c": 1,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 1,
+      "mode": "noIronworks",
+      "ok": false,
+      "m": 2,
+      "c": 1,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 1,
+      "mode": "neitherOutlet",
+      "ok": false,
+      "m": 0,
+      "c": 1,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 2,
+      "mode": "both",
+      "ok": false,
+      "m": 2,
+      "c": 2,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 2,
+      "mode": "noFoundry",
+      "ok": false,
+      "m": 2,
+      "c": 2,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 2,
+      "mode": "noFleshraker",
+      "ok": false,
+      "m": 2,
+      "c": 2,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 2,
+      "mode": "noAltar",
+      "ok": false,
+      "m": 2,
+      "c": 2,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 2,
+      "mode": "noIronworks",
+      "ok": false,
+      "m": 2,
+      "c": 2,
+      "trace": []
+    },
+    {
+      "costs": [
+        2,
+        3
+      ],
+      "charge": 2,
+      "mode": "neitherOutlet",
+      "ok": false,
+      "m": 0,
+      "c": 2,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 0,
+      "mode": "both",
+      "ok": true,
+      "m": 13,
+      "c": 0,
+      "trace": [
+        {
+          "cast": 1,
+          "cost": 2,
+          "m": 2,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 2,
+          "cost": 3,
+          "m": 3,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 3,
+          "cost": 2,
+          "m": 7,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 1,
+          "damage": 3
+        },
+        {
+          "cast": 4,
+          "cost": 3,
+          "m": 8,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 5,
+          "cost": 2,
+          "m": 10,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 6,
+          "cost": 3,
+          "m": 13,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 0,
+          "damage": 3
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 0,
+      "mode": "noFoundry",
+      "ok": true,
+      "m": 9,
+      "c": 0,
+      "trace": [
+        {
+          "cast": 1,
+          "cost": 2,
+          "m": 2,
+          "c": 0,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 2,
+          "cost": 3,
+          "m": 3,
+          "c": 0,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 3,
+          "cost": 2,
+          "m": 5,
+          "c": 0,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 4,
+          "cost": 3,
+          "m": 6,
+          "c": 0,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 5,
+          "cost": 2,
+          "m": 8,
+          "c": 0,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 6,
+          "cost": 3,
+          "m": 9,
+          "c": 0,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 0,
+      "mode": "noFleshraker",
+      "ok": false,
+      "m": 2,
+      "c": 1,
+      "trace": [
+        {
+          "cast": 1,
+          "cost": 2,
+          "m": 0,
+          "c": 1,
+          "spawn": false,
+          "golem": false,
+          "orientation": 1,
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 0,
+      "mode": "noAltar",
+      "ok": true,
+      "m": 7,
+      "c": 0,
+      "trace": [
+        {
+          "cast": 1,
+          "cost": 2,
+          "m": 1,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 2,
+          "cost": 3,
+          "m": 1,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 3,
+          "cost": 2,
+          "m": 4,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 1,
+          "damage": 3
+        },
+        {
+          "cast": 4,
+          "cost": 3,
+          "m": 4,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 5,
+          "cost": 2,
+          "m": 5,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 6,
+          "cost": 3,
+          "m": 7,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 0,
+          "damage": 3
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 0,
+      "mode": "noIronworks",
+      "ok": true,
+      "m": 13,
+      "c": 0,
+      "trace": [
+        {
+          "cast": 1,
+          "cost": 2,
+          "m": 2,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 2,
+          "cost": 3,
+          "m": 3,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 3,
+          "cost": 2,
+          "m": 7,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 1,
+          "damage": 3
+        },
+        {
+          "cast": 4,
+          "cost": 3,
+          "m": 8,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 5,
+          "cost": 2,
+          "m": 10,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 6,
+          "cost": 3,
+          "m": 13,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 0,
+          "damage": 3
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 0,
+      "mode": "neitherOutlet",
+      "ok": false,
+      "m": 0,
+      "c": 0,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 1,
+      "mode": "both",
+      "ok": true,
+      "m": 13,
+      "c": 1,
+      "trace": [
+        {
+          "cast": 1,
+          "cost": 2,
+          "m": 2,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 2,
+          "cost": 3,
+          "m": 5,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 0,
+          "damage": 3
+        },
+        {
+          "cast": 3,
+          "cost": 2,
+          "m": 7,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 4,
+          "cost": 3,
+          "m": 8,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 5,
+          "cost": 2,
+          "m": 12,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 1,
+          "damage": 3
+        },
+        {
+          "cast": 6,
+          "cost": 3,
+          "m": 13,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 1,
+      "mode": "noFoundry",
+      "ok": true,
+      "m": 9,
+      "c": 1,
+      "trace": [
+        {
+          "cast": 1,
+          "cost": 2,
+          "m": 2,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 2,
+          "cost": 3,
+          "m": 3,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 3,
+          "cost": 2,
+          "m": 5,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 4,
+          "cost": 3,
+          "m": 6,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 5,
+          "cost": 2,
+          "m": 8,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 6,
+          "cost": 3,
+          "m": 9,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 1,
+      "mode": "noFleshraker",
+      "ok": false,
+      "m": 2,
+      "c": 2,
+      "trace": [
+        {
+          "cast": 1,
+          "cost": 2,
+          "m": 0,
+          "c": 2,
+          "spawn": false,
+          "golem": false,
+          "orientation": 1,
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 1,
+      "mode": "noAltar",
+      "ok": true,
+      "m": 7,
+      "c": 1,
+      "trace": [
+        {
+          "cast": 1,
+          "cost": 2,
+          "m": 1,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 2,
+          "cost": 3,
+          "m": 3,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 0,
+          "damage": 3
+        },
+        {
+          "cast": 3,
+          "cost": 2,
+          "m": 4,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 4,
+          "cost": 3,
+          "m": 4,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 5,
+          "cost": 2,
+          "m": 7,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 1,
+          "damage": 3
+        },
+        {
+          "cast": 6,
+          "cost": 3,
+          "m": 7,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 1,
+      "mode": "noIronworks",
+      "ok": true,
+      "m": 13,
+      "c": 1,
+      "trace": [
+        {
+          "cast": 1,
+          "cost": 2,
+          "m": 2,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 2,
+          "cost": 3,
+          "m": 5,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 0,
+          "damage": 3
+        },
+        {
+          "cast": 3,
+          "cost": 2,
+          "m": 7,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 4,
+          "cost": 3,
+          "m": 8,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 5,
+          "cost": 2,
+          "m": 12,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 1,
+          "damage": 3
+        },
+        {
+          "cast": 6,
+          "cost": 3,
+          "m": 13,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 1,
+      "mode": "neitherOutlet",
+      "ok": false,
+      "m": 0,
+      "c": 1,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 2,
+      "mode": "both",
+      "ok": true,
+      "m": 13,
+      "c": 2,
+      "trace": [
+        {
+          "cast": 1,
+          "cost": 2,
+          "m": 4,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 1,
+          "damage": 3
+        },
+        {
+          "cast": 2,
+          "cost": 3,
+          "m": 5,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 3,
+          "cost": 2,
+          "m": 7,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 4,
+          "cost": 3,
+          "m": 10,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 0,
+          "damage": 3
+        },
+        {
+          "cast": 5,
+          "cost": 2,
+          "m": 12,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 6,
+          "cost": 3,
+          "m": 13,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 2,
+      "mode": "noFoundry",
+      "ok": true,
+      "m": 9,
+      "c": 2,
+      "trace": [
+        {
+          "cast": 1,
+          "cost": 2,
+          "m": 2,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 2,
+          "cost": 3,
+          "m": 3,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 3,
+          "cost": 2,
+          "m": 5,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 4,
+          "cost": 3,
+          "m": 6,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 5,
+          "cost": 2,
+          "m": 8,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 6,
+          "cost": 3,
+          "m": 9,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 2,
+      "mode": "noFleshraker",
+      "ok": true,
+      "m": 1,
+      "c": 2,
+      "trace": [
+        {
+          "cast": 1,
+          "cost": 2,
+          "m": 2,
+          "c": 0,
+          "spawn": false,
+          "golem": true,
+          "orientation": 1,
+          "damage": 0
+        },
+        {
+          "cast": 2,
+          "cost": 3,
+          "m": 1,
+          "c": 1,
+          "spawn": false,
+          "golem": false,
+          "orientation": 0,
+          "damage": 0
+        },
+        {
+          "cast": 3,
+          "cost": 2,
+          "m": 1,
+          "c": 2,
+          "spawn": false,
+          "golem": false,
+          "orientation": 1,
+          "damage": 0
+        },
+        {
+          "cast": 4,
+          "cost": 3,
+          "m": 2,
+          "c": 0,
+          "spawn": false,
+          "golem": true,
+          "orientation": 0,
+          "damage": 0
+        },
+        {
+          "cast": 5,
+          "cost": 2,
+          "m": 2,
+          "c": 1,
+          "spawn": false,
+          "golem": false,
+          "orientation": 1,
+          "damage": 0
+        },
+        {
+          "cast": 6,
+          "cost": 3,
+          "m": 1,
+          "c": 2,
+          "spawn": false,
+          "golem": false,
+          "orientation": 0,
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 2,
+      "mode": "noAltar",
+      "ok": true,
+      "m": 7,
+      "c": 2,
+      "trace": [
+        {
+          "cast": 1,
+          "cost": 2,
+          "m": 3,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 1,
+          "damage": 3
+        },
+        {
+          "cast": 2,
+          "cost": 3,
+          "m": 3,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 3,
+          "cost": 2,
+          "m": 4,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 4,
+          "cost": 3,
+          "m": 6,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 0,
+          "damage": 3
+        },
+        {
+          "cast": 5,
+          "cost": 2,
+          "m": 7,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 6,
+          "cost": 3,
+          "m": 7,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 2,
+      "mode": "noIronworks",
+      "ok": true,
+      "m": 13,
+      "c": 2,
+      "trace": [
+        {
+          "cast": 1,
+          "cost": 2,
+          "m": 4,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 1,
+          "damage": 3
+        },
+        {
+          "cast": 2,
+          "cost": 3,
+          "m": 5,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        },
+        {
+          "cast": 3,
+          "cost": 2,
+          "m": 7,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 4,
+          "cost": 3,
+          "m": 10,
+          "c": 0,
+          "spawn": true,
+          "golem": true,
+          "orientation": 0,
+          "damage": 3
+        },
+        {
+          "cast": 5,
+          "cost": 2,
+          "m": 12,
+          "c": 1,
+          "spawn": true,
+          "golem": false,
+          "orientation": 1,
+          "damage": 2
+        },
+        {
+          "cast": 6,
+          "cost": 3,
+          "m": 13,
+          "c": 2,
+          "spawn": true,
+          "golem": false,
+          "orientation": 0,
+          "damage": 2
+        }
+      ]
+    },
+    {
+      "costs": [
+        3,
+        2
+      ],
+      "charge": 2,
+      "mode": "neitherOutlet",
+      "ok": false,
+      "m": 0,
+      "c": 2,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 0,
+      "mode": "both",
+      "ok": false,
+      "m": 2,
+      "c": 0,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 0,
+      "mode": "noFoundry",
+      "ok": false,
+      "m": 2,
+      "c": 0,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 0,
+      "mode": "noFleshraker",
+      "ok": false,
+      "m": 2,
+      "c": 0,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 0,
+      "mode": "noAltar",
+      "ok": false,
+      "m": 2,
+      "c": 0,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 0,
+      "mode": "noIronworks",
+      "ok": false,
+      "m": 2,
+      "c": 0,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 0,
+      "mode": "neitherOutlet",
+      "ok": false,
+      "m": 0,
+      "c": 0,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 1,
+      "mode": "both",
+      "ok": false,
+      "m": 2,
+      "c": 1,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 1,
+      "mode": "noFoundry",
+      "ok": false,
+      "m": 2,
+      "c": 1,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 1,
+      "mode": "noFleshraker",
+      "ok": false,
+      "m": 2,
+      "c": 1,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 1,
+      "mode": "noAltar",
+      "ok": false,
+      "m": 2,
+      "c": 1,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 1,
+      "mode": "noIronworks",
+      "ok": false,
+      "m": 2,
+      "c": 1,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 1,
+      "mode": "neitherOutlet",
+      "ok": false,
+      "m": 0,
+      "c": 1,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 2,
+      "mode": "both",
+      "ok": false,
+      "m": 2,
+      "c": 2,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 2,
+      "mode": "noFoundry",
+      "ok": false,
+      "m": 2,
+      "c": 2,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 2,
+      "mode": "noFleshraker",
+      "ok": false,
+      "m": 2,
+      "c": 2,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 2,
+      "mode": "noAltar",
+      "ok": false,
+      "m": 2,
+      "c": 2,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 2,
+      "mode": "noIronworks",
+      "ok": false,
+      "m": 2,
+      "c": 2,
+      "trace": []
+    },
+    {
+      "costs": [
+        3,
+        3
+      ],
+      "charge": 2,
+      "mode": "neitherOutlet",
+      "ok": false,
+      "m": 0,
+      "c": 2,
+      "trace": []
+    }
+  ]
+}

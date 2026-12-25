@@ -1,0 +1,4989 @@
+{
+ "Adarkar Wastes": {
+  "cmc": 0.0,
+  "color_identity": [
+   "U",
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Adarkar Wastes",
+  "oracle_id": "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+  "oracle_text": "{T}: Add {C}.\n{T}: Add {W} or {U}. This land deals 1 damage to you.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Altar of the Brood": {
+  "cmc": 1.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Mill"
+  ],
+  "loyalty": null,
+  "mana_cost": "{1}",
+  "name": "Altar of the Brood",
+  "oracle_id": "c3aafcdd-c890-4971-b8a9-5bfcad794c0b",
+  "oracle_text": "Whenever another permanent you control enters, each opponent mills a card.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Ancient Den": {
+  "cmc": 0.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Ancient Den",
+  "oracle_id": "02f16726-f2f6-4943-b71a-93f8e26251d3",
+  "oracle_text": "{T}: Add {W}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact Land",
+  "types": [
+   "Artifact",
+   "Land"
+  ]
+ },
+ "Animation Module": {
+  "cmc": 1.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}",
+  "name": "Animation Module",
+  "oracle_id": "af42079b-a3c0-448c-9bb2-b915252e87a9",
+  "oracle_text": "Whenever one or more +1/+1 counters are put on a permanent you control, you may pay {1}. If you do, create a 1/1 colorless Servo artifact creature token.\n{3}, {T}: Choose a counter on target permanent or player. Give that permanent or player another counter of that kind.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Antler Skulkin": {
+  "cmc": 5.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{5}",
+  "name": "Antler Skulkin",
+  "oracle_id": "30572dd1-c982-4872-9f35-a91ed8b238f7",
+  "oracle_text": "{2}: Target white creature gains persist until end of turn. (When it dies, if it had no -1/-1 counters on it, return it to the battlefield under its owner's control with a -1/-1 counter on it.)",
+  "power": "3",
+  "subtypes": [
+   "Scarecrow"
+  ],
+  "toughness": "3",
+  "type_line": "Artifact Creature \u2014 Scarecrow",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Arcane Sanctum": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "U",
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Arcane Sanctum",
+  "oracle_id": "7d7cf15c-06b9-4062-a1eb-32614c458a3b",
+  "oracle_text": "This land enters tapped.\n{T}: Add {W}, {U}, or {B}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Arcane Signet": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Arcane Signet",
+  "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+  "oracle_text": "{T}: Add one mana of any color in your commander's color identity.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Arcbound Prototype": {
+  "cmc": 2.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Modular"
+  ],
+  "loyalty": null,
+  "mana_cost": "{1}{W}",
+  "name": "Arcbound Prototype",
+  "oracle_id": "ac1003b4-1f7c-4801-9dd3-5cb7d9881af8",
+  "oracle_text": "Modular 2 (This creature enters with two +1/+1 counters on it. When it dies, you may put its +1/+1 counters on target artifact creature.)",
+  "power": "0",
+  "subtypes": [
+   "Assembly-Worker"
+  ],
+  "toughness": "0",
+  "type_line": "Artifact Creature \u2014 Assembly-Worker",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Arcbound Worker": {
+  "cmc": 1.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Modular"
+  ],
+  "loyalty": null,
+  "mana_cost": "{1}",
+  "name": "Arcbound Worker",
+  "oracle_id": "6d9af084-cd5d-4242-b0f0-24a36d0a75d4",
+  "oracle_text": "Modular 1 (This creature enters with a +1/+1 counter on it. When it dies, you may put its +1/+1 counters on target artifact creature.)",
+  "power": "0",
+  "subtypes": [
+   "Construct"
+  ],
+  "toughness": "0",
+  "type_line": "Artifact Creature \u2014 Construct",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Archaeomancer": {
+  "cmc": 4.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}{U}{U}",
+  "name": "Archaeomancer",
+  "oracle_id": "a91a3266-cadd-47a0-9b20-160307f14c07",
+  "oracle_text": "When this creature enters, return target instant or sorcery card from your graveyard to your hand.",
+  "power": "1",
+  "subtypes": [
+   "Human",
+   "Wizard"
+  ],
+  "toughness": "2",
+  "type_line": "Creature \u2014 Human Wizard",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Ashnod's Altar": {
+  "cmc": 3.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}",
+  "name": "Ashnod's Altar",
+  "oracle_id": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+  "oracle_text": "Sacrifice a creature: Add {C}{C}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Assassin's Trophy": {
+  "cmc": 2.0,
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "colors": [
+   "B",
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{B}{G}",
+  "name": "Assassin's Trophy",
+  "oracle_id": "ac10d218-f9a6-4058-9cda-a15ca1b0b7b5",
+  "oracle_text": "Destroy target permanent an opponent controls. Its controller may search their library for a basic land card, put it onto the battlefield, then shuffle.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Instant",
+  "types": [
+   "Instant"
+  ]
+ },
+ "Auriok Salvagers": {
+  "cmc": 4.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}{W}",
+  "name": "Auriok Salvagers",
+  "oracle_id": "db2f3a06-f75e-4689-b147-9820aebb30e2",
+  "oracle_text": "{1}{W}: Return target artifact card with mana value 1 or less from your graveyard to your hand.",
+  "power": "2",
+  "subtypes": [
+   "Human",
+   "Soldier"
+  ],
+  "toughness": "4",
+  "type_line": "Creature \u2014 Human Soldier",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Battlefield Forge": {
+  "cmc": 0.0,
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Battlefield Forge",
+  "oracle_id": "6b75b94e-83b7-457e-ac41-7ca90b5a59aa",
+  "oracle_text": "{T}: Add {C}.\n{T}: Add {R} or {W}. This land deals 1 damage to you.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Beast Within": {
+  "cmc": 3.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}{G}",
+  "name": "Beast Within",
+  "oracle_id": "7735eeba-693b-47e2-bd51-414379cf1016",
+  "oracle_text": "Destroy target permanent. Its controller creates a 3/3 green Beast creature token.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Instant",
+  "types": [
+   "Instant"
+  ]
+ },
+ "Bolas's Citadel": {
+  "cmc": 6.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "commander": "legal",
+  "game_changer": true,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}{B}{B}{B}",
+  "name": "Bolas's Citadel",
+  "oracle_id": "2bd111bb-ce02-414c-b5b7-e0e037d8d96b",
+  "oracle_text": "You may look at the top card of your library any time.\nYou may play lands and cast spells from the top of your library. If you cast a spell this way, pay life equal to its mana value rather than pay its mana cost.\n{T}, Sacrifice ten nonland permanents: Each opponent loses 10 life.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Legendary Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Breya, Etherium Shaper": {
+  "cmc": 4.0,
+  "color_identity": [
+   "B",
+   "R",
+   "U",
+   "W"
+  ],
+  "colors": [
+   "B",
+   "R",
+   "U",
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{W}{U}{B}{R}",
+  "name": "Breya, Etherium Shaper",
+  "oracle_id": "d460a9e2-5a7d-4562-880e-45174be19a9d",
+  "oracle_text": "When Breya enters, create two 1/1 blue Thopter artifact creature tokens with flying.\n{2}, Sacrifice two artifacts: Choose one \u2014\n\u2022 Breya deals 3 damage to target player or planeswalker.\n\u2022 Target creature gets -4/-4 until end of turn.\n\u2022 You gain 5 life.",
+  "power": "4",
+  "subtypes": [
+   "Human"
+  ],
+  "toughness": "4",
+  "type_line": "Legendary Artifact Creature \u2014 Human",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Brought Back": {
+  "cmc": 2.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{W}{W}",
+  "name": "Brought Back",
+  "oracle_id": "f6ed46e2-08f9-4e89-aae3-e5dd7f30f007",
+  "oracle_text": "Choose up to two target permanent cards in your graveyard that were put there from the battlefield this turn. Return them to the battlefield tapped.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Instant",
+  "types": [
+   "Instant"
+  ]
+ },
+ "Buried Alive": {
+  "cmc": 3.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}{B}",
+  "name": "Buried Alive",
+  "oracle_id": "8203c621-a1a0-4865-8c9a-0d4064c86107",
+  "oracle_text": "Search your library for up to three creature cards, put them into your graveyard, then shuffle.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Sorcery",
+  "types": [
+   "Sorcery"
+  ]
+ },
+ "Buried Ruin": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Buried Ruin",
+  "oracle_id": "3644f316-f9a3-46c9-9b1e-747f86cf4ead",
+  "oracle_text": "{T}: Add {C}.\n{2}, {T}, Sacrifice this land: Return target artifact card from your graveyard to your hand.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Cathodion": {
+  "cmc": 3.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}",
+  "name": "Cathodion",
+  "oracle_id": "fcd4f816-2de1-4b30-82fb-cb87f45747ea",
+  "oracle_text": "When this creature dies, add {C}{C}{C}.",
+  "power": "3",
+  "subtypes": [
+   "Construct"
+  ],
+  "toughness": "3",
+  "type_line": "Artifact Creature \u2014 Construct",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Caves of Koilos": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Caves of Koilos",
+  "oracle_id": "33de01e9-ce5a-42d4-afcb-343cd54a6d80",
+  "oracle_text": "{T}: Add {C}.\n{T}: Add {W} or {B}. This land deals 1 damage to you.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Choked Estuary": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "U"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Choked Estuary",
+  "oracle_id": "d473b507-8c33-4118-bc10-b0a268776074",
+  "oracle_text": "As this land enters, you may reveal an Island or Swamp card from your hand. If you don't, this land enters tapped.\n{T}: Add {U} or {B}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Chromatic Sphere": {
+  "cmc": 1.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}",
+  "name": "Chromatic Sphere",
+  "oracle_id": "2e03e44a-9fff-4490-859f-b42e89e8563a",
+  "oracle_text": "{1}, {T}, Sacrifice this artifact: Add one mana of any color. Draw a card. (Activate only as an instant.)",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Chromatic Star": {
+  "cmc": 1.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}",
+  "name": "Chromatic Star",
+  "oracle_id": "fedbd40b-e3a5-449c-a8a3-b42e9da191a9",
+  "oracle_text": "{1}, {T}, Sacrifice this artifact: Add one mana of any color.\nWhen this artifact is put into a graveyard from the battlefield, draw a card.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Command Tower": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Command Tower",
+  "oracle_id": "0895c9b7-ae7d-4bb3-af17-3b75deb50a25",
+  "oracle_text": "{T}: Add one mana of any color in your commander's color identity.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Daretti, Scrap Savant": {
+  "cmc": 4.0,
+  "color_identity": [
+   "R"
+  ],
+  "colors": [
+   "R"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": "3",
+  "mana_cost": "{3}{R}",
+  "name": "Daretti, Scrap Savant",
+  "oracle_id": "ea9f4de3-fc35-435a-8dff-a5657d14a9bd",
+  "oracle_text": "+2: Discard up to two cards, then draw that many cards.\n\u22122: Sacrifice an artifact. If you do, return target artifact card from your graveyard to the battlefield.\n\u221210: You get an emblem with \"Whenever an artifact is put into your graveyard from the battlefield, return that card to the battlefield at the beginning of the next end step.\"\nDaretti, Scrap Savant can be your commander.",
+  "power": null,
+  "subtypes": [
+   "Daretti"
+  ],
+  "toughness": null,
+  "type_line": "Legendary Planeswalker \u2014 Daretti",
+  "types": [
+   "Planeswalker"
+  ]
+ },
+ "Darkmoss Bridge": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Indestructible"
+  ],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Darkmoss Bridge",
+  "oracle_id": "2065cada-4078-41c4-9e06-2460d2a2e8ee",
+  "oracle_text": "This land enters tapped.\nIndestructible\n{T}: Add {B} or {G}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact Land",
+  "types": [
+   "Artifact",
+   "Land"
+  ]
+ },
+ "Darksteel Citadel": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Indestructible"
+  ],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Darksteel Citadel",
+  "oracle_id": "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
+  "oracle_text": "Indestructible\n{T}: Add {C}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact Land",
+  "types": [
+   "Artifact",
+   "Land"
+  ]
+ },
+ "Deadly Dispute": {
+  "cmc": 2.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Treasure"
+  ],
+  "loyalty": null,
+  "mana_cost": "{1}{B}",
+  "name": "Deadly Dispute",
+  "oracle_id": "457af74a-02b3-4659-846d-63e482667f34",
+  "oracle_text": "As an additional cost to cast this spell, sacrifice an artifact or creature.\nDraw two cards and create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Instant",
+  "types": [
+   "Instant"
+  ]
+ },
+ "Diabolic Intent": {
+  "cmc": 2.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}{B}",
+  "name": "Diabolic Intent",
+  "oracle_id": "038519b9-bca8-4b27-b5ac-2409595469d0",
+  "oracle_text": "As an additional cost to cast this spell, sacrifice a creature.\nSearch your library for a card, put that card into your hand, then shuffle.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Sorcery",
+  "types": [
+   "Sorcery"
+  ]
+ },
+ "Disciple of the Vault": {
+  "cmc": 1.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{B}",
+  "name": "Disciple of the Vault",
+  "oracle_id": "c8625113-0ce4-4454-83a1-25c31b8bfb9a",
+  "oracle_text": "Whenever an artifact is put into a graveyard from the battlefield, you may have target opponent lose 1 life.",
+  "power": "1",
+  "subtypes": [
+   "Human",
+   "Cleric"
+  ],
+  "toughness": "1",
+  "type_line": "Creature \u2014 Human Cleric",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Dispatch": {
+  "cmc": 1.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Metalcraft"
+  ],
+  "loyalty": null,
+  "mana_cost": "{W}",
+  "name": "Dispatch",
+  "oracle_id": "133c99c0-3652-410f-8100-68015a47af9f",
+  "oracle_text": "Tap target creature.\nMetalcraft \u2014 If you control three or more artifacts, exile that creature.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Instant",
+  "types": [
+   "Instant"
+  ]
+ },
+ "Dross Scorpion": {
+  "cmc": 4.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{4}",
+  "name": "Dross Scorpion",
+  "oracle_id": "132786bb-157c-4e2c-8f82-13df6a667448",
+  "oracle_text": "Whenever this creature or another artifact creature dies, you may untap target artifact.",
+  "power": "3",
+  "subtypes": [
+   "Scorpion"
+  ],
+  "toughness": "1",
+  "type_line": "Artifact Creature \u2014 Scorpion",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Drossforge Bridge": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "R"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Indestructible"
+  ],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Drossforge Bridge",
+  "oracle_id": "44b83535-fdbf-4307-bf53-ca20470a768d",
+  "oracle_text": "This land enters tapped.\nIndestructible\n{T}: Add {B} or {R}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact Land",
+  "types": [
+   "Artifact",
+   "Land"
+  ]
+ },
+ "Drowned Catacomb": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "U"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Drowned Catacomb",
+  "oracle_id": "819fc966-434e-470f-91e9-a38df974ad17",
+  "oracle_text": "This land enters tapped unless you control an Island or a Swamp.\n{T}: Add {U} or {B}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Emergence Zone": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Emergence Zone",
+  "oracle_id": "7536eb66-959d-4dca-9b75-895572ef733c",
+  "oracle_text": "{T}: Add {C}.\n{1}, {T}, Sacrifice this land: You may cast spells this turn as though they had flash.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Emry, Lurker of the Loch": {
+  "cmc": 3.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Affinity",
+   "Mill"
+  ],
+  "loyalty": null,
+  "mana_cost": "{2}{U}",
+  "name": "Emry, Lurker of the Loch",
+  "oracle_id": "da3e7d3d-2ca0-40c3-9602-fca37c92f507",
+  "oracle_text": "Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)\nWhen Emry enters, mill four cards.\n{T}: Choose target artifact card in your graveyard. You may cast that card this turn. (You still pay its costs. Timing rules still apply.)",
+  "power": "1",
+  "subtypes": [
+   "Merfolk",
+   "Wizard"
+  ],
+  "toughness": "2",
+  "type_line": "Legendary Creature \u2014 Merfolk Wizard",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Enlightened Tutor": {
+  "cmc": 1.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": true,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{W}",
+  "name": "Enlightened Tutor",
+  "oracle_id": "c5229c17-b7be-4b05-b683-f2277edc4849",
+  "oracle_text": "Search your library for an artifact or enchantment card, reveal it, then shuffle and put that card on top.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Instant",
+  "types": [
+   "Instant"
+  ]
+ },
+ "Eternal Witness": {
+  "cmc": 3.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}{G}{G}",
+  "name": "Eternal Witness",
+  "oracle_id": "30b24e8e-3b0e-4d8e-90f3-f66eb7c1858c",
+  "oracle_text": "When this creature enters, you may return target card from your graveyard to your hand.",
+  "power": "2",
+  "subtypes": [
+   "Human",
+   "Shaman"
+  ],
+  "toughness": "1",
+  "type_line": "Creature \u2014 Human Shaman",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Etherium Sculptor": {
+  "cmc": 2.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}{U}",
+  "name": "Etherium Sculptor",
+  "oracle_id": "96b87445-6362-4a17-91b2-cbf203fd03fd",
+  "oracle_text": "Artifact spells you cast cost {1} less to cast.",
+  "power": "1",
+  "subtypes": [
+   "Vedalken",
+   "Artificer"
+  ],
+  "toughness": "2",
+  "type_line": "Artifact Creature \u2014 Vedalken Artificer",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Everflowing Chalice": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Multikicker"
+  ],
+  "loyalty": null,
+  "mana_cost": "{0}",
+  "name": "Everflowing Chalice",
+  "oracle_id": "0a79237e-0811-4a8a-bd4d-db3ca91bff22",
+  "oracle_text": "Multikicker {2} (You may pay an additional {2} any number of times as you cast this spell.)\nThis artifact enters with a charge counter on it for each time it was kicked.\n{T}: Add {C} for each charge counter on this artifact.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Evolution Sage": {
+  "cmc": 3.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Proliferate",
+   "Landfall"
+  ],
+  "loyalty": null,
+  "mana_cost": "{2}{G}",
+  "name": "Evolution Sage",
+  "oracle_id": "b45fdeab-00cc-4422-af9f-66f30a880a7c",
+  "oracle_text": "Landfall \u2014 Whenever a land you control enters, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+  "power": "3",
+  "subtypes": [
+   "Elf",
+   "Druid"
+  ],
+  "toughness": "2",
+  "type_line": "Creature \u2014 Elf Druid",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Evolutionary Leap": {
+  "cmc": 2.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}{G}",
+  "name": "Evolutionary Leap",
+  "oracle_id": "44cf5ef4-2b0f-4d9d-bf87-8835424721d0",
+  "oracle_text": "{G}, Sacrifice a creature: Reveal cards from the top of your library until you reveal a creature card. Put that card into your hand and the rest on the bottom of your library in a random order.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Enchantment",
+  "types": [
+   "Enchantment"
+  ]
+ },
+ "Executioner's Capsule": {
+  "cmc": 1.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{B}",
+  "name": "Executioner's Capsule",
+  "oracle_id": "c9cd266c-7ecf-4beb-b9da-69b88f33abd3",
+  "oracle_text": "{1}{B}, {T}, Sacrifice this artifact: Destroy target nonblack creature.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Exotic Orchard": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Exotic Orchard",
+  "oracle_id": "27b047e3-0d41-45e2-98e9-9391d7923a1e",
+  "oracle_text": "{T}: Add one mana of any color that a land an opponent controls could produce.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Fabricate": {
+  "cmc": 3.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}{U}",
+  "name": "Fabricate",
+  "oracle_id": "422e1869-134f-463d-9fa1-86b66a998b3e",
+  "oracle_text": "Search your library for an artifact card, reveal it, put it into your hand, then shuffle.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Sorcery",
+  "types": [
+   "Sorcery"
+  ]
+ },
+ "Faith's Reward": {
+  "cmc": 4.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}{W}",
+  "name": "Faith's Reward",
+  "oracle_id": "2fbb6703-3517-4117-9ca4-45e90a6216ce",
+  "oracle_text": "Return to the battlefield all permanent cards in your graveyard that were put there from the battlefield this turn.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Instant",
+  "types": [
+   "Instant"
+  ]
+ },
+ "Fangren Marauder": {
+  "cmc": 6.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{5}{G}",
+  "name": "Fangren Marauder",
+  "oracle_id": "e154e612-4041-4fb7-903f-917588dbe58e",
+  "oracle_text": "Whenever an artifact is put into a graveyard from the battlefield, you may gain 5 life.",
+  "power": "5",
+  "subtypes": [
+   "Beast"
+  ],
+  "toughness": "5",
+  "type_line": "Creature \u2014 Beast",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Fellwar Stone": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Fellwar Stone",
+  "oracle_id": "95560508-7ac9-4be9-8a3f-3c7d5b52807b",
+  "oracle_text": "{T}: Add one mana of any color that a land an opponent controls could produce.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Forest": {
+  "cmc": 0.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Forest",
+  "oracle_id": "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+  "oracle_text": "({T}: Add {G}.)",
+  "power": null,
+  "subtypes": [
+   "Forest"
+  ],
+  "toughness": null,
+  "type_line": "Basic Land \u2014 Forest",
+  "types": [
+   "Land"
+  ]
+ },
+ "Foundry Inspector": {
+  "cmc": 3.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}",
+  "name": "Foundry Inspector",
+  "oracle_id": "18f22960-87ec-43cd-82ea-ec5cabf49ad3",
+  "oracle_text": "Artifact spells you cast cost {1} less to cast.",
+  "power": "3",
+  "subtypes": [
+   "Construct"
+  ],
+  "toughness": "2",
+  "type_line": "Artifact Creature \u2014 Construct",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Genesis Chamber": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Genesis Chamber",
+  "oracle_id": "150ab025-5cc3-4468-a724-bbba8838445d",
+  "oracle_text": "Whenever a nontoken creature enters, if this artifact is untapped, that creature's controller creates a 1/1 colorless Myr artifact creature token.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Ghostly Flicker": {
+  "cmc": 3.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}{U}",
+  "name": "Ghostly Flicker",
+  "oracle_id": "ad0070db-6454-41cb-861f-8f5b8fc2a3b8",
+  "oracle_text": "Exile two target artifacts, creatures, and/or lands you control, then return those cards to the battlefield under your control.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Instant",
+  "types": [
+   "Instant"
+  ]
+ },
+ "Glacial Fortress": {
+  "cmc": 0.0,
+  "color_identity": [
+   "U",
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Glacial Fortress",
+  "oracle_id": "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+  "oracle_text": "This land enters tapped unless you control a Plains or an Island.\n{T}: Add {W} or {U}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Glaring Fleshraker": {
+  "cmc": 3.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}{C}",
+  "name": "Glaring Fleshraker",
+  "oracle_id": "0ffce5e0-6b1d-4d1a-9318-1a1a219df532",
+  "oracle_text": "Whenever you cast a colorless spell, create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\"\nWhenever another colorless creature you control enters, this creature deals 1 damage to each opponent.",
+  "power": "2",
+  "subtypes": [
+   "Eldrazi",
+   "Drone"
+  ],
+  "toughness": "2",
+  "type_line": "Creature \u2014 Eldrazi Drone",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Glissa, the Traitor": {
+  "cmc": 3.0,
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "colors": [
+   "B",
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "First strike",
+   "Deathtouch"
+  ],
+  "loyalty": null,
+  "mana_cost": "{B}{G}{G}",
+  "name": "Glissa, the Traitor",
+  "oracle_id": "cafacba9-195c-44ea-ba80-3e489274759c",
+  "oracle_text": "First strike, deathtouch\nWhenever a creature an opponent controls dies, you may return target artifact card from your graveyard to your hand.",
+  "power": "3",
+  "subtypes": [
+   "Phyrexian",
+   "Zombie",
+   "Elf"
+  ],
+  "toughness": "3",
+  "type_line": "Legendary Creature \u2014 Phyrexian Zombie Elf",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Goblin Engineer": {
+  "cmc": 2.0,
+  "color_identity": [
+   "R"
+  ],
+  "colors": [
+   "R"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}{R}",
+  "name": "Goblin Engineer",
+  "oracle_id": "c1d6cce8-085f-42cb-8b0c-b6fbbf88b16a",
+  "oracle_text": "When this creature enters, you may search your library for an artifact card, put it into your graveyard, then shuffle.\n{R}, {T}, Sacrifice an artifact: Return target artifact card with mana value 3 or less from your graveyard to the battlefield.",
+  "power": "1",
+  "subtypes": [
+   "Goblin",
+   "Artificer"
+  ],
+  "toughness": "2",
+  "type_line": "Creature \u2014 Goblin Artificer",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Goblin Welder": {
+  "cmc": 1.0,
+  "color_identity": [
+   "R"
+  ],
+  "colors": [
+   "R"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{R}",
+  "name": "Goblin Welder",
+  "oracle_id": "9fc28e1f-f4ea-4bf8-9442-a36dba3b3b29",
+  "oracle_text": "{T}: Choose target artifact a player controls and target artifact card in that player's graveyard. If both targets are still legal as this ability resolves, that player simultaneously sacrifices the artifact and returns the artifact card to the battlefield.",
+  "power": "1",
+  "subtypes": [
+   "Goblin",
+   "Artificer"
+  ],
+  "toughness": "1",
+  "type_line": "Creature \u2014 Goblin Artificer",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Goldmire Bridge": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Indestructible"
+  ],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Goldmire Bridge",
+  "oracle_id": "c9b7ea9c-3bcb-4538-aa25-cdb82a52037e",
+  "oracle_text": "This land enters tapped.\nIndestructible\n{T}: Add {W} or {B}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact Land",
+  "types": [
+   "Artifact",
+   "Land"
+  ]
+ },
+ "Golgari Charm": {
+  "cmc": 2.0,
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "colors": [
+   "B",
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Regenerate"
+  ],
+  "loyalty": null,
+  "mana_cost": "{B}{G}",
+  "name": "Golgari Charm",
+  "oracle_id": "f0ab7166-9fcf-46e5-af2c-b7f628db4789",
+  "oracle_text": "Choose one \u2014\n\u2022 All creatures get -1/-1 until end of turn.\n\u2022 Destroy target enchantment.\n\u2022 Regenerate each creature you control.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Instant",
+  "types": [
+   "Instant"
+  ]
+ },
+ "Golgari Findbroker": {
+  "cmc": 4.0,
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "colors": [
+   "B",
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{B}{B}{G}{G}",
+  "name": "Golgari Findbroker",
+  "oracle_id": "e5456b35-d7a9-4717-90df-c6c46f1ec437",
+  "oracle_text": "When this creature enters, return target permanent card from your graveyard to your hand.",
+  "power": "3",
+  "subtypes": [
+   "Elf",
+   "Shaman"
+  ],
+  "toughness": "4",
+  "type_line": "Creature \u2014 Elf Shaman",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Golgari Rot Farm": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Golgari Rot Farm",
+  "oracle_id": "1b301478-b14f-4ef8-94e6-9647d582eabe",
+  "oracle_text": "This land enters tapped.\nWhen this land enters, return a land you control to its owner's hand.\n{T}: Add {B}{G}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Great Furnace": {
+  "cmc": 0.0,
+  "color_identity": [
+   "R"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Great Furnace",
+  "oracle_id": "f4819061-b0b5-48ab-af7b-6525c3d2eab7",
+  "oracle_text": "{T}: Add {R}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact Land",
+  "types": [
+   "Artifact",
+   "Land"
+  ]
+ },
+ "Greater Good": {
+  "cmc": 4.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}{G}{G}",
+  "name": "Greater Good",
+  "oracle_id": "dc0593c2-ccb4-4648-a592-c5bcd121dc72",
+  "oracle_text": "Sacrifice a creature: Draw cards equal to the sacrificed creature's power, then discard three cards.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Enchantment",
+  "types": [
+   "Enchantment"
+  ]
+ },
+ "Grinding Station": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Mill"
+  ],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Grinding Station",
+  "oracle_id": "0fcd476f-4db8-4293-9388-1678a0043c9e",
+  "oracle_text": "{T}, Sacrifice an artifact: Target player mills three cards.\nWhenever an artifact enters, you may untap this artifact.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Guidelight Pathmaker": {
+  "cmc": 6.0,
+  "color_identity": [
+   "U",
+   "W"
+  ],
+  "colors": [
+   "U",
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Vigilance",
+   "Crew"
+  ],
+  "loyalty": null,
+  "mana_cost": "{4}{W}{U}",
+  "name": "Guidelight Pathmaker",
+  "oracle_id": "f8103865-5086-4f16-a35a-a56acdab1547",
+  "oracle_text": "Vigilance\nWhen this Vehicle enters, you may search your library for an artifact card and reveal it. Put it onto the battlefield if its mana value is 2 or less. Otherwise, put it into your hand. If you search your library this way, shuffle.\nCrew 2",
+  "power": "6",
+  "subtypes": [
+   "Vehicle"
+  ],
+  "toughness": "5",
+  "type_line": "Artifact \u2014 Vehicle",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Hangarback Walker": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{X}{X}",
+  "name": "Hangarback Walker",
+  "oracle_id": "dde55256-5259-44e7-a267-fca45a7f0d04",
+  "oracle_text": "This creature enters with X +1/+1 counters on it.\nWhen this creature dies, create a 1/1 colorless Thopter artifact creature token with flying for each +1/+1 counter on this creature.\n{1}, {T}: Put a +1/+1 counter on this creature.",
+  "power": "0",
+  "subtypes": [
+   "Construct"
+  ],
+  "toughness": "0",
+  "type_line": "Artifact Creature \u2014 Construct",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Hardened Scales": {
+  "cmc": 1.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{G}",
+  "name": "Hardened Scales",
+  "oracle_id": "a1f3da21-af6d-450e-bf0b-985d158418e6",
+  "oracle_text": "If one or more +1/+1 counters would be put on a creature you control, that many plus one +1/+1 counters are put on it instead.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Enchantment",
+  "types": [
+   "Enchantment"
+  ]
+ },
+ "Haywire Mite": {
+  "cmc": 1.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}",
+  "name": "Haywire Mite",
+  "oracle_id": "749d2994-44e7-40d3-8630-7bebed239e9e",
+  "oracle_text": "When this creature dies, you gain 2 life.\n{G}, Sacrifice this creature: Exile target noncreature artifact or noncreature enchantment.",
+  "power": "1",
+  "subtypes": [
+   "Insect"
+  ],
+  "toughness": "1",
+  "type_line": "Artifact Creature \u2014 Insect",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Hierophant's Chalice": {
+  "cmc": 3.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}",
+  "name": "Hierophant's Chalice",
+  "oracle_id": "52732f93-b951-43c3-bb02-c254996606e5",
+  "oracle_text": "When this artifact enters, target opponent loses 1 life and you gain 1 life.\n{T}: Add {C}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Hope of Ghirapur": {
+  "cmc": 1.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Flying"
+  ],
+  "loyalty": null,
+  "mana_cost": "{1}",
+  "name": "Hope of Ghirapur",
+  "oracle_id": "1a20e805-c80b-4710-917b-706d29ec395e",
+  "oracle_text": "Flying\nSacrifice Hope of Ghirapur: Until your next turn, target player who was dealt combat damage by Hope of Ghirapur this turn can't cast noncreature spells.",
+  "power": "1",
+  "subtypes": [
+   "Thopter"
+  ],
+  "toughness": "1",
+  "type_line": "Legendary Artifact Creature \u2014 Thopter",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Ichor Wellspring": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Ichor Wellspring",
+  "oracle_id": "5b5ef43b-13fd-4461-8d2d-18be65e9a790",
+  "oracle_text": "When this artifact enters or is put into a graveyard from the battlefield, draw a card.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Ingenious Artillerist": {
+  "cmc": 3.0,
+  "color_identity": [
+   "R"
+  ],
+  "colors": [
+   "R"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}{R}",
+  "name": "Ingenious Artillerist",
+  "oracle_id": "752c7723-90f8-4e3a-8266-f251ee0dadd8",
+  "oracle_text": "Whenever one or more artifacts you control enter, this creature deals that much damage to each opponent.",
+  "power": "3",
+  "subtypes": [
+   "Human",
+   "Artificer"
+  ],
+  "toughness": "1",
+  "type_line": "Creature \u2014 Human Artificer",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Inventors' Fair": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Inventors' Fair",
+  "oracle_id": "91d4a5fe-fd6d-4b14-a63f-61b4d0ecd9c4",
+  "oracle_text": "At the beginning of your upkeep, if you control three or more artifacts, you gain 1 life.\n{T}: Add {C}.\n{4}, {T}, Sacrifice Inventors' Fair: Search your library for an artifact card, reveal it, put it into your hand, then shuffle. Activate only if you control three or more artifacts.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Legendary Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Iron Apprentice": {
+  "cmc": 1.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}",
+  "name": "Iron Apprentice",
+  "oracle_id": "cd0c8db0-67ee-483b-8298-455cce35fef7",
+  "oracle_text": "This creature enters with a +1/+1 counter on it.\nWhen this creature dies, if it had counters on it, put those counters on target creature you control.",
+  "power": "0",
+  "subtypes": [
+   "Construct"
+  ],
+  "toughness": "0",
+  "type_line": "Artifact Creature \u2014 Construct",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Island": {
+  "cmc": 0.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Island",
+  "oracle_id": "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+  "oracle_text": "({T}: Add {U}.)",
+  "power": null,
+  "subtypes": [
+   "Island"
+  ],
+  "toughness": null,
+  "type_line": "Basic Land \u2014 Island",
+  "types": [
+   "Land"
+  ]
+ },
+ "Isolated Chapel": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Isolated Chapel",
+  "oracle_id": "7e5d9efe-48a9-434b-bb09-056e0e09cc9a",
+  "oracle_text": "This land enters tapped unless you control a Plains or a Swamp.\n{T}: Add {W} or {B}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Jhoira's Familiar": {
+  "cmc": 4.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Flying"
+  ],
+  "loyalty": null,
+  "mana_cost": "{4}",
+  "name": "Jhoira's Familiar",
+  "oracle_id": "df4b5f7b-9d83-49b1-bd5e-77d0652eb34c",
+  "oracle_text": "Flying\nHistoric spells you cast cost {1} less to cast. (Artifacts, legendaries, and Sagas are historic.)",
+  "power": "2",
+  "subtypes": [
+   "Bird"
+  ],
+  "toughness": "2",
+  "type_line": "Artifact Creature \u2014 Bird",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Jungle Hollow": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Jungle Hollow",
+  "oracle_id": "6de714e1-446d-4fb9-9e3d-bcd3ec6af9ca",
+  "oracle_text": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {B} or {G}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Junk Diver": {
+  "cmc": 3.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Flying"
+  ],
+  "loyalty": null,
+  "mana_cost": "{3}",
+  "name": "Junk Diver",
+  "oracle_id": "08c595da-9305-42a9-b72f-5ccc546edc01",
+  "oracle_text": "Flying\nWhen this creature dies, return another target artifact card from your graveyard to your hand.",
+  "power": "1",
+  "subtypes": [
+   "Bird"
+  ],
+  "toughness": "1",
+  "type_line": "Artifact Creature \u2014 Bird",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Kami of Whispered Hopes": {
+  "cmc": 3.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}{G}",
+  "name": "Kami of Whispered Hopes",
+  "oracle_id": "f122624f-f30d-444e-a62a-939829241045",
+  "oracle_text": "If one or more +1/+1 counters would be put on a permanent you control, that many plus one +1/+1 counters are put on that permanent instead.\n{T}: Add X mana of any one color, where X is this creature's power.",
+  "power": "1",
+  "subtypes": [
+   "Spirit"
+  ],
+  "toughness": "1",
+  "type_line": "Creature \u2014 Spirit",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Karmic Guide": {
+  "cmc": 5.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Echo",
+   "Flying",
+   "Protection"
+  ],
+  "loyalty": null,
+  "mana_cost": "{3}{W}{W}",
+  "name": "Karmic Guide",
+  "oracle_id": "8c31fec9-e4b3-4761-990e-7be38eb05604",
+  "oracle_text": "Flying, protection from black\nEcho {3}{W}{W} (At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)\nWhen this creature enters, return target creature card from your graveyard to the battlefield.",
+  "power": "2",
+  "subtypes": [
+   "Angel",
+   "Spirit"
+  ],
+  "toughness": "2",
+  "type_line": "Creature \u2014 Angel Spirit",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Krark-Clan Ironworks": {
+  "cmc": 4.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{4}",
+  "name": "Krark-Clan Ironworks",
+  "oracle_id": "68e1f7e0-a9b3-437f-8086-0c0cb85f2880",
+  "oracle_text": "Sacrifice an artifact: Add {C}{C}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Leonin Squire": {
+  "cmc": 2.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}{W}",
+  "name": "Leonin Squire",
+  "oracle_id": "fa19c9d7-fe93-4e93-a5ef-9af9c6cd1a5e",
+  "oracle_text": "When this creature enters, return target artifact card with mana value 1 or less from your graveyard to your hand.",
+  "power": "2",
+  "subtypes": [
+   "Cat",
+   "Soldier"
+  ],
+  "toughness": "2",
+  "type_line": "Creature \u2014 Cat Soldier",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Llanowar Wastes": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Llanowar Wastes",
+  "oracle_id": "32116127-cf96-4a1b-8896-a1ebc087b597",
+  "oracle_text": "{T}: Add {C}.\n{T}: Add {B} or {G}. This land deals 1 damage to you.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Loran of the Third Path": {
+  "cmc": 3.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Vigilance"
+  ],
+  "loyalty": null,
+  "mana_cost": "{2}{W}",
+  "name": "Loran of the Third Path",
+  "oracle_id": "b3d81980-76f2-44e2-b1c9-01e30c726312",
+  "oracle_text": "Vigilance\nWhen Loran enters, destroy up to one target artifact or enchantment.\n{T}: You and target opponent each draw a card.",
+  "power": "2",
+  "subtypes": [
+   "Human",
+   "Artificer"
+  ],
+  "toughness": "1",
+  "type_line": "Legendary Creature \u2014 Human Artificer",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Lotus Petal": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{0}",
+  "name": "Lotus Petal",
+  "oracle_id": "32e5339e-9e4f-46f8-b305-f9d6d3ba8bb5",
+  "oracle_text": "{T}, Sacrifice this artifact: Add one mana of any color.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Marionette Apprentice": {
+  "cmc": 2.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Fabricate"
+  ],
+  "loyalty": null,
+  "mana_cost": "{1}{B}",
+  "name": "Marionette Apprentice",
+  "oracle_id": "726d9d2c-736a-4852-9938-a0f50d8fd89f",
+  "oracle_text": "Fabricate 1 (When this creature enters, put a +1/+1 counter on it or create a 1/1 colorless Servo artifact creature token.)\nWhenever another creature or artifact you control is put into a graveyard from the battlefield, each opponent loses 1 life.",
+  "power": "1",
+  "subtypes": [
+   "Human",
+   "Artificer"
+  ],
+  "toughness": "2",
+  "type_line": "Creature \u2014 Human Artificer",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Marionette Master": {
+  "cmc": 6.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Fabricate"
+  ],
+  "loyalty": null,
+  "mana_cost": "{4}{B}{B}",
+  "name": "Marionette Master",
+  "oracle_id": "dabbf796-3b88-499e-8839-06fa36fe01ac",
+  "oracle_text": "Fabricate 3 (When this creature enters, put three +1/+1 counters on it or create three 1/1 colorless Servo artifact creature tokens.)\nWhenever an artifact you control is put into a graveyard from the battlefield, target opponent loses life equal to this creature's power.",
+  "power": "1",
+  "subtypes": [
+   "Human",
+   "Artificer"
+  ],
+  "toughness": "3",
+  "type_line": "Creature \u2014 Human Artificer",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Memnite": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{0}",
+  "name": "Memnite",
+  "oracle_id": "7663ac7c-1de3-4250-b96a-fae9dbd66a27",
+  "oracle_text": "",
+  "power": "1",
+  "subtypes": [
+   "Construct"
+  ],
+  "toughness": "1",
+  "type_line": "Artifact Creature \u2014 Construct",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Meteor Golem": {
+  "cmc": 7.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{7}",
+  "name": "Meteor Golem",
+  "oracle_id": "d9f11aa1-9219-42a8-85a9-a8f204160706",
+  "oracle_text": "When this creature enters, destroy target nonland permanent an opponent controls.",
+  "power": "3",
+  "subtypes": [
+   "Golem"
+  ],
+  "toughness": "3",
+  "type_line": "Artifact Creature \u2014 Golem",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Mind Stone": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Mind Stone",
+  "oracle_id": "c97361b5-af16-4a7b-af85-a429dbaf4ad2",
+  "oracle_text": "{T}: Add {C}.\n{1}, {T}, Sacrifice this artifact: Draw a card.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Mirkwood Bats": {
+  "cmc": 4.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Flying"
+  ],
+  "loyalty": null,
+  "mana_cost": "{3}{B}",
+  "name": "Mirkwood Bats",
+  "oracle_id": "0636b6c3-0662-420a-b30d-f0a14e7c512d",
+  "oracle_text": "Flying\nWhenever you create or sacrifice a token, each opponent loses 1 life.",
+  "power": "2",
+  "subtypes": [
+   "Bat"
+  ],
+  "toughness": "3",
+  "type_line": "Creature \u2014 Bat",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Mishra's Bauble": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{0}",
+  "name": "Mishra's Bauble",
+  "oracle_id": "63afc3d1-7653-476e-838f-fc18d4a62a21",
+  "oracle_text": "{T}, Sacrifice this artifact: Look at the top card of target player's library. Draw a card at the beginning of the next turn's upkeep.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Mistvault Bridge": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "U"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Indestructible"
+  ],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Mistvault Bridge",
+  "oracle_id": "33ee23bc-6327-4a54-a704-dfd83be36bb5",
+  "oracle_text": "This land enters tapped.\nIndestructible\n{T}: Add {U} or {B}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact Land",
+  "types": [
+   "Artifact",
+   "Land"
+  ]
+ },
+ "Molder Beast": {
+  "cmc": 5.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Trample"
+  ],
+  "loyalty": null,
+  "mana_cost": "{4}{G}",
+  "name": "Molder Beast",
+  "oracle_id": "2b732c6a-f09c-4ac0-ae3a-1d8820b69aba",
+  "oracle_text": "Trample\nWhenever an artifact is put into a graveyard from the battlefield, this creature gets +2/+0 until end of turn.",
+  "power": "5",
+  "subtypes": [
+   "Beast"
+  ],
+  "toughness": "3",
+  "type_line": "Creature \u2014 Beast",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Mountain": {
+  "cmc": 0.0,
+  "color_identity": [
+   "R"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Mountain",
+  "oracle_id": "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+  "oracle_text": "({T}: Add {R}.)",
+  "power": null,
+  "subtypes": [
+   "Mountain"
+  ],
+  "toughness": null,
+  "type_line": "Basic Land \u2014 Mountain",
+  "types": [
+   "Land"
+  ]
+ },
+ "Mox Amber": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": true,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{0}",
+  "name": "Mox Amber",
+  "oracle_id": "7a43bd27-fdd8-41f0-9bc4-92568f3408f1",
+  "oracle_text": "{T}: Add one mana of any color among legendary creatures and planeswalkers you control.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Legendary Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Mycosynth Wellspring": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Mycosynth Wellspring",
+  "oracle_id": "9ec43ec6-b625-4be8-8f79-3679e6657dbc",
+  "oracle_text": "When this artifact enters or is put into a graveyard from the battlefield, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Myr Battlesphere": {
+  "cmc": 7.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{7}",
+  "name": "Myr Battlesphere",
+  "oracle_id": "c53ba31a-ba27-4e17-9a92-311acb1cab29",
+  "oracle_text": "When this creature enters, create four 1/1 colorless Myr artifact creature tokens.\nWhenever this creature attacks, you may tap X untapped Myr you control. If you do, this creature gets +X/+0 until end of turn and deals X damage to the player or planeswalker it's attacking.",
+  "power": "4",
+  "subtypes": [
+   "Myr",
+   "Construct"
+  ],
+  "toughness": "7",
+  "type_line": "Artifact Creature \u2014 Myr Construct",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Myr Kinsmith": {
+  "cmc": 4.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{4}",
+  "name": "Myr Kinsmith",
+  "oracle_id": "97bb382b-16b2-44db-a2bd-de09ca90bfcc",
+  "oracle_text": "When this creature enters, you may search your library for a Myr card, reveal it, put it into your hand, then shuffle.",
+  "power": "3",
+  "subtypes": [
+   "Myr"
+  ],
+  "toughness": "1",
+  "type_line": "Artifact Creature \u2014 Myr",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Myr Moonvessel": {
+  "cmc": 1.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}",
+  "name": "Myr Moonvessel",
+  "oracle_id": "3e922661-80df-4e84-a12a-524bc74e6c9d",
+  "oracle_text": "When this creature dies, add {C}.",
+  "power": "1",
+  "subtypes": [
+   "Myr"
+  ],
+  "toughness": "1",
+  "type_line": "Artifact Creature \u2014 Myr",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Myr Retriever": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Myr Retriever",
+  "oracle_id": "d07d3be3-f69d-4484-8467-cffd43871788",
+  "oracle_text": "When this creature dies, return another target artifact card from your graveyard to your hand.",
+  "power": "1",
+  "subtypes": [
+   "Myr"
+  ],
+  "toughness": "1",
+  "type_line": "Artifact Creature \u2014 Myr",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Myr Scrapling": {
+  "cmc": 1.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}",
+  "name": "Myr Scrapling",
+  "oracle_id": "1a4ffc1e-2f5e-446a-b1e8-32385b3c083b",
+  "oracle_text": "Sacrifice this creature: Put a +1/+1 counter on target creature.",
+  "power": "1",
+  "subtypes": [
+   "Myr"
+  ],
+  "toughness": "1",
+  "type_line": "Artifact Creature \u2014 Myr",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Myr Sire": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Myr Sire",
+  "oracle_id": "25794033-bd17-4056-b116-68d3acf52569",
+  "oracle_text": "When this creature dies, create a 1/1 colorless Phyrexian Myr artifact creature token.",
+  "power": "1",
+  "subtypes": [
+   "Phyrexian",
+   "Myr"
+  ],
+  "toughness": "1",
+  "type_line": "Artifact Creature \u2014 Phyrexian Myr",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Myriad Landscape": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Myriad Landscape",
+  "oracle_id": "2549bc57-9ffb-4053-9f10-f2a5f792b845",
+  "oracle_text": "This land enters tapped.\n{T}: Add {C}.\n{2}, {T}, Sacrifice this land: Search your library for up to two basic land cards that share a land type, put them onto the battlefield tapped, then shuffle.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Nature's Claim": {
+  "cmc": 1.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{G}",
+  "name": "Nature's Claim",
+  "oracle_id": "6d4e558e-9109-4918-a082-fdcbaffd516b",
+  "oracle_text": "Destroy target artifact or enchantment. Its controller gains 4 life.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Instant",
+  "types": [
+   "Instant"
+  ]
+ },
+ "Necroblossom Snarl": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Necroblossom Snarl",
+  "oracle_id": "761ee6f9-b0fa-43c9-8d1f-9591ea18e52d",
+  "oracle_text": "As this land enters, you may reveal a Swamp or Forest card from your hand. If you don't, this land enters tapped.\n{T}: Add {B} or {G}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Nihil Spellbomb": {
+  "cmc": 1.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}",
+  "name": "Nihil Spellbomb",
+  "oracle_id": "b713e49f-1b13-42d1-91f2-cc7a579e7614",
+  "oracle_text": "{T}, Sacrifice this artifact: Exile target player's graveyard.\nWhen this artifact is put into a graveyard from the battlefield, you may pay {B}. If you do, draw a card.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Nim Deathmantle": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Equip"
+  ],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Nim Deathmantle",
+  "oracle_id": "66d41377-626d-4ae6-ba86-17bf0c8b3362",
+  "oracle_text": "Equipped creature gets +2/+2, has intimidate, and is a black Zombie. (A creature with intimidate can't be blocked except by artifact creatures and/or creatures that share a color with it.)\nWhenever a nontoken creature is put into your graveyard from the battlefield, you may pay {4}. If you do, return that card to the battlefield and attach this Equipment to it.\nEquip {4}",
+  "power": null,
+  "subtypes": [
+   "Equipment"
+  ],
+  "toughness": null,
+  "type_line": "Artifact \u2014 Equipment",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Noxious Gearhulk": {
+  "cmc": 6.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Menace"
+  ],
+  "loyalty": null,
+  "mana_cost": "{4}{B}{B}",
+  "name": "Noxious Gearhulk",
+  "oracle_id": "a77b5be2-f361-4135-ba25-670a74d268ac",
+  "oracle_text": "Menace\nWhen this creature enters, you may destroy another target creature. If a creature is destroyed this way, you gain life equal to its toughness.",
+  "power": "5",
+  "subtypes": [
+   "Construct"
+  ],
+  "toughness": "4",
+  "type_line": "Artifact Creature \u2014 Construct",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Open the Vaults": {
+  "cmc": 6.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{4}{W}{W}",
+  "name": "Open the Vaults",
+  "oracle_id": "1e9c473e-bd65-4e1f-b2ab-cac58dc581c9",
+  "oracle_text": "Return all artifact and enchantment cards from all graveyards to the battlefield under their owners' control. (Auras with nothing to enchant remain in graveyards.)",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Sorcery",
+  "types": [
+   "Sorcery"
+  ]
+ },
+ "Ornithopter": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Flying"
+  ],
+  "loyalty": null,
+  "mana_cost": "{0}",
+  "name": "Ornithopter",
+  "oracle_id": "a3a98bc9-caa0-49b7-951c-fe4e4f54e4ba",
+  "oracle_text": "Flying",
+  "power": "0",
+  "subtypes": [
+   "Thopter"
+  ],
+  "toughness": "2",
+  "type_line": "Artifact Creature \u2014 Thopter",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Ornithopter of Paradise": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Flying"
+  ],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Ornithopter of Paradise",
+  "oracle_id": "3a940dfa-a026-4969-8981-ef90cdfbe9ef",
+  "oracle_text": "Flying\n{T}: Add one mana of any color.",
+  "power": "0",
+  "subtypes": [
+   "Thopter"
+  ],
+  "toughness": "2",
+  "type_line": "Artifact Creature \u2014 Thopter",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Oswald Fiddlebender": {
+  "cmc": 2.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}{W}",
+  "name": "Oswald Fiddlebender",
+  "oracle_id": "dbc9ea19-cf68-41d3-88a8-b5ab8df75c5a",
+  "oracle_text": "Magical Tinkering \u2014 {W}, {T}, Sacrifice an artifact: Search your library for an artifact card with mana value equal to 1 plus the sacrificed artifact's mana value, put it onto the battlefield, then shuffle. Activate only as a sorcery.",
+  "power": "2",
+  "subtypes": [
+   "Gnome",
+   "Artificer"
+  ],
+  "toughness": "2",
+  "type_line": "Legendary Creature \u2014 Gnome Artificer",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Palladium Myr": {
+  "cmc": 3.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}",
+  "name": "Palladium Myr",
+  "oracle_id": "7b0767b8-b504-456e-93bd-218502f73b3d",
+  "oracle_text": "{T}: Add {C}{C}.",
+  "power": "2",
+  "subtypes": [
+   "Myr"
+  ],
+  "toughness": "2",
+  "type_line": "Artifact Creature \u2014 Myr",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Path of Ancestry": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Scry"
+  ],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Path of Ancestry",
+  "oracle_id": "b473e293-59e3-4e04-acf2-622604aeb25f",
+  "oracle_text": "This land enters tapped.\n{T}: Add one mana of any color in your commander's color identity. When that mana is spent to cast a creature spell that shares a creature type with your commander, scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Perilous Myr": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Perilous Myr",
+  "oracle_id": "f1e8f746-1837-4ea8-9a07-e57946883353",
+  "oracle_text": "When this creature dies, it deals 2 damage to any target.",
+  "power": "1",
+  "subtypes": [
+   "Phyrexian",
+   "Myr"
+  ],
+  "toughness": "1",
+  "type_line": "Artifact Creature \u2014 Phyrexian Myr",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Pest Infestation": {
+  "cmc": 1.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{X}{X}{G}",
+  "name": "Pest Infestation",
+  "oracle_id": "1b704798-0c69-4c18-ac7e-42933ce90028",
+  "oracle_text": "Destroy up to X target artifacts and/or enchantments. Create twice X 1/1 black and green Pest creature tokens with \"When this token dies, you gain 1 life.\"",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Sorcery",
+  "types": [
+   "Sorcery"
+  ]
+ },
+ "Phyrexian Metamorph": {
+  "cmc": 4.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}{U/P}",
+  "name": "Phyrexian Metamorph",
+  "oracle_id": "340bbe8b-e987-4c3e-ab4e-9dee63e57d4f",
+  "oracle_text": "({U/P} can be paid with either {U} or 2 life.)\nYou may have this creature enter as a copy of any artifact or creature on the battlefield, except it's an artifact in addition to its other types.",
+  "power": "0",
+  "subtypes": [
+   "Phyrexian",
+   "Shapeshifter"
+  ],
+  "toughness": "0",
+  "type_line": "Artifact Creature \u2014 Phyrexian Shapeshifter",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Pitiless Plunderer": {
+  "cmc": 4.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Treasure"
+  ],
+  "loyalty": null,
+  "mana_cost": "{3}{B}",
+  "name": "Pitiless Plunderer",
+  "oracle_id": "a784481f-eccb-4112-bb38-04a659319660",
+  "oracle_text": "Whenever another creature you control dies, create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+  "power": "1",
+  "subtypes": [
+   "Human",
+   "Pirate"
+  ],
+  "toughness": "4",
+  "type_line": "Creature \u2014 Human Pirate",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Plains": {
+  "cmc": 0.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Plains",
+  "oracle_id": "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+  "oracle_text": "({T}: Add {W}.)",
+  "power": null,
+  "subtypes": [
+   "Plains"
+  ],
+  "toughness": null,
+  "type_line": "Basic Land \u2014 Plains",
+  "types": [
+   "Land"
+  ]
+ },
+ "Port Town": {
+  "cmc": 0.0,
+  "color_identity": [
+   "U",
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Port Town",
+  "oracle_id": "458d2b12-f578-4392-98d3-c3bc83f316c4",
+  "oracle_text": "As this land enters, you may reveal a Plains or Island card from your hand. If you don't, this land enters tapped.\n{T}: Add {W} or {U}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Portable Hole": {
+  "cmc": 1.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{W}",
+  "name": "Portable Hole",
+  "oracle_id": "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+  "oracle_text": "When this artifact enters, exile target nonland permanent an opponent controls with mana value 2 or less until this artifact leaves the battlefield.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Prairie Stream": {
+  "cmc": 0.0,
+  "color_identity": [
+   "U",
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Prairie Stream",
+  "oracle_id": "5330e24a-8568-446e-840a-594cd08bd1bc",
+  "oracle_text": "({T}: Add {W} or {U}.)\nThis land enters tapped unless you control two or more basic lands.",
+  "power": null,
+  "subtypes": [
+   "Plains",
+   "Island"
+  ],
+  "toughness": null,
+  "type_line": "Land \u2014 Plains Island",
+  "types": [
+   "Land"
+  ]
+ },
+ "Putrefy": {
+  "cmc": 3.0,
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "colors": [
+   "B",
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}{B}{G}",
+  "name": "Putrefy",
+  "oracle_id": "9b271430-f53d-42d6-a547-2f286dd9bcb6",
+  "oracle_text": "Destroy target artifact or creature. It can't be regenerated.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Instant",
+  "types": [
+   "Instant"
+  ]
+ },
+ "Ranger of Eos": {
+  "cmc": 4.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}{W}",
+  "name": "Ranger of Eos",
+  "oracle_id": "b9c8b929-f3ee-457f-9cbc-9de18eb69dc5",
+  "oracle_text": "When this creature enters, you may search your library for up to two creature cards with mana value 1 or less, reveal them, put them into your hand, then shuffle.",
+  "power": "3",
+  "subtypes": [
+   "Human",
+   "Soldier",
+   "Ranger"
+  ],
+  "toughness": "2",
+  "type_line": "Creature \u2014 Human Soldier Ranger",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Ranger-Captain of Eos": {
+  "cmc": 3.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}{W}{W}",
+  "name": "Ranger-Captain of Eos",
+  "oracle_id": "cada3481-cc2b-4412-b9b5-0436af53aad2",
+  "oracle_text": "When this creature enters, you may search your library for a creature card with mana value 1 or less, reveal it, put it into your hand, then shuffle.\nSacrifice this creature: Your opponents can't cast noncreature spells this turn.",
+  "power": "3",
+  "subtypes": [
+   "Human",
+   "Soldier",
+   "Ranger"
+  ],
+  "toughness": "3",
+  "type_line": "Creature \u2014 Human Soldier Ranger",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Razortide Bridge": {
+  "cmc": 0.0,
+  "color_identity": [
+   "U",
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Indestructible"
+  ],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Razortide Bridge",
+  "oracle_id": "6cb37ac1-dd11-4a8c-bca5-ef44d828059f",
+  "oracle_text": "This land enters tapped.\nIndestructible\n{T}: Add {W} or {U}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact Land",
+  "types": [
+   "Artifact",
+   "Land"
+  ]
+ },
+ "Reckless Fireweaver": {
+  "cmc": 2.0,
+  "color_identity": [
+   "R"
+  ],
+  "colors": [
+   "R"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}{R}",
+  "name": "Reckless Fireweaver",
+  "oracle_id": "180e1a7e-890d-477c-80a5-da8a5f2857b3",
+  "oracle_text": "Whenever an artifact you control enters, this creature deals 1 damage to each opponent.",
+  "power": "1",
+  "subtypes": [
+   "Human",
+   "Artificer"
+  ],
+  "toughness": "3",
+  "type_line": "Creature \u2014 Human Artificer",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Recommission": {
+  "cmc": 2.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}{W}",
+  "name": "Recommission",
+  "oracle_id": "e43e8c00-f1e7-49d2-bb27-f1c16d85cc22",
+  "oracle_text": "Return target artifact or creature card with mana value 3 or less from your graveyard to the battlefield. If a creature enters this way, it enters with an additional +1/+1 counter on it.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Sorcery",
+  "types": [
+   "Sorcery"
+  ]
+ },
+ "Recruiter of the Guard": {
+  "cmc": 3.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}{W}",
+  "name": "Recruiter of the Guard",
+  "oracle_id": "d521a329-a53a-4962-810a-2abed80df260",
+  "oracle_text": "When this creature enters, you may search your library for a creature card with toughness 2 or less, reveal it, put it into your hand, then shuffle.",
+  "power": "1",
+  "subtypes": [
+   "Human",
+   "Soldier"
+  ],
+  "toughness": "1",
+  "type_line": "Creature \u2014 Human Soldier",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Relic Seeker": {
+  "cmc": 2.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Renown"
+  ],
+  "loyalty": null,
+  "mana_cost": "{1}{W}",
+  "name": "Relic Seeker",
+  "oracle_id": "1f101363-c7d1-405a-b3a9-e93b46928dbf",
+  "oracle_text": "Renown 1 (When this creature deals combat damage to a player, if it isn't renowned, put a +1/+1 counter on it and it becomes renowned.)\nWhen this creature becomes renowned, you may search your library for an Equipment card, reveal it, put it into your hand, then shuffle.",
+  "power": "2",
+  "subtypes": [
+   "Human",
+   "Soldier"
+  ],
+  "toughness": "2",
+  "type_line": "Creature \u2014 Human Soldier",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Reshape": {
+  "cmc": 2.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{X}{U}{U}",
+  "name": "Reshape",
+  "oracle_id": "42a3855d-25ab-45b3-9e5d-9a0f3da35a05",
+  "oracle_text": "As an additional cost to cast this spell, sacrifice an artifact.\nSearch your library for an artifact card with mana value X or less, put it onto the battlefield, then shuffle.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Sorcery",
+  "types": [
+   "Sorcery"
+  ]
+ },
+ "Rishkar, Peema Renegade": {
+  "cmc": 3.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}{G}",
+  "name": "Rishkar, Peema Renegade",
+  "oracle_id": "761021ce-4559-464e-aa03-85c2fe78e267",
+  "oracle_text": "When Rishkar enters, put a +1/+1 counter on each of up to two target creatures.\nEach creature you control with a counter on it has \"{T}: Add {G}.\"",
+  "power": "2",
+  "subtypes": [
+   "Elf",
+   "Druid"
+  ],
+  "toughness": "2",
+  "type_line": "Legendary Creature \u2014 Elf Druid",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Roadside Reliquary": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Roadside Reliquary",
+  "oracle_id": "2fb13687-0518-4ba0-a5ae-dd609464b026",
+  "oracle_text": "{T}: Add {C}.\n{2}, {T}, Sacrifice this land: Draw a card if you control an artifact. Draw a card if you control an enchantment.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Rustvale Bridge": {
+  "cmc": 0.0,
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Indestructible"
+  ],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Rustvale Bridge",
+  "oracle_id": "a3faf70d-c034-4692-9e92-1922029e3852",
+  "oracle_text": "This land enters tapped.\nIndestructible\n{T}: Add {R} or {W}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact Land",
+  "types": [
+   "Artifact",
+   "Land"
+  ]
+ },
+ "Salvage Scout": {
+  "cmc": 1.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{W}",
+  "name": "Salvage Scout",
+  "oracle_id": "502e991c-f4de-4095-adac-cb0c25e44a7c",
+  "oracle_text": "{W}, Sacrifice this creature: Return target artifact card from your graveyard to your hand.",
+  "power": "1",
+  "subtypes": [
+   "Human",
+   "Scout"
+  ],
+  "toughness": "1",
+  "type_line": "Creature \u2014 Human Scout",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Salvager of Ruin": {
+  "cmc": 3.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}",
+  "name": "Salvager of Ruin",
+  "oracle_id": "c6dc70de-4fa5-466b-af28-0ced885d4e12",
+  "oracle_text": "Sacrifice this creature: Choose target permanent card in your graveyard that was put there from the battlefield this turn. Return it to your hand.",
+  "power": "2",
+  "subtypes": [
+   "Construct"
+  ],
+  "toughness": "1",
+  "type_line": "Artifact Creature \u2014 Construct",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Sanwell, Avenger Ace": {
+  "cmc": 2.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}{W}",
+  "name": "Sanwell, Avenger Ace",
+  "oracle_id": "4884ad6c-2290-44fc-ab9e-6e6b75b2d69a",
+  "oracle_text": "As long as an artifact creature you control is attacking, prevent all damage that would be dealt to Sanwell.\nWhenever Sanwell becomes tapped, exile the top six cards of your library. You may cast a Vehicle or artifact creature spell from among them. Then put the rest on the bottom of your library in a random order.",
+  "power": "3",
+  "subtypes": [
+   "Human",
+   "Pilot"
+  ],
+  "toughness": "1",
+  "type_line": "Legendary Creature \u2014 Human Pilot",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Scavenger Grounds": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Scavenger Grounds",
+  "oracle_id": "5ece7d03-9ee7-4953-a06e-9d8e41874903",
+  "oracle_text": "{T}: Add {C}.\n{2}, {T}, Sacrifice a Desert: Exile all graveyards.",
+  "power": null,
+  "subtypes": [
+   "Desert"
+  ],
+  "toughness": null,
+  "type_line": "Land \u2014 Desert",
+  "types": [
+   "Land"
+  ]
+ },
+ "Scrap Mastery": {
+  "cmc": 5.0,
+  "color_identity": [
+   "R"
+  ],
+  "colors": [
+   "R"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}{R}{R}",
+  "name": "Scrap Mastery",
+  "oracle_id": "62dac700-49f7-4745-af67-37d2a81dcebc",
+  "oracle_text": "Each player exiles all artifact cards from their graveyard, then sacrifices all artifacts they control, then puts all cards they exiled this way onto the battlefield.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Sorcery",
+  "types": [
+   "Sorcery"
+  ]
+ },
+ "Scrap Trawler": {
+  "cmc": 3.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}",
+  "name": "Scrap Trawler",
+  "oracle_id": "164f3f85-21fc-40b7-9871-4f303ba98428",
+  "oracle_text": "Whenever this creature dies or another artifact you control is put into a graveyard from the battlefield, return to your hand target artifact card in your graveyard with lesser mana value.",
+  "power": "3",
+  "subtypes": [
+   "Construct"
+  ],
+  "toughness": "2",
+  "type_line": "Artifact Creature \u2014 Construct",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Scrapwork Cohort": {
+  "cmc": 4.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Unearth"
+  ],
+  "loyalty": null,
+  "mana_cost": "{4}",
+  "name": "Scrapwork Cohort",
+  "oracle_id": "149694e6-5cf0-4983-9546-a4bd579b2ade",
+  "oracle_text": "When this creature enters, create a 1/1 colorless Soldier artifact creature token.\nUnearth {2}{W} ({2}{W}: Return this card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step or if it would leave the battlefield. Unearth only as a sorcery.)",
+  "power": "3",
+  "subtypes": [
+   "Soldier"
+  ],
+  "toughness": "1",
+  "type_line": "Artifact Creature \u2014 Soldier",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Sculpting Steel": {
+  "cmc": 3.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}",
+  "name": "Sculpting Steel",
+  "oracle_id": "6c85271c-c711-49b0-a72e-9e576c33714d",
+  "oracle_text": "You may have this artifact enter as a copy of any artifact on the battlefield.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Seat of the Synod": {
+  "cmc": 0.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Seat of the Synod",
+  "oracle_id": "39451b4d-cd7a-40da-b457-cb51b609173f",
+  "oracle_text": "{T}: Add {U}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact Land",
+  "types": [
+   "Artifact",
+   "Land"
+  ]
+ },
+ "Secluded Steppe": {
+  "cmc": 0.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Cycling"
+  ],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Secluded Steppe",
+  "oracle_id": "8dec6fcf-1254-4b1b-ba23-7a3e492a7241",
+  "oracle_text": "This land enters tapped.\n{T}: Add {W}.\nCycling {W} ({W}, Discard this card: Draw a card.)",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Selfless Spirit": {
+  "cmc": 2.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Flying"
+  ],
+  "loyalty": null,
+  "mana_cost": "{1}{W}",
+  "name": "Selfless Spirit",
+  "oracle_id": "71d785a9-ddc8-472e-a778-a551b444a4bd",
+  "oracle_text": "Flying\nSacrifice this creature: Creatures you control gain indestructible until end of turn.",
+  "power": "2",
+  "subtypes": [
+   "Spirit",
+   "Cleric"
+  ],
+  "toughness": "1",
+  "type_line": "Creature \u2014 Spirit Cleric",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Servo Schematic": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Servo Schematic",
+  "oracle_id": "6b8c6104-c537-4025-83e2-e89c8668f3ba",
+  "oracle_text": "When this artifact enters or is put into a graveyard from the battlefield, create a 1/1 colorless Servo artifact creature token.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Sevinne's Reclamation": {
+  "cmc": 3.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Flashback"
+  ],
+  "loyalty": null,
+  "mana_cost": "{2}{W}",
+  "name": "Sevinne's Reclamation",
+  "oracle_id": "1b9f9f5b-8712-4f00-90cb-1b7b9970eccc",
+  "oracle_text": "Return target permanent card with mana value 3 or less from your graveyard to the battlefield. If this spell was cast from a graveyard, you may copy this spell and may choose a new target for the copy.\nFlashback {4}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Sorcery",
+  "types": [
+   "Sorcery"
+  ]
+ },
+ "Sharuum the Hegemon": {
+  "cmc": 6.0,
+  "color_identity": [
+   "B",
+   "U",
+   "W"
+  ],
+  "colors": [
+   "B",
+   "U",
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Flying"
+  ],
+  "loyalty": null,
+  "mana_cost": "{3}{W}{U}{B}",
+  "name": "Sharuum the Hegemon",
+  "oracle_id": "037e7fc9-3aa6-484c-a2c8-43009e45f1d8",
+  "oracle_text": "Flying\nWhen Sharuum enters, you may return target artifact card from your graveyard to the battlefield.",
+  "power": "5",
+  "subtypes": [
+   "Sphinx"
+  ],
+  "toughness": "5",
+  "type_line": "Legendary Artifact Creature \u2014 Sphinx",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Shield Sphere": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Defender"
+  ],
+  "loyalty": null,
+  "mana_cost": "{0}",
+  "name": "Shield Sphere",
+  "oracle_id": "df9ec9b0-be22-4136-923b-11a71ca4b6c2",
+  "oracle_text": "Defender\nWhenever this creature blocks, put a -0/-1 counter on it.",
+  "power": "0",
+  "subtypes": [
+   "Wall"
+  ],
+  "toughness": "6",
+  "type_line": "Artifact Creature \u2014 Wall",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Shivan Reef": {
+  "cmc": 0.0,
+  "color_identity": [
+   "R",
+   "U"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Shivan Reef",
+  "oracle_id": "0fe16212-66c3-4e45-a641-7391e9b2e304",
+  "oracle_text": "{T}: Add {C}.\n{T}: Add {U} or {R}. This land deals 1 damage to you.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Silverbluff Bridge": {
+  "cmc": 0.0,
+  "color_identity": [
+   "R",
+   "U"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Indestructible"
+  ],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Silverbluff Bridge",
+  "oracle_id": "081bfd50-a436-463b-9d2c-5bc8a32b387c",
+  "oracle_text": "This land enters tapped.\nIndestructible\n{T}: Add {U} or {R}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact Land",
+  "types": [
+   "Artifact",
+   "Land"
+  ]
+ },
+ "Skullclamp": {
+  "cmc": 1.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Equip"
+  ],
+  "loyalty": null,
+  "mana_cost": "{1}",
+  "name": "Skullclamp",
+  "oracle_id": "65986c1b-8e51-4604-b685-d82fa7d1263a",
+  "oracle_text": "Equipped creature gets +1/-1.\nWhenever equipped creature dies, draw two cards.\nEquip {1}",
+  "power": null,
+  "subtypes": [
+   "Equipment"
+  ],
+  "toughness": null,
+  "type_line": "Artifact \u2014 Equipment",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Slobad, Goblin Tinkerer": {
+  "cmc": 2.0,
+  "color_identity": [
+   "R"
+  ],
+  "colors": [
+   "R"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}{R}",
+  "name": "Slobad, Goblin Tinkerer",
+  "oracle_id": "1f2d6cf4-b8f4-440f-ac08-ca47ada868ac",
+  "oracle_text": "Sacrifice an artifact: Target artifact gains indestructible until end of turn.",
+  "power": "1",
+  "subtypes": [
+   "Goblin",
+   "Artificer"
+  ],
+  "toughness": "2",
+  "type_line": "Legendary Creature \u2014 Goblin Artificer",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Sol Ring": {
+  "cmc": 1.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}",
+  "name": "Sol Ring",
+  "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+  "oracle_text": "{T}: Add {C}{C}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Solemn Simulacrum": {
+  "cmc": 4.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{4}",
+  "name": "Solemn Simulacrum",
+  "oracle_id": "00c0543c-2a1f-4425-8283-4062d74a1637",
+  "oracle_text": "When this creature enters, you may search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.\nWhen this creature dies, you may draw a card.",
+  "power": "2",
+  "subtypes": [
+   "Golem"
+  ],
+  "toughness": "2",
+  "type_line": "Artifact Creature \u2014 Golem",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Soul-Guide Lantern": {
+  "cmc": 1.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}",
+  "name": "Soul-Guide Lantern",
+  "oracle_id": "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+  "oracle_text": "When this artifact enters, exile target card from a graveyard.\n{T}, Sacrifice this artifact: Exile each opponent's graveyard.\n{1}, {T}, Sacrifice this artifact: Draw a card.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Spine of Ish Sah": {
+  "cmc": 7.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{7}",
+  "name": "Spine of Ish Sah",
+  "oracle_id": "02f062f5-8012-4440-ac12-49fc49822106",
+  "oracle_text": "When this artifact enters, destroy target permanent.\nWhen this artifact is put into a graveyard from the battlefield, return it to its owner's hand.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Spire of Industry": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Spire of Industry",
+  "oracle_id": "55a519b4-61cb-448a-875b-4d6dbe00580f",
+  "oracle_text": "{T}: Add {C}.\n{T}, Pay 1 life: Add one mana of any color. Activate only if you control an artifact.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Su-Chi": {
+  "cmc": 4.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{4}",
+  "name": "Su-Chi",
+  "oracle_id": "9a28d53e-c789-47de-8f3e-a251843ac596",
+  "oracle_text": "When this creature dies, add {C}{C}{C}{C}.",
+  "power": "4",
+  "subtypes": [
+   "Construct"
+  ],
+  "toughness": "4",
+  "type_line": "Artifact Creature \u2014 Construct",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Sulfurous Springs": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "R"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Sulfurous Springs",
+  "oracle_id": "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+  "oracle_text": "{T}: Add {C}.\n{T}: Add {B} or {R}. This land deals 1 damage to you.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Sun Titan": {
+  "cmc": 6.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Vigilance"
+  ],
+  "loyalty": null,
+  "mana_cost": "{4}{W}{W}",
+  "name": "Sun Titan",
+  "oracle_id": "b2e950fb-cb7e-40a0-a311-5bbdd0477b29",
+  "oracle_text": "Vigilance\nWhenever this creature enters or attacks, you may return target permanent card with mana value 3 or less from your graveyard to the battlefield.",
+  "power": "6",
+  "subtypes": [
+   "Giant"
+  ],
+  "toughness": "6",
+  "type_line": "Creature \u2014 Giant",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Sunken Hollow": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "U"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Sunken Hollow",
+  "oracle_id": "cd2c90ac-2b04-461c-92f3-939871b6b6a3",
+  "oracle_text": "({T}: Add {U} or {B}.)\nThis land enters tapped unless you control two or more basic lands.",
+  "power": null,
+  "subtypes": [
+   "Island",
+   "Swamp"
+  ],
+  "toughness": null,
+  "type_line": "Land \u2014 Island Swamp",
+  "types": [
+   "Land"
+  ]
+ },
+ "Swamp": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Swamp",
+  "oracle_id": "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+  "oracle_text": "({T}: Add {B}.)",
+  "power": null,
+  "subtypes": [
+   "Swamp"
+  ],
+  "toughness": null,
+  "type_line": "Basic Land \u2014 Swamp",
+  "types": [
+   "Land"
+  ]
+ },
+ "Sword of the Meek": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Equip"
+  ],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Sword of the Meek",
+  "oracle_id": "215c287d-56a5-46da-b49e-8524b6d320a4",
+  "oracle_text": "Equipped creature gets +1/+2.\nEquip {2}\nWhenever a 1/1 creature you control enters, you may return this card from your graveyard to the battlefield, then attach it to that creature.",
+  "power": null,
+  "subtypes": [
+   "Equipment"
+  ],
+  "toughness": null,
+  "type_line": "Artifact \u2014 Equipment",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Swords to Plowshares": {
+  "cmc": 1.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{W}",
+  "name": "Swords to Plowshares",
+  "oracle_id": "b1544f21-7e98-461b-aed5-e748b0168c52",
+  "oracle_text": "Exile target creature. Its controller gains life equal to its power.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Instant",
+  "types": [
+   "Instant"
+  ]
+ },
+ "Sylvok Replica": {
+  "cmc": 3.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}",
+  "name": "Sylvok Replica",
+  "oracle_id": "97818ed4-3590-4a3b-92ce-716f9cfdc78e",
+  "oracle_text": "{G}, Sacrifice this creature: Destroy target artifact or enchantment.",
+  "power": "1",
+  "subtypes": [
+   "Shaman"
+  ],
+  "toughness": "3",
+  "type_line": "Artifact Creature \u2014 Shaman",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Tainted Wood": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Tainted Wood",
+  "oracle_id": "fa6d05a1-3df4-4751-b1a0-8d9693faec73",
+  "oracle_text": "{T}: Add {C}.\n{T}: Add {B} or {G}. Activate only if you control a Swamp.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Temple of Deceit": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "U"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Scry"
+  ],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Temple of Deceit",
+  "oracle_id": "33b9b3bd-33ca-46f3-b8bb-a978bc3d1085",
+  "oracle_text": "This land enters tapped.\nWhen this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)\n{T}: Add {U} or {B}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Temple of Enlightenment": {
+  "cmc": 0.0,
+  "color_identity": [
+   "U",
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Scry"
+  ],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Temple of Enlightenment",
+  "oracle_id": "89f43e27-790b-4ca1-8ba7-0882b31e0783",
+  "oracle_text": "This land enters tapped.\nWhen this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)\n{T}: Add {W} or {U}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Temple of Malady": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Scry"
+  ],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Temple of Malady",
+  "oracle_id": "dc55421f-dee8-4263-9df0-2365df5f14bb",
+  "oracle_text": "This land enters tapped.\nWhen this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)\n{T}: Add {B} or {G}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Temple of Silence": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "W"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Scry"
+  ],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Temple of Silence",
+  "oracle_id": "e6e6fce8-0f6a-4b84-865e-d4e4a4182f9f",
+  "oracle_text": "This land enters tapped.\nWhen this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)\n{T}: Add {W} or {B}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Teshar, Ancestor's Apostle": {
+  "cmc": 4.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Flying"
+  ],
+  "loyalty": null,
+  "mana_cost": "{3}{W}",
+  "name": "Teshar, Ancestor's Apostle",
+  "oracle_id": "d4193f50-33b5-4201-ba03-eb135eced7ff",
+  "oracle_text": "Flying\nWhenever you cast a historic spell, return target creature card with mana value 3 or less from your graveyard to the battlefield. (Artifacts, legendaries, and Sagas are historic.)",
+  "power": "2",
+  "subtypes": [
+   "Bird",
+   "Cleric"
+  ],
+  "toughness": "2",
+  "type_line": "Legendary Creature \u2014 Bird Cleric",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Thopter Foundry": {
+  "cmc": 2.0,
+  "color_identity": [
+   "B",
+   "U",
+   "W"
+  ],
+  "colors": [
+   "B",
+   "U",
+   "W"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{W/B}{U}",
+  "name": "Thopter Foundry",
+  "oracle_id": "88bef744-550e-4f33-b1ff-a8ee990ec754",
+  "oracle_text": "{1}, Sacrifice a nontoken artifact: Create a 1/1 blue Thopter artifact creature token with flying. You gain 1 life.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Thornbite Staff": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Equip"
+  ],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Thornbite Staff",
+  "oracle_id": "dae4815e-9025-4993-ab46-52a3f1a7219e",
+  "oracle_text": "Equipped creature has \"{2}, {T}: This creature deals 1 damage to any target\" and \"Whenever a creature dies, untap this creature.\"\nWhenever a Shaman creature enters, you may attach this Equipment to it.\nEquip {4}",
+  "power": null,
+  "subtypes": [
+   "Shaman",
+   "Equipment"
+  ],
+  "toughness": null,
+  "type_line": "Kindred Artifact \u2014 Shaman Equipment",
+  "types": [
+   "Kindred",
+   "Artifact"
+  ]
+ },
+ "Thought Vessel": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Thought Vessel",
+  "oracle_id": "9965d9c5-2ebf-4a6c-930e-55c5890979be",
+  "oracle_text": "You have no maximum hand size.\n{T}: Add {C}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Thoughtcast": {
+  "cmc": 5.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Affinity"
+  ],
+  "loyalty": null,
+  "mana_cost": "{4}{U}",
+  "name": "Thoughtcast",
+  "oracle_id": "cce9bbff-82dc-4b2f-addd-d6715588de20",
+  "oracle_text": "Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)\nDraw two cards.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Sorcery",
+  "types": [
+   "Sorcery"
+  ]
+ },
+ "Tormod's Crypt": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{0}",
+  "name": "Tormod's Crypt",
+  "oracle_id": "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+  "oracle_text": "{T}, Sacrifice this artifact: Exile target player's graveyard.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Trading Post": {
+  "cmc": 4.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{4}",
+  "name": "Trading Post",
+  "oracle_id": "63788566-e25a-44bb-bb55-197e1b93b3e8",
+  "oracle_text": "{1}, {T}, Discard a card: You gain 4 life.\n{1}, {T}, Pay 1 life: Create a 0/1 white Goat creature token.\n{1}, {T}, Sacrifice a creature: Return target artifact card from your graveyard to your hand.\n{1}, {T}, Sacrifice an artifact: Draw a card.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Trash for Treasure": {
+  "cmc": 3.0,
+  "color_identity": [
+   "R"
+  ],
+  "colors": [
+   "R"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}{R}",
+  "name": "Trash for Treasure",
+  "oracle_id": "e69279f6-50a1-4db5-83be-30a2ea7fc6a9",
+  "oracle_text": "As an additional cost to cast this spell, sacrifice an artifact.\nReturn target artifact card from your graveyard to the battlefield.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Sorcery",
+  "types": [
+   "Sorcery"
+  ]
+ },
+ "Treasure Vault": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Treasure"
+  ],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Treasure Vault",
+  "oracle_id": "3c43efd6-b1a8-452c-ae20-9a936c3340ab",
+  "oracle_text": "{T}: Add {C}.\n{X}{X}, {T}, Sacrifice this land: Create X Treasure tokens.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact Land",
+  "types": [
+   "Artifact",
+   "Land"
+  ]
+ },
+ "Tree of Tales": {
+  "cmc": 0.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Tree of Tales",
+  "oracle_id": "8b4aa971-b919-4750-8388-33d4f42c9280",
+  "oracle_text": "{T}: Add {G}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact Land",
+  "types": [
+   "Artifact",
+   "Land"
+  ]
+ },
+ "Tribute Mage": {
+  "cmc": 3.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}{U}",
+  "name": "Tribute Mage",
+  "oracle_id": "c2b51295-8820-425f-a517-55231123c7de",
+  "oracle_text": "When this creature enters, you may search your library for an artifact card with mana value 2, reveal that card, put it into your hand, then shuffle.",
+  "power": "2",
+  "subtypes": [
+   "Human",
+   "Wizard"
+  ],
+  "toughness": "2",
+  "type_line": "Creature \u2014 Human Wizard",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Trophy Mage": {
+  "cmc": 3.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}{U}",
+  "name": "Trophy Mage",
+  "oracle_id": "08afc0d7-192f-4ab6-b6a0-c4265cf5e225",
+  "oracle_text": "When this creature enters, you may search your library for an artifact card with mana value 3, reveal it, put it into your hand, then shuffle.",
+  "power": "2",
+  "subtypes": [
+   "Human",
+   "Wizard"
+  ],
+  "toughness": "2",
+  "type_line": "Creature \u2014 Human Wizard",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Underground River": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "U"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Underground River",
+  "oracle_id": "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+  "oracle_text": "{T}: Add {C}.\n{T}: Add {U} or {B}. This land deals 1 damage to you.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Undergrowth Stadium": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Undergrowth Stadium",
+  "oracle_id": "7c69f718-acc8-4851-8e5d-0cbaaa86192c",
+  "oracle_text": "This land enters tapped unless you have two or more opponents.\n{T}: Add {B} or {G}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Unearth": {
+  "cmc": 1.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Cycling"
+  ],
+  "loyalty": null,
+  "mana_cost": "{B}",
+  "name": "Unearth",
+  "oracle_id": "4e0b647a-6e1a-421b-bca9-8d5e346bda80",
+  "oracle_text": "Return target creature card with mana value 3 or less from your graveyard to the battlefield.\nCycling {2} ({2}, Discard this card: Draw a card.)",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Sorcery",
+  "types": [
+   "Sorcery"
+  ]
+ },
+ "Vault of Whispers": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Vault of Whispers",
+  "oracle_id": "09496421-74e4-466a-9546-56f2a0c8eef4",
+  "oracle_text": "{T}: Add {B}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact Land",
+  "types": [
+   "Artifact",
+   "Land"
+  ]
+ },
+ "Vessel of Endless Rest": {
+  "cmc": 3.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}",
+  "name": "Vessel of Endless Rest",
+  "oracle_id": "8031285b-2add-42da-aa97-03c3f2fff226",
+  "oracle_text": "When this artifact enters, put target card from a graveyard on the bottom of its owner's library.\n{T}: Add one mana of any color.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Victimize": {
+  "cmc": 3.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}{B}",
+  "name": "Victimize",
+  "oracle_id": "240e85d3-e495-4877-8609-4b4056c402f7",
+  "oracle_text": "Choose two target creature cards in your graveyard. Sacrifice a creature. If you do, return the chosen cards to the battlefield tapped.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Sorcery",
+  "types": [
+   "Sorcery"
+  ]
+ },
+ "Viridian Longbow": {
+  "cmc": 1.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Equip"
+  ],
+  "loyalty": null,
+  "mana_cost": "{1}",
+  "name": "Viridian Longbow",
+  "oracle_id": "8b9119b0-9948-497f-aa92-2879d07bed1c",
+  "oracle_text": "Equipped creature has \"{T}: This creature deals 1 damage to any target.\"\nEquip {3} ({3}: Attach to target creature you control. Equip only as a sorcery.)",
+  "power": null,
+  "subtypes": [
+   "Equipment"
+  ],
+  "toughness": null,
+  "type_line": "Artifact \u2014 Equipment",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Viridian Revel": {
+  "cmc": 3.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}{G}{G}",
+  "name": "Viridian Revel",
+  "oracle_id": "c24b0c7d-1a4b-4eca-8d83-9e81ed3b3b27",
+  "oracle_text": "Whenever an artifact is put into an opponent's graveyard from the battlefield, you may draw a card.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Enchantment",
+  "types": [
+   "Enchantment"
+  ]
+ },
+ "Viscera Seer": {
+  "cmc": 1.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Scry"
+  ],
+  "loyalty": null,
+  "mana_cost": "{B}",
+  "name": "Viscera Seer",
+  "oracle_id": "f82a4e85-526d-4456-b700-7760043a31be",
+  "oracle_text": "Sacrifice a creature: Scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+  "power": "1",
+  "subtypes": [
+   "Vampire",
+   "Wizard"
+  ],
+  "toughness": "1",
+  "type_line": "Creature \u2014 Vampire Wizard",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Walking Atlas": {
+  "cmc": 2.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{2}",
+  "name": "Walking Atlas",
+  "oracle_id": "855a4837-7fc8-4b97-afbd-daa88e322c89",
+  "oracle_text": "{T}: You may put a land card from your hand onto the battlefield.",
+  "power": "1",
+  "subtypes": [
+   "Construct"
+  ],
+  "toughness": "1",
+  "type_line": "Artifact Creature \u2014 Construct",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Walking Ballista": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{X}{X}",
+  "name": "Walking Ballista",
+  "oracle_id": "4b515bb0-f275-4400-8032-3173b799ab40",
+  "oracle_text": "This creature enters with X +1/+1 counters on it.\n{4}: Put a +1/+1 counter on this creature.\nRemove a +1/+1 counter from this creature: It deals 1 damage to any target.",
+  "power": "0",
+  "subtypes": [
+   "Construct"
+  ],
+  "toughness": "0",
+  "type_line": "Artifact Creature \u2014 Construct",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "War Room": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "War Room",
+  "oracle_id": "71c52bf5-2a5d-488e-8b15-7ef290e4b77d",
+  "oracle_text": "{T}: Add {C}.\n{3}, {T}, Pay life equal to the number of colors in your commanders' color identity: Draw a card.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Welding Jar": {
+  "cmc": 0.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [
+   "Regenerate"
+  ],
+  "loyalty": null,
+  "mana_cost": "{0}",
+  "name": "Welding Jar",
+  "oracle_id": "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
+  "oracle_text": "Sacrifice this artifact: Regenerate target artifact.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Winding Constrictor": {
+  "cmc": 2.0,
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "colors": [
+   "B",
+   "G"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{B}{G}",
+  "name": "Winding Constrictor",
+  "oracle_id": "c9404d7d-a026-4082-9fcb-1ab571a136b5",
+  "oracle_text": "If one or more counters would be put on an artifact or creature you control, that many plus one of each of those kinds of counters are put on that permanent instead.\nIf you would get one or more counters, you get that many plus one of each of those kinds of counters instead.",
+  "power": "2",
+  "subtypes": [
+   "Snake"
+  ],
+  "toughness": "3",
+  "type_line": "Creature \u2014 Snake",
+  "types": [
+   "Creature"
+  ]
+ },
+ "Wishclaw Talisman": {
+  "cmc": 2.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}{B}",
+  "name": "Wishclaw Talisman",
+  "oracle_id": "81c70ae7-3c18-4c9b-8505-e4db9e0e6518",
+  "oracle_text": "This artifact enters with three wish counters on it.\n{1}, {T}, Remove a wish counter from this artifact: Search your library for a card, put it into your hand, then shuffle. An opponent gains control of this artifact. Activate only during your turn.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Artifact",
+  "types": [
+   "Artifact"
+  ]
+ },
+ "Woodland Cemetery": {
+  "cmc": 0.0,
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "",
+  "name": "Woodland Cemetery",
+  "oracle_id": "c9fe1383-1331-4a58-a45a-3320250221a9",
+  "oracle_text": "This land enters tapped unless you control a Swamp or a Forest.\n{T}: Add {B} or {G}.",
+  "power": null,
+  "subtypes": [],
+  "toughness": null,
+  "type_line": "Land",
+  "types": [
+   "Land"
+  ]
+ },
+ "Workshop Assistant": {
+  "cmc": 3.0,
+  "color_identity": [],
+  "colors": [],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{3}",
+  "name": "Workshop Assistant",
+  "oracle_id": "319ee221-bace-41e9-b386-6b528bd780c1",
+  "oracle_text": "When this creature dies, return another target artifact card from your graveyard to your hand.",
+  "power": "1",
+  "subtypes": [
+   "Construct"
+  ],
+  "toughness": "2",
+  "type_line": "Artifact Creature \u2014 Construct",
+  "types": [
+   "Artifact",
+   "Creature"
+  ]
+ },
+ "Zulaport Cutthroat": {
+  "cmc": 2.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "commander": "legal",
+  "game_changer": false,
+  "keywords": [],
+  "loyalty": null,
+  "mana_cost": "{1}{B}",
+  "name": "Zulaport Cutthroat",
+  "oracle_id": "76b003e0-15af-4f22-bdf2-1ade5430964a",
+  "oracle_text": "Whenever this creature or another creature you control dies, each opponent loses 1 life and you gain 1 life.",
+  "power": "1",
+  "subtypes": [
+   "Human",
+   "Rogue",
+   "Ally"
+  ],
+  "toughness": "1",
+  "type_line": "Creature \u2014 Human Rogue Ally",
+  "types": [
+   "Creature"
+  ]
+ }
+}

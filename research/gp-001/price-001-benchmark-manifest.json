@@ -1,0 +1,1905 @@
+{
+  "id": "PRICE-001",
+  "baseline": "b8cfad2f1808c86791308390fb4ac08331174362",
+  "sources": [
+    "https://mtgjson.com/api/v5/AllPricesToday.json.gz",
+    "https://mtgjson.com/api/v5/AllPrintings.json.gz"
+  ],
+  "policy": "Minimum English nonfoil paper TCGplayer retail price per name; MTGJSON retail is not assumed to be market unless documented; missing null; include basics; exclude shipping",
+  "target_usd": 150,
+  "tolerance_usd": 15,
+  "distinct": 189,
+  "rows": [
+    {
+      "name": "Adarkar Wastes",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Altar of the Brood",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Ancient Den",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Animation Module",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Antler Skulkin",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Arcane Sanctum",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Arcane Signet",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Arcbound Prototype",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Archaeomancer",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Ashnod's Altar",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Assassin's Trophy",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Auriok Salvagers",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Battlefield Forge",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Beast Within",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Bolas's Citadel",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Breya, Etherium Shaper",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Brought Back",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Buried Alive",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Buried Ruin",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Cathodion",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Caves of Koilos",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Choked Estuary",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Chromatic Sphere",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Chromatic Star",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Command Tower",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Daretti, Scrap Savant",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Darkmoss Bridge",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Darksteel Citadel",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Deadly Dispute",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Diabolic Intent",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Disciple of the Vault",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Dispatch",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Dross Scorpion",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Drossforge Bridge",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Drowned Catacomb",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Emergence Zone",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Emry, Lurker of the Loch",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Enlightened Tutor",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Eternal Witness",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Etherium Sculptor",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Evolution Sage",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Evolutionary Leap",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Executioner's Capsule",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Exotic Orchard",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Fabricate",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Faith's Reward",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Fangren Marauder",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Forest",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 8
+      },
+      "price": null
+    },
+    {
+      "name": "Foundry Inspector",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Genesis Chamber",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Ghostly Flicker",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Glacial Fortress",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Glaring Fleshraker",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Glissa, the Traitor",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Goblin Engineer",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Goblin Welder",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Goldmire Bridge",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Golgari Charm",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Golgari Findbroker",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Golgari Rot Farm",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Great Furnace",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Greater Good",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Grinding Station",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Guidelight Pathmaker",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Hangarback Walker",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Hardened Scales",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Haywire Mite",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Hope of Ghirapur",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Ichor Wellspring",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Ingenious Artillerist",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Inventors' Fair",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Island",
+      "quantities": {
+        "A": 2,
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Isolated Chapel",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Jhoira's Familiar",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Jungle Hollow",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Junk Diver",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Kami of Whispered Hopes",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Karmic Guide",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Krark-Clan Ironworks",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Leonin Squire",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Llanowar Wastes",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Loran of the Third Path",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Lotus Petal",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Marionette Apprentice",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Marionette Master",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Memnite",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Meteor Golem",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Mind Stone",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Mistvault Bridge",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Molder Beast",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Mountain",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Mox Amber",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Mycosynth Wellspring",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Myr Battlesphere",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Myr Moonvessel",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Myr Retriever",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Myr Sire",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Myriad Landscape",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Nature's Claim",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Necroblossom Snarl",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Nihil Spellbomb",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Nim Deathmantle",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Noxious Gearhulk",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Open the Vaults",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Ornithopter",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Oswald Fiddlebender",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Palladium Myr",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Path of Ancestry",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Perilous Myr",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Pest Infestation",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Phyrexian Metamorph",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Pitiless Plunderer",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Plains",
+      "quantities": {
+        "A": 3,
+        "B": 2,
+        "C": 23,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Port Town",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Portable Hole",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Prairie Stream",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Putrefy",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Ranger of Eos",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Ranger-Captain of Eos",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Razortide Bridge",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Reckless Fireweaver",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Recommission",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Recruiter of the Guard",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Relic Seeker",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Reshape",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Rishkar, Peema Renegade",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Roadside Reliquary",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Rustvale Bridge",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Salvage Scout",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Salvager of Ruin",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Sanwell, Avenger Ace",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Scavenger Grounds",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Scrap Mastery",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Scrap Trawler",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Scrapwork Cohort",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Sculpting Steel",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Seat of the Synod",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Secluded Steppe",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Selfless Spirit",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Servo Schematic",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Sevinne's Reclamation",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Sharuum the Hegemon",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Shield Sphere",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Shivan Reef",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Silverbluff Bridge",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Skullclamp",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Slobad, Goblin Tinkerer",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Sol Ring",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Solemn Simulacrum",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Soul-Guide Lantern",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Spine of Ish Sah",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Spire of Industry",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Su-Chi",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Sulfurous Springs",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Sun Titan",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Sunken Hollow",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Swamp",
+      "quantities": {
+        "A": 2,
+        "B": 1,
+        "C": 0,
+        "D": 8
+      },
+      "price": null
+    },
+    {
+      "name": "Swords to Plowshares",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Sylvok Replica",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Tainted Wood",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Temple of Deceit",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Temple of Enlightenment",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Temple of Malady",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Temple of Silence",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Teshar, Ancestor's Apostle",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Thornbite Staff",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Thought Vessel",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Thoughtcast",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Trading Post",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Trash for Treasure",
+      "quantities": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Treasure Vault",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Tree of Tales",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Tribute Mage",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Trophy Mage",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Underground River",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Undergrowth Stadium",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Unearth",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Vault of Whispers",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Victimize",
+      "quantities": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Viridian Longbow",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Viridian Revel",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Walking Atlas",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Walking Ballista",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "War Room",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Welding Jar",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "price": null
+    },
+    {
+      "name": "Winding Constrictor",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Wishclaw Talisman",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Woodland Cemetery",
+      "quantities": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "price": null
+    },
+    {
+      "name": "Workshop Assistant",
+      "quantities": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      },
+      "price": null
+    }
+  ],
+  "status": "blocked: local DNS resolution failed for mtgjson.com; no prices retrieved"
+}

@@ -1,0 +1,1027 @@
+{
+ "Adarkar Wastes": [
+  "42e0aa15-639a-4e88-9bd8-ce5e7c7d7649",
+  "0.40",
+  44
+ ],
+ "Altar of the Brood": [
+  "8d59d264-87ee-4305-bffb-110549331a82",
+  "7.96",
+  836
+ ],
+ "Ancient Den": [
+  "d9a7b0f6-97f9-4937-865c-e25c142c3ed7",
+  "2.92",
+  292
+ ],
+ "Animation Module": [
+  "34bdc973-db45-46a6-ac48-ce88fb59920a",
+  "2.84",
+  286
+ ],
+ "Antler Skulkin": [
+  "ca66c361-3cea-4f9c-836d-3513f05d6b22",
+  "0.19",
+  19
+ ],
+ "Arcane Sanctum": [
+  "23d77f67-11a3-49b1-9594-68461cd08b04",
+  "0.29",
+  29
+ ],
+ "Arcane Signet": [
+  "795df2ee-fbfc-4961-852c-e3ec50cc52da",
+  "0.56",
+  53
+ ],
+ "Arcbound Prototype": [
+  "1cb0a1a4-9216-47f8-a4e3-20fe0de6a518",
+  "0.20",
+  20
+ ],
+ "Arcbound Worker": [
+  "fdfc2453-5a2b-4104-bf82-84f935de7b99",
+  "0.26",
+  26
+ ],
+ "Archaeomancer": [
+  "aac088e2-dd80-42f2-b20d-4e7a6a419e63",
+  "0.42",
+  42
+ ],
+ "Ashnod's Altar": [
+  "3c0f7157-a375-499c-92c7-d47d2e95dbad",
+  "17.20",
+  1720
+ ],
+ "Assassin's Trophy": [
+  "aaf258fc-3ba4-4b83-bdbf-10a07e0b6c03",
+  "1.27",
+  127
+ ],
+ "Auriok Salvagers": [
+  "befb996b-1da6-41a3-8d9a-a45c2353c401",
+  "0.17",
+  17
+ ],
+ "Battlefield Forge": [
+  "8df9b92c-7d6b-4ded-a025-6db9750b70a7",
+  "0.27",
+  28
+ ],
+ "Beast Within": [
+  "1929cf4b-0d18-4f7d-a631-621a378ff015",
+  "0.61",
+  61
+ ],
+ "Bolas's Citadel": [
+  "d2124603-d20e-40eb-97f0-a66323397ac2",
+  "15.66",
+  1566
+ ],
+ "Breya, Etherium Shaper": [
+  "8bf3929c-957f-4ea2-a27d-7d53979844af",
+  "0.38",
+  38
+ ],
+ "Brought Back": [
+  "aecdc315-95e5-450c-bedc-998eea46cf8c",
+  "2.04",
+  204
+ ],
+ "Buried Alive": [
+  "76878b19-2916-4f3f-bee5-20846bc9e2db",
+  "2.16",
+  219
+ ],
+ "Buried Ruin": [
+  "7ab1a074-9d92-4125-9200-84cd035f8f53",
+  "0.43",
+  43
+ ],
+ "Cathodion": [
+  "13ddba34-e627-4f4c-b78c-ea0c48a22537",
+  "0.31",
+  31
+ ],
+ "Caves of Koilos": [
+  "ca814c7c-9908-4727-b556-3f85bfd653ca",
+  "0.33",
+  33
+ ],
+ "Choked Estuary": [
+  "9add2479-11f6-4f13-8a38-df0426a80ba1",
+  "0.30",
+  30
+ ],
+ "Chromatic Sphere": [
+  "edabc8b2-4413-48e4-8d6f-521b19d839a6",
+  "0.35",
+  35
+ ],
+ "Chromatic Star": [
+  "c2e8d492-2c67-410b-b556-c157a14c4cec",
+  "0.29",
+  29
+ ],
+ "Command Tower": [
+  "a73297d2-580c-4174-a427-265f6916d09f",
+  "0.33",
+  32
+ ],
+ "Daretti, Scrap Savant": [
+  "7cb9d4a0-66bd-454d-b676-80192a96c723",
+  "1.25",
+  125
+ ],
+ "Darkmoss Bridge": [
+  "3ca3ef68-ea62-4098-bd43-4597ff0647d4",
+  "0.36",
+  36
+ ],
+ "Darksteel Citadel": [
+  "2ba7597d-6d76-45b8-b172-342999e401bd",
+  "2.34",
+  234
+ ],
+ "Deadly Dispute": [
+  "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3",
+  "0.35",
+  35
+ ],
+ "Diabolic Intent": [
+  "d72ab698-de67-4ca8-8e42-b05346bf52fa",
+  "17.43",
+  1742
+ ],
+ "Disciple of the Vault": [
+  "4c539843-4e3f-47a7-92e1-412eaaa2d9c5",
+  "0.83",
+  83
+ ],
+ "Dispatch": [
+  "4dfbe9c3-db44-4f3e-8e8d-82c81c67bc77",
+  "0.76",
+  79
+ ],
+ "Dross Scorpion": [
+  "27c5381c-2e79-41fa-b1d7-2cf0c6dc1808",
+  "0.32",
+  32
+ ],
+ "Drossforge Bridge": [
+  "5b46b8d8-723a-4752-b97d-29ef83bd294c",
+  "0.68",
+  67
+ ],
+ "Drowned Catacomb": [
+  "7f6615d6-4307-43fe-a9a1-d2ef956246d0",
+  "0.39",
+  38
+ ],
+ "Emergence Zone": [
+  "ab95f6e7-b806-47fe-a071-6c38b3176d94",
+  "3.54",
+  348
+ ],
+ "Emry, Lurker of the Loch": [
+  "c977d89a-bfd1-4e98-9d95-3e41c53dd188",
+  "1.14",
+  120
+ ],
+ "Enlightened Tutor": [
+  "1c9675fb-1a89-420f-aea8-50e0642f549c",
+  "39.07",
+  3901
+ ],
+ "Eternal Witness": [
+  "39704000-65d3-4d39-849e-a3b617376bbc",
+  "2.20",
+  220
+ ],
+ "Etherium Sculptor": [
+  "b0556f20-1ea8-4ab5-9a09-dec9959f017b",
+  "0.78",
+  78
+ ],
+ "Everflowing Chalice": [
+  "fa293bcc-39aa-4642-8e34-6e4fbb30f962",
+  "0.28",
+  29
+ ],
+ "Evolution Sage": [
+  "1d58d08d-cd62-416d-8d8e-7d9c56d5c4da",
+  "3.44",
+  343
+ ],
+ "Evolutionary Leap": [
+  "4d007d3c-3356-4394-9bcd-2b2c1031c20b",
+  "1.77",
+  178
+ ],
+ "Executioner's Capsule": [
+  "032ea333-96e1-4ad8-8947-21d6bc3a9f91",
+  "0.29",
+  29
+ ],
+ "Exotic Orchard": [
+  "0a4a51a3-fb8b-4611-8f94-fbcab547423c",
+  "0.24",
+  23
+ ],
+ "Fabricate": [
+  "44e49332-b1e1-4b88-b508-516b55c67a1d",
+  "10.94",
+  1094
+ ],
+ "Faith's Reward": [
+  "fa19fe94-0302-4d08-9821-fa0db722048a",
+  "1.82",
+  182
+ ],
+ "Fangren Marauder": [
+  "f5cf62a2-d03a-495d-924a-bf79524175fa",
+  "0.31",
+  31
+ ],
+ "Fellwar Stone": [
+  "3ef87948-0ad9-4757-a692-2262c8e24367",
+  "4.20",
+  420
+ ],
+ "Forest": [
+  "2e781bfd-f8cb-4d20-b977-4359f3a21311",
+  null,
+  null
+ ],
+ "Foundry Inspector": [
+  "16debeb1-fb2b-4172-b6da-726416d4fb38",
+  "0.31",
+  31
+ ],
+ "Genesis Chamber": [
+  "93bd7e73-63dc-45b2-aaa8-984be8b900ab",
+  "3.02",
+  302
+ ],
+ "Ghostly Flicker": [
+  "dc143ba3-2a58-4980-9fa0-a05a9e9ed082",
+  "1.38",
+  138
+ ],
+ "Glacial Fortress": [
+  "d306154a-7adb-4b35-b0cf-9c8d2fc1f72f",
+  "0.29",
+  28
+ ],
+ "Glaring Fleshraker": [
+  "80c2a3c7-1486-4ff9-88ec-79ec67a437f8",
+  "1.46",
+  138
+ ],
+ "Glissa, the Traitor": [
+  "755e0fbf-4f00-4b05-a535-27e78e96d6b6",
+  "4.43",
+  443
+ ],
+ "Goblin Engineer": [
+  "a55c4d47-5252-40af-961d-c08bc688028a",
+  "8.97",
+  895
+ ],
+ "Goblin Welder": [
+  "17cd920a-de09-454a-a9da-c84512e3aff1",
+  "19.03",
+  1903
+ ],
+ "Goldmire Bridge": [
+  "3235954d-a1b1-4822-b177-1691347d1e58",
+  "0.41",
+  41
+ ],
+ "Golgari Charm": [
+  "9d467e61-bbec-4cea-bd5d-f10555910c9d",
+  "1.96",
+  196
+ ],
+ "Golgari Findbroker": [
+  "eb6104f6-127f-4ab8-94bb-d98783ecb377",
+  "0.24",
+  24
+ ],
+ "Golgari Rot Farm": [
+  "42486edd-24b7-4299-84fa-50559917b2a8",
+  "0.34",
+  34
+ ],
+ "Great Furnace": [
+  "74c5bb44-d72c-4c1a-a38f-86b4a8f49ae1",
+  "2.64",
+  259
+ ],
+ "Greater Good": [
+  "9dd8b16f-3dfd-4e04-a2e9-ec87d0e007c9",
+  "2.08",
+  210
+ ],
+ "Grinding Station": [
+  "df1df511-b52c-45cd-9503-ffce4271a802",
+  "9.04",
+  896
+ ],
+ "Guidelight Pathmaker": [
+  "b2e00cd7-925e-4bab-b064-c96aa2935f8c",
+  "0.24",
+  24
+ ],
+ "Hangarback Walker": [
+  "cc387ccf-f746-4855-81e5-64f5a5e0fdda",
+  "0.36",
+  36
+ ],
+ "Hardened Scales": [
+  "99cfd1a8-49fd-4cc0-96f2-f9f159ce5d55",
+  "2.59",
+  259
+ ],
+ "Haywire Mite": [
+  "6f813bc3-6d81-4555-8e4b-6ecd9a6757b7",
+  "0.63",
+  63
+ ],
+ "Hierophant's Chalice": [
+  "6e8be52c-25ce-49da-8435-58797550f058",
+  "0.19",
+  19
+ ],
+ "Hope of Ghirapur": [
+  "6f4bcadd-7eff-4294-94d5-52482a734d5b",
+  "2.45",
+  245
+ ],
+ "Ichor Wellspring": [
+  "1ccdb407-ac8f-4736-89d3-ab0d086096ea",
+  "0.72",
+  72
+ ],
+ "Ingenious Artillerist": [
+  "1d8dd6c3-3699-4dd1-a019-fdb569eaf722",
+  "2.61",
+  255
+ ],
+ "Inventors' Fair": [
+  "275471e3-ded1-40ac-91ef-369dce5764d9",
+  "18.02",
+  1802
+ ],
+ "Iron Apprentice": [
+  "13d6d9fc-509b-42db-8ac1-85066eb6e9c4",
+  "0.29",
+  29
+ ],
+ "Island": [
+  "1335d293-3dd2-4f13-bd2c-22181f4528ee",
+  null,
+  null
+ ],
+ "Isolated Chapel": [
+  "e992b8e8-1d0c-4c44-b413-10d6596c9b23",
+  "0.37",
+  37
+ ],
+ "Jhoira's Familiar": [
+  "7b89a074-9aca-4f7f-953a-b401199be1cb",
+  "2.27",
+  227
+ ],
+ "Jungle Hollow": [
+  "ea13440b-3f7b-4182-9541-27c1fa3121e5",
+  "0.24",
+  24
+ ],
+ "Junk Diver": [
+  "6b5d53cb-bf80-43b0-b839-b11a64ff4c1b",
+  "0.24",
+  24
+ ],
+ "Kami of Whispered Hopes": [
+  "0be4e5f6-a1fc-4a91-aafe-f963878cd1b3",
+  "4.94",
+  494
+ ],
+ "Karmic Guide": [
+  "b26d50dd-54a1-43ce-9884-3999f698d97b",
+  "0.41",
+  40
+ ],
+ "Krark-Clan Ironworks": [
+  "c60174d6-1f9d-4870-b3db-34d6fcb3f6ab",
+  "13.84",
+  1384
+ ],
+ "Leonin Squire": [
+  "5a5320ff-1fe6-492a-b27f-86a84a1768ed",
+  "0.13",
+  13
+ ],
+ "Llanowar Wastes": [
+  "266316d3-3bbc-4283-aab8-69629855909f",
+  "0.98",
+  98
+ ],
+ "Loran of the Third Path": [
+  "9e83a0ef-4fea-45ba-86c0-130d6687f7fe",
+  "5.50",
+  550
+ ],
+ "Lotus Petal": [
+  "f85ab5f9-508e-45de-8fa1-ce1f16552ffc",
+  null,
+  null
+ ],
+ "Marionette Apprentice": [
+  "d16f8670-f038-400a-83e7-a53a7f8c47ac",
+  "1.63",
+  164
+ ],
+ "Marionette Master": [
+  "dd21a925-c76f-4c1d-b5b8-8d3352730e5f",
+  "2.75",
+  273
+ ],
+ "Memnite": [
+  "975459ba-e1c2-4800-a3fa-5c0cf8ce728f",
+  null,
+  null
+ ],
+ "Meteor Golem": [
+  "a1a1cfec-72ca-499b-b621-fa2d8502ea20",
+  "0.28",
+  28
+ ],
+ "Mind Stone": [
+  "091600ae-6578-4353-8e0f-d170f555bcd0",
+  "0.33",
+  33
+ ],
+ "Mirkwood Bats": [
+  "15f035df-784a-4dc8-b7f5-77139a4e6e99",
+  "1.54",
+  165
+ ],
+ "Mishra's Bauble": [
+  "45bbbf9b-8fee-4c32-a513-02dac6ac8a39",
+  "2.40",
+  240
+ ],
+ "Mistvault Bridge": [
+  "9f36a6e2-3e51-4a30-a225-10cfe6650b9d",
+  "0.69",
+  71
+ ],
+ "Molder Beast": [
+  "1636f571-43ed-4b60-b5d9-129ff94dd0fa",
+  "0.11",
+  11
+ ],
+ "Mountain": [
+  "85177bd7-6c50-48da-b692-ae5fe7bd357c",
+  null,
+  null
+ ],
+ "Mox Amber": [
+  "66024e69-ad60-4c9a-a0ca-da138d33ad80",
+  "87.40",
+  8740
+ ],
+ "Mycosynth Wellspring": [
+  "c11c16ff-1786-4426-86b0-d7beb7a71798",
+  "0.37",
+  37
+ ],
+ "Myr Battlesphere": [
+  "71e7ef4a-2032-4571-afc6-5207d4b40c3d",
+  "0.30",
+  30
+ ],
+ "Myr Kinsmith": [
+  "6046e50a-f4c9-4029-a589-62a19371b734",
+  "0.32",
+  32
+ ],
+ "Myr Moonvessel": [
+  "af0515cc-bf2d-4674-b339-4f4eefbc943d",
+  "0.29",
+  29
+ ],
+ "Myr Retriever": [
+  "7f0149d4-0731-474a-a1c3-28c25e486c14",
+  "2.23",
+  223
+ ],
+ "Myr Scrapling": [
+  "5b9072a5-bd7f-4007-a34a-ebe251c95356",
+  "0.24",
+  24
+ ],
+ "Myr Sire": [
+  "11ba43d1-e879-40e0-b49c-e009deb7e3aa",
+  "0.15",
+  15
+ ],
+ "Myriad Landscape": [
+  "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8",
+  "0.33",
+  33
+ ],
+ "Nature's Claim": [
+  "d24b6640-ef2f-4c92-beb3-afdf78f9c2d5",
+  "0.70",
+  70
+ ],
+ "Necroblossom Snarl": [
+  "4355ba23-de6a-4f18-baf4-82ae47cc2965",
+  "0.50",
+  50
+ ],
+ "Nihil Spellbomb": [
+  "e5892a23-efae-4731-9b8f-41c87960fe93",
+  "2.61",
+  261
+ ],
+ "Nim Deathmantle": [
+  "787b1cc8-42b4-4d3e-9b8a-a252de297b1a",
+  "5.62",
+  562
+ ],
+ "Noxious Gearhulk": [
+  "289c11b7-a460-4a2f-b11a-e1ba54bd1f34",
+  "0.42",
+  42
+ ],
+ "Open the Vaults": [
+  "e5c5a822-0f5e-4b5f-b969-b27324e4543f",
+  "0.74",
+  74
+ ],
+ "Ornithopter": [
+  "305078a5-ac18-4721-bba2-3434eba5b1cf",
+  "0.33",
+  33
+ ],
+ "Ornithopter of Paradise": [
+  "35e7c881-23a9-4703-b29f-a9e7a600e9e4",
+  "0.53",
+  53
+ ],
+ "Oswald Fiddlebender": [
+  "bba1650f-eddf-49a9-820e-489cb8d5b6fa",
+  "2.59",
+  259
+ ],
+ "Palladium Myr": [
+  "f7c6aba3-38c3-45d1-83e1-40829eb07862",
+  "1.21",
+  115
+ ],
+ "Path of Ancestry": [
+  "4ac05a29-0722-4d8b-80e9-a46c38491c14",
+  "0.29",
+  30
+ ],
+ "Perilous Myr": [
+  "5a15c8ef-04ad-4aab-a7f1-c7a90c10eb50",
+  "0.30",
+  30
+ ],
+ "Pest Infestation": [
+  "c9b8626d-d3d8-4460-9adf-112f48f173f6",
+  "0.42",
+  42
+ ],
+ "Phyrexian Metamorph": [
+  "a564c2e8-f49f-4ed7-850f-7c8bc92e4926",
+  "2.37",
+  240
+ ],
+ "Pitiless Plunderer": [
+  "1ac61e84-94d6-4ff7-a00f-29de93f09a38",
+  "3.48",
+  346
+ ],
+ "Plains": [
+  "09ac862f-0a51-44dd-b86f-9412b8218b13",
+  null,
+  null
+ ],
+ "Port Town": [
+  "33cdd576-d115-48c0-a903-dcd0ed8ee5ab",
+  "0.23",
+  22
+ ],
+ "Portable Hole": [
+  "80fca8c0-ae3e-439e-b202-228b9f360e9a",
+  "0.34",
+  34
+ ],
+ "Prairie Stream": [
+  "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc",
+  "0.24",
+  24
+ ],
+ "Putrefy": [
+  "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc",
+  "0.37",
+  36
+ ],
+ "Ranger of Eos": [
+  "7c3ba78b-c66a-4a93-abc6-18b63779eda3",
+  "1.33",
+  133
+ ],
+ "Ranger-Captain of Eos": [
+  "af3928b4-813a-4120-8799-de34235d60ac",
+  "31.70",
+  3170
+ ],
+ "Razortide Bridge": [
+  "0bbd24cd-48f7-40d7-9741-f30108f04b84",
+  "0.32",
+  32
+ ],
+ "Reckless Fireweaver": [
+  "63ffac51-62c4-4170-85b3-a43d7cfae7d7",
+  "0.44",
+  44
+ ],
+ "Recommission": [
+  "2a64e330-1257-4ec3-9a75-889cdcac3ade",
+  "0.37",
+  37
+ ],
+ "Recruiter of the Guard": [
+  "8e4c6ba1-1abc-478f-9b7c-97e9e3c92fb0",
+  "7.16",
+  712
+ ],
+ "Relic Seeker": [
+  "ae71b0a7-90c6-48cd-808c-c6c430dcba9c",
+  "0.30",
+  30
+ ],
+ "Reshape": [
+  "8f8a8f14-bced-4388-b263-5e70431b191f",
+  "4.13",
+  413
+ ],
+ "Rishkar, Peema Renegade": [
+  "e81eddc2-8311-4618-849d-3717cdf83681",
+  "0.36",
+  36
+ ],
+ "Roadside Reliquary": [
+  "8002de90-93fb-48ea-a849-40fdad0aef5a",
+  "0.25",
+  25
+ ],
+ "Rustvale Bridge": [
+  "da54e458-1d4f-45f0-a225-99eb9c4049fb",
+  "0.35",
+  35
+ ],
+ "Salvage Scout": [
+  "5909e77e-a930-4713-bca4-c6b265238c17",
+  "0.14",
+  14
+ ],
+ "Salvager of Ruin": [
+  "8dd2ebbe-71c6-405b-bad0-5680f0ff575c",
+  "0.28",
+  28
+ ],
+ "Sanwell, Avenger Ace": [
+  "70cb4359-8e57-4d1a-bf1f-c188555376ce",
+  "0.33",
+  33
+ ],
+ "Scavenger Grounds": [
+  "9fbe68ba-ffe5-4fe0-ac0a-0b3221e4f395",
+  "0.28",
+  29
+ ],
+ "Scrap Mastery": [
+  "bc6d966e-fa6b-4eb4-b854-7425f5553518",
+  "5.04",
+  504
+ ],
+ "Scrap Trawler": [
+  "614be454-3829-4c3b-9485-930755dfa16d",
+  "2.87",
+  287
+ ],
+ "Scrapwork Cohort": [
+  "91b0f17e-603a-4840-b2c3-381ec6f102f3",
+  "0.13",
+  13
+ ],
+ "Sculpting Steel": [
+  "d1958f01-77e9-4976-b7f8-f9b62aa78edc",
+  "3.45",
+  344
+ ],
+ "Seat of the Synod": [
+  "57a194b3-2899-4dee-977a-c77df0b94dfe",
+  "1.94",
+  184
+ ],
+ "Secluded Steppe": [
+  "aaa5bee9-3f6a-45b0-a282-6b23222e948f",
+  "0.32",
+  32
+ ],
+ "Selfless Spirit": [
+  "9cd16dac-3bf9-4a71-a906-0cfbf98cdca5",
+  "0.58",
+  58
+ ],
+ "Servo Schematic": [
+  "af2299e0-d31f-4ec4-9497-16e494ee21e6",
+  "0.26",
+  26
+ ],
+ "Sevinne's Reclamation": [
+  "8deab1ef-4219-4767-a3c4-b61250d0ebe0",
+  "0.48",
+  45
+ ],
+ "Sharuum the Hegemon": [
+  "af80ef38-ab95-476f-b0dd-b5ef3e9bceab",
+  "0.44",
+  44
+ ],
+ "Shield Sphere": [
+  "7a76a97e-a857-4593-ae7c-e393d8a868ac",
+  null,
+  null
+ ],
+ "Shivan Reef": [
+  "9fb3938c-9ecf-46cc-865a-0091455419f9",
+  "0.28",
+  30
+ ],
+ "Silverbluff Bridge": [
+  "8f14540a-479f-4a3c-8e5b-f482caf48451",
+  "0.38",
+  38
+ ],
+ "Skullclamp": [
+  "e1da8b79-249b-439a-a0ad-c8784bd716df",
+  "4.18",
+  412
+ ],
+ "Slobad, Goblin Tinkerer": [
+  "4256dcc1-0eee-4385-9a5c-70abb212bf49",
+  "0.61",
+  61
+ ],
+ "Sol Ring": [
+  "fc817e07-c1f3-469f-9cf7-0945dea7400f",
+  "1.51",
+  153
+ ],
+ "Solemn Simulacrum": [
+  "daafd816-f7c1-4630-9e5c-a1e5db570a35",
+  "0.31",
+  32
+ ],
+ "Soul-Guide Lantern": [
+  "f4907e7b-d6d5-4e9b-968f-bce34ae4a577",
+  "0.34",
+  35
+ ],
+ "Spine of Ish Sah": [
+  "fe28640d-a030-4da4-882d-87b6e1678bbd",
+  "0.40",
+  40
+ ],
+ "Spire of Industry": [
+  "279ab812-7f19-40e5-be14-ef52dea233f3",
+  "0.28",
+  28
+ ],
+ "Su-Chi": [
+  "f27a3660-a50d-4402-97c2-8d70dcbc1782",
+  null,
+  null
+ ],
+ "Sulfurous Springs": [
+  "be340a1c-f1e7-446e-ae91-86ecb884479c",
+  "0.46",
+  46
+ ],
+ "Sun Titan": [
+  "f03f6cab-3800-4b90-921a-01f384cef35f",
+  "0.31",
+  32
+ ],
+ "Sunken Hollow": [
+  "af0eb74d-c203-42ea-a24f-c70429b3e4c3",
+  "0.37",
+  37
+ ],
+ "Swamp": [
+  "b233b117-9369-45c1-80c5-cc857386b6be",
+  null,
+  null
+ ],
+ "Sword of the Meek": [
+  "5a0c2773-3205-4ac4-b31c-c54fb06fdd7c",
+  "0.62",
+  63
+ ],
+ "Swords to Plowshares": [
+  "f7e12477-d59f-442b-a678-1be746d0b7be",
+  "1.37",
+  136
+ ],
+ "Sylvok Replica": [
+  "7caa3ce3-15a9-40ca-ad45-baff0f276483",
+  "0.15",
+  15
+ ],
+ "Tainted Wood": [
+  "3da7ab6b-b10a-4786-b1eb-92de7e66690e",
+  "0.38",
+  38
+ ],
+ "Temple of Deceit": [
+  "e18748ce-e52e-4cd1-89d4-cd2578a0d574",
+  "0.26",
+  26
+ ],
+ "Temple of Enlightenment": [
+  "f8509382-b2f1-4b1d-98e5-4f622bebd9a4",
+  "0.33",
+  33
+ ],
+ "Temple of Malady": [
+  "1ca36218-db87-4e44-8606-2a516504ed20",
+  "0.30",
+  30
+ ],
+ "Temple of Silence": [
+  "f7d3770f-cde6-4e29-8cbf-fe841634a5d7",
+  "0.32",
+  32
+ ],
+ "Teshar, Ancestor's Apostle": [
+  "6e80198c-cfae-46f9-84cb-584d091014c5",
+  "0.25",
+  25
+ ],
+ "Thopter Foundry": [
+  "3d8dcd5e-d4d0-49ae-a591-78d80322105d",
+  "0.37",
+  37
+ ],
+ "Thornbite Staff": [
+  "c1ab3225-64a9-411e-b22b-1869e958b8e5",
+  "20.96",
+  2035
+ ],
+ "Thought Vessel": [
+  "df44b703-e025-480d-9c7b-55873407bdf4",
+  "2.27",
+  231
+ ],
+ "Thoughtcast": [
+  "cdc3f611-5aaf-4e12-8751-adb815aa23f8",
+  "0.48",
+  43
+ ],
+ "Tormod's Crypt": [
+  "752bf493-5839-47e8-95f2-6d8201907428",
+  "0.49",
+  49
+ ],
+ "Trading Post": [
+  "03499a72-e865-46ff-bcb2-75e53e4b600e",
+  "0.32",
+  33
+ ],
+ "Trash for Treasure": [
+  "75993427-fb8d-41cc-9016-323e804a5eb7",
+  "0.64",
+  64
+ ],
+ "Treasure Vault": [
+  "a0931eb3-b403-4b1a-ad46-a7b0a51bb9a4",
+  "2.01",
+  201
+ ],
+ "Tree of Tales": [
+  "3b3134b3-1bad-4b41-9e56-700125ff31fa",
+  "1.63",
+  163
+ ],
+ "Tribute Mage": [
+  "6c180888-6acd-401b-815a-6ed434482681",
+  "1.07",
+  109
+ ],
+ "Trophy Mage": [
+  "5252794a-5cbe-45e3-b5c1-b27c667e9c17",
+  "0.72",
+  72
+ ],
+ "Underground River": [
+  "e0747d8a-c878-496f-bdb0-0dddae536e7c",
+  "0.53",
+  53
+ ],
+ "Undergrowth Stadium": [
+  "f25aa8aa-e2f7-4634-8a96-2082e76c6503",
+  "4.97",
+  496
+ ],
+ "Unearth": [
+  "b1f73271-b70f-40ae-be64-f8de7805923a",
+  "0.45",
+  45
+ ],
+ "Vault of Whispers": [
+  "62d35729-de2c-44d8-b274-3eb2394563f3",
+  "5.79",
+  579
+ ],
+ "Vessel of Endless Rest": [
+  "93ec86a5-7d2f-4413-919e-b4f7c70457df",
+  "0.32",
+  32
+ ],
+ "Victimize": [
+  "ee008d81-df28-49a8-917d-44f66527e469",
+  "0.91",
+  91
+ ],
+ "Viridian Longbow": [
+  "f4607634-6206-4c6c-b389-abcbfe969b65",
+  "1.95",
+  195
+ ],
+ "Viridian Revel": [
+  "2d7f565e-0fb8-40c8-9540-213d35af846a",
+  "1.11",
+  111
+ ],
+ "Viscera Seer": [
+  "f511830b-1c1f-4d30-aa5d-4314726d142e",
+  "0.63",
+  63
+ ],
+ "Walking Atlas": [
+  "53515042-e729-4a7c-ac3b-36ef70dbbe8d",
+  "1.66",
+  166
+ ],
+ "Walking Ballista": [
+  "5272436e-74f0-44c4-a291-ea8ebc3f1525",
+  "7.54",
+  754
+ ],
+ "War Room": [
+  "0775b4be-881c-4832-8954-d961064315b6",
+  "4.87",
+  487
+ ],
+ "Welding Jar": [
+  "275ec0c4-1c59-4818-9999-b2389d17c2e7",
+  "1.23",
+  123
+ ],
+ "Winding Constrictor": [
+  "107c8aa8-c8f8-4cbf-821b-bd2cb33354f0",
+  "0.47",
+  48
+ ],
+ "Wishclaw Talisman": [
+  "69d0f5bd-ccea-49b2-bd79-ad5e4d850cf5",
+  "2.01",
+  210
+ ],
+ "Woodland Cemetery": [
+  "4d6f6c96-f813-4864-b4e1-b2a0aa8be1e8",
+  "1.16",
+  116
+ ],
+ "Workshop Assistant": [
+  "e9387e8f-0e72-4212-81c8-e64050700c52",
+  "0.26",
+  26
+ ],
+ "Zulaport Cutthroat": [
+  "c43609fb-3cee-44e0-98d0-3ecaba1d5767",
+  "1.53",
+  153
+ ]
+}

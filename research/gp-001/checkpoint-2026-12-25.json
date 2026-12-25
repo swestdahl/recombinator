@@ -1,0 +1,189 @@
+{
+  "id": "GP-001-2026-12-25",
+  "prior": "a9144dceb4c098b9b1d442980eae67d7e30946a7",
+  "source_pin": "swestdahl/mtg-fingerprint@f76452c66c0274624dfc2bf788f88e6df42267de:docs/research/gp-001/aaa-combos-pages.json",
+  "status": "bounded arithmetic extension, not full rules validation",
+  "scope": "Extend December 22 noFleshraker control from six to twelve casts; fixed orientation 2 then 3, both outlets available, no reducer, immediate Golem liquidation, no interaction.",
+  "model": "function run(charge,reserve,n){let m=reserve,c=charge,trace=[];for(let i=0;i<n;i++){m+=2;let cost=i%2?3:2;if(m<cost)return {completed:i,m,c,trace};m-=cost;if(++c===3){c=0;m+=2;}trace.push(m);}return {completed:n,m,c,trace};}",
+  "results": [
+    {
+      "charge": 0,
+      "reserve": 0,
+      "completed": 1,
+      "m": 2,
+      "c": 1,
+      "trace": [
+        0
+      ]
+    },
+    {
+      "charge": 0,
+      "reserve": 1,
+      "completed": 12,
+      "m": 3,
+      "c": 0,
+      "trace": [
+        1,
+        0,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        3,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "charge": 0,
+      "reserve": 2,
+      "completed": 12,
+      "m": 4,
+      "c": 0,
+      "trace": [
+        2,
+        1,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        4,
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "charge": 1,
+      "reserve": 0,
+      "completed": 1,
+      "m": 2,
+      "c": 2,
+      "trace": [
+        0
+      ]
+    },
+    {
+      "charge": 1,
+      "reserve": 1,
+      "completed": 12,
+      "m": 3,
+      "c": 1,
+      "trace": [
+        1,
+        2,
+        2,
+        1,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        4,
+        3
+      ]
+    },
+    {
+      "charge": 1,
+      "reserve": 2,
+      "completed": 12,
+      "m": 4,
+      "c": 1,
+      "trace": [
+        2,
+        3,
+        3,
+        2,
+        4,
+        3,
+        3,
+        4,
+        4,
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "charge": 2,
+      "reserve": 0,
+      "completed": 12,
+      "m": 2,
+      "c": 2,
+      "trace": [
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "charge": 2,
+      "reserve": 1,
+      "completed": 12,
+      "m": 3,
+      "c": 2,
+      "trace": [
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        4,
+        3,
+        3,
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "charge": 2,
+      "reserve": 2,
+      "completed": 12,
+      "m": 4,
+      "c": 2,
+      "trace": [
+        4,
+        3,
+        3,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        5,
+        4
+      ]
+    }
+  ],
+  "closure": "Six casts cost 15, six recovery sacrifices yield 12, two Golems yield 4; net +1 if intermediate payments feasible. Six casts restore orientation and charge. A failed payment cannot be rescued by a later cast trigger.",
+  "conversation_reconciliation": {
+    "status": "provisional separate application, not source witness",
+    "dec24": "Configuration transition metrics proposed; no executed test.",
+    "dec25": "Breya direct liquidation versus production-first: target life reduction 5 vs 6, other opponents 2 vs 3, remaining mana 0 vs 2; direct retains Myr token. These are manual finite traces, not recurrence. Breya and Altar remain; not exhaustive terminal optimization."
+  },
+  "limitations": [
+    "Inherited resource assumptions from prior commit, no new full card/rules authentication",
+    "No full branch inventory or cross-project reconciliation performed",
+    "No blind reconstruction"
+  ],
+  "next": "Authenticate pending obligations and test interruption after sacrifice versus after return versus after cast, retaining exact object identities."
+}
