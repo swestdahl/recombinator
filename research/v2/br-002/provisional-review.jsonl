@@ -1,0 +1,80 @@
+{"pc":"P.004","card":"Arcane Signet","quantity":1,"role":"mana","reason":"Relic reportedly costs three, taps for one, observes commander casts. Timepiece costs two and taps to mill. Neither replaces Signet at parity."}
+{"pc":"P.004","card":"Sol Ring","quantity":1,"role":"mana","reason":"Relic reportedly costs three, taps for one, observes commander casts. Timepiece costs two and taps to mill. Neither replaces Signet at parity."}
+{"pc":"P.004","card":"Relic of Dominance","quantity":1,"role":"mana","reason":"Relic reportedly costs three, taps for one, observes commander casts. Timepiece costs two and taps to mill. Neither replaces Signet at parity."}
+{"pc":"P.004","card":"Perpetual Timepiece","quantity":1,"role":"mana","reason":"Relic reportedly costs three, taps for one, observes commander casts. Timepiece costs two and taps to mill. Neither replaces Signet at parity."}
+{"pc":"P.004","card":"The Noble Serpent","quantity":1,"role":"commander","reason":"First upkeep mill or end-step reanimation can set up Horror. Emerge and its draw require a different spell class and sacrifice."}
+{"pc":"P.004","card":"Xeketh, Revenist Faithful","quantity":1,"role":"commander","reason":"First upkeep mill or end-step reanimation can set up Horror. Emerge and its draw require a different spell class and sacrifice."}
+{"pc":"P.004","card":"Brinelin, the Moon Kraken","quantity":1,"role":"gated","reason":"Large spell threshold, first monster cast, attack or combat damage. Neither one nor two mana artifacts qualify."}
+{"pc":"P.004","card":"Kiora, Sovereign of the Deep","quantity":1,"role":"gated","reason":"Large spell threshold, first monster cast, attack or combat damage. Neither one nor two mana artifacts qualify."}
+{"pc":"P.004","card":"Kiora, the Rising Tide","quantity":1,"role":"gated","reason":"Large spell threshold, first monster cast, attack or combat damage. Neither one nor two mana artifacts qualify."}
+{"pc":"P.004","card":"Marvo, Deep Operative","quantity":1,"role":"gated","reason":"Large spell threshold, first monster cast, attack or combat damage. Neither one nor two mana artifacts qualify."}
+{"pc":"P.004","card":"Spawning Kraken","quantity":1,"role":"gated","reason":"Large spell threshold, first monster cast, attack or combat damage. Neither one nor two mana artifacts qualify."}
+{"pc":"P.004","card":"Koma, World-Eater","quantity":1,"role":"gated","reason":"Large spell threshold, first monster cast, attack or combat damage. Neither one nor two mana artifacts qualify."}
+{"pc":"P.004","card":"Wrexial, the Risen Deep","quantity":1,"role":"gated","reason":"Large spell threshold, first monster cast, attack or combat damage. Neither one nor two mana artifacts qualify."}
+{"pc":"P.004","card":"Ethereal Forager","quantity":1,"role":"gated","reason":"Large spell threshold, first monster cast, attack or combat damage. Neither one nor two mana artifacts qualify."}
+{"pc":"P.004","card":"Arixmethes, Slumbering Isle","quantity":1,"role":"gated","reason":"Arixmethes can remove slumber counters to a finite threshold, no repeated untap. No landfall, spare mana, delve or Eldrazi casts."}
+{"pc":"P.004","card":"Glarb, Calamity's Augur","quantity":1,"role":"gated","reason":"Arixmethes can remove slumber counters to a finite threshold, no repeated untap. No landfall, spare mana, delve or Eldrazi casts."}
+{"pc":"P.004","card":"Hedron Crab","quantity":1,"role":"gated","reason":"Arixmethes can remove slumber counters to a finite threshold, no repeated untap. No landfall, spare mana, delve or Eldrazi casts."}
+{"pc":"P.004","card":"Tasigur, the Golden Fang","quantity":1,"role":"gated","reason":"Arixmethes can remove slumber counters to a finite threshold, no repeated untap. No landfall, spare mana, delve or Eldrazi casts."}
+{"pc":"P.004","card":"Benthic Anomaly","quantity":1,"role":"gated","reason":"Arixmethes can remove slumber counters to a finite threshold, no repeated untap. No landfall, spare mana, delve or Eldrazi casts."}
+{"pc":"P.004","card":"Quest for Ula's Temple","quantity":1,"role":"gated","reason":"Scheduled, graveyard, opponent spell or attack gates. Bounces go to hand."}
+{"pc":"P.004","card":"Ripples of Undeath","quantity":1,"role":"gated","reason":"Scheduled, graveyard, opponent spell or attack gates. Bounces go to hand."}
+{"pc":"P.004","card":"Cemetery Tampering","quantity":1,"role":"gated","reason":"Scheduled, graveyard, opponent spell or attack gates. Bounces go to hand."}
+{"pc":"P.004","card":"Dredger's Insight","quantity":1,"role":"gated","reason":"Scheduled, graveyard, opponent spell or attack gates. Bounces go to hand."}
+{"pc":"P.004","card":"Vivien, Stranders' Hope","quantity":1,"role":"gated","reason":"Scheduled, graveyard, opponent spell or attack gates. Bounces go to hand."}
+{"pc":"P.004","card":"Spiny Shipwrecker","quantity":1,"role":"gated","reason":"Scheduled, graveyard, opponent spell or attack gates. Bounces go to hand."}
+{"pc":"P.004","card":"Kraken Sentinel","quantity":1,"role":"unresolved","reason":"No usable frame in the cited secondary transcription. No negative Oracle claim."}
+{"pc":"P.004","card":"Call Forth the Deep","quantity":1,"role":"unresolved","reason":"No usable frame in the cited secondary transcription. No negative Oracle claim."}
+{"pc":"P.004","card":"Vengeful Monstrosity","quantity":1,"role":"unresolved","reason":"No usable frame in the cited secondary transcription. No negative Oracle claim."}
+{"pc":"P.004","card":"Beckoned Monstrosity","quantity":1,"role":"provisional","reason":"Reported flow, attack, sea monster, removal, graveyard or upkeep effects. No demonstrated observer of this artifact loop."}
+{"pc":"P.004","card":"Deepdrinker","quantity":1,"role":"provisional","reason":"Reported flow, attack, sea monster, removal, graveyard or upkeep effects. No demonstrated observer of this artifact loop."}
+{"pc":"P.004","card":"Disciple of Scales","quantity":1,"role":"provisional","reason":"Reported flow, attack, sea monster, removal, graveyard or upkeep effects. No demonstrated observer of this artifact loop."}
+{"pc":"P.004","card":"Drown in Ink","quantity":1,"role":"provisional","reason":"Reported flow, attack, sea monster, removal, graveyard or upkeep effects. No demonstrated observer of this artifact loop."}
+{"pc":"P.004","card":"Envelop in Darkness","quantity":1,"role":"provisional","reason":"Reported flow, attack, sea monster, removal, graveyard or upkeep effects. No demonstrated observer of this artifact loop."}
+{"pc":"P.004","card":"Hulking Kelpshell","quantity":1,"role":"provisional","reason":"Reported flow, attack, sea monster, removal, graveyard or upkeep effects. No demonstrated observer of this artifact loop."}
+{"pc":"P.004","card":"Lodea, the Storied Grace","quantity":1,"role":"provisional","reason":"Reported flow, attack, sea monster, removal, graveyard or upkeep effects. No demonstrated observer of this artifact loop."}
+{"pc":"P.004","card":"Rise from Below","quantity":1,"role":"provisional","reason":"Reported flow, attack, sea monster, removal, graveyard or upkeep effects. No demonstrated observer of this artifact loop."}
+{"pc":"P.004","card":"Hullbreaker Horror","quantity":1,"role":"core","reason":"Renewed casts, both triggers needed to return rocks."}
+{"pc":"P.004","card":"Aftermath Analyst","quantity":1,"role":"gated","reason":"Creature entries, paid actions, deaths or combat. Neither rock is a creature or land. No free spare recast."}
+{"pc":"P.004","card":"Bramble Familiar","quantity":1,"role":"gated","reason":"Creature entries, paid actions, deaths or combat. Neither rock is a creature or land. No free spare recast."}
+{"pc":"P.004","card":"Gyruda, Doom of Depths","quantity":1,"role":"gated","reason":"Creature entries, paid actions, deaths or combat. Neither rock is a creature or land. No free spare recast."}
+{"pc":"P.004","card":"Inkwell Leviathan","quantity":1,"role":"gated","reason":"Creature entries, paid actions, deaths or combat. Neither rock is a creature or land. No free spare recast."}
+{"pc":"P.004","card":"Masked Vandal","quantity":1,"role":"gated","reason":"Creature entries, paid actions, deaths or combat. Neither rock is a creature or land. No free spare recast."}
+{"pc":"P.004","card":"Sakura-Tribe Elder","quantity":1,"role":"gated","reason":"Creature entries, paid actions, deaths or combat. Neither rock is a creature or land. No free spare recast."}
+{"pc":"P.004","card":"Serpent of Yawning Depths","quantity":1,"role":"gated","reason":"Creature entries, paid actions, deaths or combat. Neither rock is a creature or land. No free spare recast."}
+{"pc":"P.004","card":"Springbloom Druid","quantity":1,"role":"gated","reason":"Creature entries, paid actions, deaths or combat. Neither rock is a creature or land. No free spare recast."}
+{"pc":"P.004","card":"Stitcher's Supplier","quantity":1,"role":"gated","reason":"Creature entries, paid actions, deaths or combat. Neither rock is a creature or land. No free spare recast."}
+{"pc":"P.004","card":"Stormtide Leviathan","quantity":1,"role":"gated","reason":"Creature entries, paid actions, deaths or combat. Neither rock is a creature or land. No free spare recast."}
+{"pc":"P.004","card":"Charnel Serenade","quantity":1,"role":"finite","reason":"Single spells do not recycle from graveyard through the bounce trigger."}
+{"pc":"P.004","card":"Escape Containment","quantity":1,"role":"finite","reason":"Single spells do not recycle from graveyard through the bounce trigger."}
+{"pc":"P.004","card":"Farseek","quantity":1,"role":"finite","reason":"Single spells do not recycle from graveyard through the bounce trigger."}
+{"pc":"P.004","card":"Far Wanderings","quantity":1,"role":"finite","reason":"Single spells do not recycle from graveyard through the bounce trigger."}
+{"pc":"P.004","card":"Feed the Swarm","quantity":1,"role":"finite","reason":"Single spells do not recycle from graveyard through the bounce trigger."}
+{"pc":"P.004","card":"Painful Truths","quantity":1,"role":"finite","reason":"Single spells do not recycle from graveyard through the bounce trigger."}
+{"pc":"P.004","card":"Persist","quantity":1,"role":"finite","reason":"Single spells do not recycle from graveyard through the bounce trigger."}
+{"pc":"P.004","card":"Treasure Cruise","quantity":1,"role":"finite","reason":"Single spells do not recycle from graveyard through the bounce trigger."}
+{"pc":"P.004","card":"Victimize","quantity":1,"role":"finite","reason":"Single spells do not recycle from graveyard through the bounce trigger."}
+{"pc":"P.004","card":"Whelming Wave","quantity":1,"role":"finite","reason":"Single spells do not recycle from graveyard through the bounce trigger."}
+{"pc":"P.004","card":"Bitter Triumph","quantity":1,"role":"finite","reason":"Single spells do not recycle from graveyard through the bounce trigger."}
+{"pc":"P.004","card":"Dig Through Time","quantity":1,"role":"finite","reason":"Single spells do not recycle from graveyard through the bounce trigger."}
+{"pc":"P.004","card":"Flotsam // Jetsam","quantity":1,"role":"finite","reason":"Single spells do not recycle from graveyard through the bounce trigger."}
+{"pc":"P.004","card":"Return of the Wildspeaker","quantity":1,"role":"finite","reason":"Single spells do not recycle from graveyard through the bounce trigger."}
+{"pc":"P.004","card":"Bojuka Bog","quantity":1,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Choked Estuary","quantity":1,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Command Tower","quantity":1,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Darkwater Catacombs","quantity":1,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Drowned Catacomb","quantity":1,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Exotic Orchard","quantity":1,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Festering Thicket","quantity":1,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Fetid Pools","quantity":1,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Hinterland Harbor","quantity":1,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Port of Karfell","quantity":1,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Rain-Slicked Copse","quantity":1,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Restless Reef","quantity":1,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Sodden Verdure","quantity":1,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Sunken Hollow","quantity":1,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Temple of the False God","quantity":1,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Vernal Fen","quantity":1,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Forest","quantity":7,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Island","quantity":8,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
+{"pc":"P.004","card":"Swamp","quantity":8,"role":"land","reason":"Land targets excluded. Port reanimation consumes itself. Reef requires activation and combat."}
