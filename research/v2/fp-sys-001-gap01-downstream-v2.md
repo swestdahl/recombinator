@@ -1,0 +1,19 @@
+# GAP-01 second pass — downstream containment
+Pinned Fingerprint c9c0850d0f70f922530a55ed3c4834e84b375fbc. Static source audit; no runtime tests.
+Sources: catalogue.py a56369e5d5342ebbfc118f17ee970161bcbe6803 lines 39–113; semantic_ir.py 6917f56525caab9f6950a8bb0bf7f5449f84c4b1 lines 248–318,747–790,1187–1219,1650–1795; spell_description.py c4d49ee3afd892cb85862eb41c499131f7251b7f symbols _parse_modal,_selection,describe_card.
+## Cross-layer disposition
+01 tap payer: legacy summarise drops object kind/controller/quantity from costs; _ev retains incorrect SELF from cost-origin event. IR ordinary producer admission excludes costs, unsupported event retains raw parsed costs. No general typed tap execution established. Fix extraction plus projection, preserve abstention.
+02 mana: legacy cost projection drops quantity, _ev does not carry typed spending predicate; resource_outputs maps ADD_MANA to coarse MANA. IR unsupported-event evidence retains raw costs; no general typed mana execution established. Distinguish coarse candidate compatibility from legal payment.
+03 antecedents: _ev drops resolved referent structure and confidence, retaining object_kind; IR unsupported-event preserves object. Supported admission needs case-by-case tests; no confirmed executable false positive.
+04 residual: legacy preserves status and residual, IR base preserves parser status/residual, unsupported adapter overrides uncertainty. Do not use parsed status as proof; inspect exact admission gates. No universal containment claim.
+05 modal: spell_description has _parse_modal, _selection and describe_card ordinary modal path, unsupported modal fallback. Reuse SEM-001A; check cross-interface linkage rather than build second modal parser.
+06 face: raw IR adapter independently calls _face_type_line and passes face-specific type to listener; producer_faces and spell_contexts independently derived. Legacy parent-type misclassification remains; do not assume all IR paths corrected.
+07 additional cost duplication: legacy summarise appends every event without dedup; cost/effect duplicates may propagate into legacy facts. IR raw adapter marks unhandled events unsupported; exact sacrifice admission handles narrow activation form and does not establish generic additional casting cost support. Runtime verify event multiplicity and evaluator impact.
+08 equip: legacy retains truncated cost text and full clause, no typed amount. IR unsupported evidence preserves full clause; no general equip execution established.
+09 precedence: downstream projection cannot recover discarded overlapping matches from structured fields alone; full source retained. No demonstrated behavioral defect yet.
+## Decision
+First implementation candidate: evidence-preserving cost payer/payment extraction and projection, gated by runtime reproduction and compatibility tests. Do not globally promote legacy records to executable IR. Existing legacy_record_to_ir explicitly sets unknown typed roles/source spans and unsupported semantic version; preserve this contract. Existing _sacrifice_instructions admits exact cost separately from unsupported draw payoff, a useful pattern.
+## New adjacent gap
+catalogue.resource_outputs maps every CREATE_TOKEN to CREATURE, including artifact token candidates; maps RECUR/PUT_ONTO_BATTLEFIELD to GRAVEYARD_CARD. These coarse legacy categories require targeted controls before interpreting resource compatibility as actual resource availability. Track under GAP-02 rather than claim parser defect.
+## Acceptance
+Run synthetic controls from v1 through parse_clause2/parse_card2, summarise, raw IR, legacy adapter, postings and pair evaluation. Record each layer independently, compare positive and negative controls, preserve full text and source evidence. No corpus prevalence, production tests, or executable false positives established by this static pass. No production modifications.
