@@ -1,0 +1,8 @@
+scenario,B2,B3,B4,B5,Hold
+list_screen,155,18,0,2,3
+initial,135,35,3,2,3
+historical_factory,135,32,6,2,3
+historical_league,136,32,6,2,2
+revised_factory,134,33,6,2,3
+revised_league,135,33,6,2,2
+historical_all_eleven,135,24,14,2,3
