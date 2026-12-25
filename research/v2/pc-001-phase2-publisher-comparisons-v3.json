@@ -1,0 +1,411 @@
+{
+  "schema": "pc-001-publisher-comparisons/3",
+  "original_comparisons": [
+    {
+      "deck_id": "PC-001.004",
+      "name": "Power Hungry",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/news/making-magic/all-five-commander-decklists-2013-10-18",
+          "sha256": "477179695683d1674e902164c4b8345ffc7df0d5fbe864dc0c8e2d34f87c8727",
+          "edition": "original",
+          "method": "Publisher overview widget",
+          "role_basis": "Unnamed Commander placeholder omitted from the count of named cards",
+          "named_quantity": 98,
+          "delta": [
+            {
+              "name": "prossh, skyraider of kher",
+              "fixture": 1,
+              "publisher": 0
+            },
+            {
+              "name": "savage lands",
+              "fixture": 1,
+              "publisher": 0
+            }
+          ]
+        }
+      ],
+      "status": "original_publisher_evidence_gap",
+      "original_publisher_lead": "https://magic.wizards.com/en/content/power-hungry-commander-2013-card-set-archive",
+      "evidence_gap": "Publisher overview has 98 named cards and one unnamed commander slot. Fixture and MTGJSON supply Prossh and Savage Lands. No original primary list corroborating those two entries was recovered.",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/PowerHungry_C13.json",
+      "secondary_sha256": "1b38fbaa038bda96b47920293348f6b6423c03f8a74b74e11c9f994ab2c9d4ce"
+    },
+    {
+      "deck_id": "PC-001.089",
+      "name": "Dungeons of Death",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/articles/archive/news/adventures-forgotten-realms-commander-decklists-2021-07-09",
+          "sha256": "e7620c8fbfd6edbb2cfcc0ed0354f1937717c474fa044272e4498a5626a4dcce",
+          "edition": "original",
+          "method": "Publisher overview widget",
+          "role_basis": "Named COMMANDER header",
+          "named_quantity": 100,
+          "delta": []
+        }
+      ],
+      "status": "direct_publisher_match"
+    },
+    {
+      "deck_id": "PC-001.103",
+      "name": "Symbiotic Swarm",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/news/announcements/symbiotic-swarm-2020-04-06",
+          "sha256": "6dd02823d851937b18eae254c68c740e788467c4809761243d6f417568ec5161",
+          "edition": "original",
+          "method": "Publisher overview widget",
+          "role_basis": "Named COMMANDER header and Symbiotic Swarm article title; embedded widget title reads Enhanced Evolution",
+          "named_quantity": 100,
+          "delta": []
+        }
+      ],
+      "status": "direct_publisher_match"
+    },
+    {
+      "deck_id": "PC-001.105",
+      "name": "Arcane Maelstrom",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/articles/archive/news/arcane-maelstrom-2020-04-06",
+          "sha256": "9da1ee795f42adaf85ee79f6d0da955fbc6de01136f7b4467612a1ad735776be",
+          "edition": "original",
+          "method": "Publisher overview widget",
+          "role_basis": "Named COMMANDER header",
+          "named_quantity": 100,
+          "delta": []
+        }
+      ],
+      "status": "direct_publisher_match"
+    },
+    {
+      "deck_id": "PC-001.110",
+      "name": "Exquisite Invention",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/articles/archive/feature/commander-2018-edition-decklists-and-tokens-2018-07-27",
+          "sha256": "aa20b4fbdbde74b7f848809a12c0bd7e81c7fb2acab450257469038ee1517b40",
+          "edition": "original",
+          "method": "Publisher overview widget",
+          "role_basis": "Named COMMANDER header",
+          "named_quantity": 100,
+          "delta": []
+        }
+      ],
+      "status": "direct_publisher_match"
+    },
+    {
+      "deck_id": "PC-001.121",
+      "name": "Stalwart Unity",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/news/announcements/commander-2016-edition-decklists-2016-10-28",
+          "sha256": "f6b991b24a6c3cf3bb4eb20802fd7d82369f9f96a08e6477babf19f76301adb0",
+          "edition": "original",
+          "method": "Publisher legacy card rows",
+          "role_basis": "Explicit Commander field",
+          "named_quantity": 100,
+          "delta": []
+        }
+      ],
+      "status": "direct_publisher_match"
+    },
+    {
+      "deck_id": "PC-001.127",
+      "name": "Built from Scratch",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/news/announcements/commander-anthology-vol-ii-legends-and-decklists-2018-05-08",
+          "sha256": "7d94cc64ffdfca7ea79beab25cf4c1fdebd1969be21ec3b7590085ede22d277c",
+          "edition": "anthology_reprint",
+          "method": "Publisher overview widget",
+          "role_basis": "Named COMMANDER header",
+          "named_quantity": 100,
+          "delta": []
+        }
+      ],
+      "status": "original_publisher_evidence_gap",
+      "original_publisher_lead": "https://magic.wizards.com/en/products/card-set-archive/commander-2014/built-from-scratch",
+      "evidence_gap": "Wizards’ 2018 Commander Anthology Volume II list matches all 100 names and counts. The original 2014 deck page returned no usable listing. Reprint evidence is kept separate.",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/BuiltFromScratch_C14.json",
+      "secondary_sha256": "d6f39564c2192e1be4570c8d1c92f6398f0141a44a8d0fe2e6876af407bde51b"
+    },
+    {
+      "deck_id": "PC-001.128",
+      "name": "Forged in Stone",
+      "publisher_observations": [],
+      "status": "original_publisher_evidence_gap",
+      "original_publisher_lead": "https://magic.wizards.com/en/products/card-set-archive/commander-2014/forged-in-stone",
+      "evidence_gap": "Wizards’ 2014 release notes confirm the deck and 100-card product. The original deck archive URL returned no usable card-level list. Pinned MTGJSON matches the 100-card fixture.",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/ForgedInStone_C14.json",
+      "secondary_sha256": "3e5fc514ec892d6e8c7c680b6b0ab00a21616d15aeaefba711f7f477ae05773c"
+    },
+    {
+      "deck_id": "PC-001.129",
+      "name": "Guided by Nature",
+      "publisher_observations": [],
+      "status": "original_publisher_evidence_gap",
+      "original_publisher_lead": "https://magic.wizards.com/en/products/card-set-archive/commander-2014/guided-by-nature",
+      "evidence_gap": "Wizards’ 2014 release notes confirm the deck and 100-card product. The original deck archive URL returned no usable card-level list. Pinned MTGJSON matches the 100-card fixture.",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/GuidedByNature_C14.json",
+      "secondary_sha256": "f5d355ce1345173e285f9d86957edf6053b21d078f9bb61feaf67d5214e7addc"
+    },
+    {
+      "deck_id": "PC-001.130",
+      "name": "Peer Through Time",
+      "publisher_observations": [],
+      "status": "original_publisher_evidence_gap",
+      "original_publisher_lead": "https://magic.wizards.com/en/products/card-set-archive/commander-2014/peer-through-time",
+      "evidence_gap": "Wizards’ 2014 release notes confirm the deck and 100-card product. The original deck archive URL returned no usable card-level list. Pinned MTGJSON matches the 100-card fixture.",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/PeerThroughTime_C14.json",
+      "secondary_sha256": "501cdf6a51825809eb6f8d54629a0b5a43584b4146f77e7b34920b233afbbcf0"
+    },
+    {
+      "deck_id": "PC-001.131",
+      "name": "Sworn to Darkness",
+      "publisher_observations": [],
+      "status": "original_publisher_evidence_gap",
+      "original_publisher_lead": "https://magic.wizards.com/en/products/card-set-archive/commander-2014/sworn-to-darkness",
+      "evidence_gap": "Wizards’ 2014 release notes confirm the deck and 100-card product. The original deck archive URL returned no usable card-level list. Pinned MTGJSON matches the 100-card fixture.",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/SwornToDarkness_C14.json",
+      "secondary_sha256": "1d7f26b573060ccf7a1af0ee4ea9f04e66947170d99867a2ed0ce656d4544c2a"
+    },
+    {
+      "deck_id": "PC-001.132",
+      "name": "Evasive Maneuvers",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/news/making-magic/all-five-commander-decklists-2013-10-18",
+          "sha256": "477179695683d1674e902164c4b8345ffc7df0d5fbe864dc0c8e2d34f87c8727",
+          "edition": "original",
+          "method": "Publisher overview widget",
+          "role_basis": "Unnamed Commander placeholder omitted from the count of named cards",
+          "named_quantity": 99,
+          "delta": [
+            {
+              "name": "derevi, empyrial tactician",
+              "fixture": 1,
+              "publisher": 0
+            }
+          ]
+        }
+      ],
+      "status": "original_publisher_evidence_gap",
+      "original_publisher_lead": "https://magic.wizards.com/en/content/evasive-maneuvers-commander-2013-card-set-archive",
+      "evidence_gap": "99 named library cards match plus an unnamed publisher commander slot. A primary source naming Derevi in this specific original deck slot was not recovered.",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/EvasiveManeuvers_C13.json",
+      "secondary_sha256": "0950b2b0a2ac9d0df2712ebcc0d151396687950360889ac903476923b130dbd6"
+    },
+    {
+      "deck_id": "PC-001.133",
+      "name": "Eternal Bargain",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/news/making-magic/all-five-commander-decklists-2013-10-18",
+          "sha256": "477179695683d1674e902164c4b8345ffc7df0d5fbe864dc0c8e2d34f87c8727",
+          "edition": "original",
+          "method": "Publisher overview widget",
+          "role_basis": "Oloro named in the product-specific publisher page description",
+          "named_quantity": 100,
+          "delta": []
+        }
+      ],
+      "status": "direct_publisher_match"
+    },
+    {
+      "deck_id": "PC-001.134",
+      "name": "Mind Seize",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/news/making-magic/all-five-commander-decklists-2013-10-18",
+          "sha256": "477179695683d1674e902164c4b8345ffc7df0d5fbe864dc0c8e2d34f87c8727",
+          "edition": "original",
+          "method": "Publisher overview widget",
+          "role_basis": "Unnamed Commander placeholder omitted from the count of named cards",
+          "named_quantity": 99,
+          "delta": [
+            {
+              "name": "jeleva, nephalia's scourge",
+              "fixture": 1,
+              "publisher": 0
+            }
+          ]
+        }
+      ],
+      "status": "original_publisher_evidence_gap",
+      "original_publisher_lead": "https://magic.wizards.com/en/content/mind-seize-commander-2013-card-set-archive",
+      "evidence_gap": "99 named library cards match plus an unnamed publisher commander slot. A primary source naming Jeleva in this specific original deck slot was not recovered.",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/MindSeize_C13.json",
+      "secondary_sha256": "522cdc51fb7fc89581c0782914432725150e5a29214686c3b05c547db370e197"
+    },
+    {
+      "deck_id": "PC-001.135",
+      "name": "Nature of the Beast",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/news/making-magic/all-five-commander-decklists-2013-10-18",
+          "sha256": "477179695683d1674e902164c4b8345ffc7df0d5fbe864dc0c8e2d34f87c8727",
+          "edition": "original",
+          "method": "Publisher overview widget",
+          "role_basis": "Unnamed Commander placeholder omitted from the count of named cards",
+          "named_quantity": 99,
+          "delta": [
+            {
+              "name": "marath, will of the wild",
+              "fixture": 1,
+              "publisher": 0
+            }
+          ]
+        }
+      ],
+      "status": "original_publisher_evidence_gap",
+      "original_publisher_lead": "https://magic.wizards.com/en/content/nature-beast-commander-2013-card-set-archive",
+      "evidence_gap": "99 named library cards match plus an unnamed publisher commander slot. A primary source naming Marath in this specific original deck slot was not recovered.",
+      "secondary_source": "https://mtgjson.com/api/v5/decks/NatureOfTheBeast_C13.json",
+      "secondary_sha256": "ed3503a11a9e0ac8a946daca49cdfc7e57bb7abcd639c50ebe13ed2b3190ea5f"
+    },
+    {
+      "deck_id": "PC-001.136",
+      "name": "Heavenly Inferno",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/articles/archive/arcana/magic-gathering-commander-decklists-2011-06-14",
+          "sha256": "11edb08c205419cd3155abe93cfadc01144d469812a5d66adb69af8d3c3b269d",
+          "edition": "original",
+          "method": "Publisher overview widget",
+          "role_basis": "Commander named in the adjoining publisher introduction",
+          "named_quantity": 100,
+          "delta": []
+        }
+      ],
+      "status": "direct_publisher_match"
+    },
+    {
+      "deck_id": "PC-001.137",
+      "name": "Mirror Mastery",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/articles/archive/arcana/magic-gathering-commander-decklists-2011-06-14",
+          "sha256": "11edb08c205419cd3155abe93cfadc01144d469812a5d66adb69af8d3c3b269d",
+          "edition": "original",
+          "method": "Publisher overview widget",
+          "role_basis": "Commander named in the adjoining publisher introduction",
+          "named_quantity": 100,
+          "delta": []
+        }
+      ],
+      "status": "direct_publisher_match"
+    },
+    {
+      "deck_id": "PC-001.138",
+      "name": "Counterpunch",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/articles/archive/arcana/magic-gathering-commander-decklists-2011-06-14",
+          "sha256": "11edb08c205419cd3155abe93cfadc01144d469812a5d66adb69af8d3c3b269d",
+          "edition": "original",
+          "method": "Publisher overview widget",
+          "role_basis": "Commander named in the adjoining publisher introduction",
+          "named_quantity": 100,
+          "delta": []
+        }
+      ],
+      "status": "direct_publisher_match"
+    },
+    {
+      "deck_id": "PC-001.139",
+      "name": "Political Puppets",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/articles/archive/arcana/magic-gathering-commander-decklists-2011-06-14",
+          "sha256": "11edb08c205419cd3155abe93cfadc01144d469812a5d66adb69af8d3c3b269d",
+          "edition": "original",
+          "method": "Publisher overview widget",
+          "role_basis": "Commander named in the adjoining publisher introduction",
+          "named_quantity": 100,
+          "delta": []
+        }
+      ],
+      "status": "direct_publisher_match"
+    },
+    {
+      "deck_id": "PC-001.140",
+      "name": "Devour for Power",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/articles/archive/arcana/magic-gathering-commander-decklists-2011-06-14",
+          "sha256": "11edb08c205419cd3155abe93cfadc01144d469812a5d66adb69af8d3c3b269d",
+          "edition": "original",
+          "method": "Publisher overview widget",
+          "role_basis": "Commander named in the adjoining publisher introduction",
+          "named_quantity": 100,
+          "delta": [
+            {
+              "name": "nezumi graverobber",
+              "fixture": 0,
+              "publisher": 1
+            },
+            {
+              "name": "nezumi graverobber // nighteyes the desecrator",
+              "fixture": 1,
+              "publisher": 0
+            }
+          ]
+        },
+        {
+          "url": "https://magic.wizards.com/en/news/announcements/commander-anthology-vol-ii-legends-and-decklists-2018-05-08",
+          "sha256": "7d94cc64ffdfca7ea79beab25cf4c1fdebd1969be21ec3b7590085ede22d277c",
+          "edition": "anthology_reprint",
+          "method": "Publisher overview widget",
+          "role_basis": "Named COMMANDER header",
+          "named_quantity": 100,
+          "delta": [
+            {
+              "name": "nezumi graverobber",
+              "fixture": 0,
+              "publisher": 1
+            },
+            {
+              "name": "nezumi graverobber // nighteyes the desecrator",
+              "fixture": 1,
+              "publisher": 0
+            }
+          ]
+        }
+      ],
+      "status": "direct_publisher_match_explicit_face_label",
+      "note": "Nezumi Graverobber is the front of the same flip card whose full fixture name includes Nighteyes the Desecrator. One physical card is counted."
+    },
+    {
+      "deck_id": "PC-001.167",
+      "name": "Buckle Up",
+      "publisher_observations": [
+        {
+          "url": "https://magic.wizards.com/en/articles/archive/feature/kamigawa-neon-dynasty-commander-decklists-2022-02-07",
+          "sha256": "8f26129f07753ba9123f6841312cdd69d1793ae0d24140183c526e40238e5b5f",
+          "edition": "original",
+          "method": "Publisher legacy card rows",
+          "role_basis": "Kotori-led widget under Buckle Up",
+          "named_quantity": 100,
+          "delta": []
+        }
+      ],
+      "status": "direct_publisher_match"
+    }
+  ],
+  "angels": {
+    "deck_id": "PC-001.161",
+    "status": "publisher_single_designation_unattested",
+    "product": {
+      "url": "https://secretlair.wizards.com/us/en/product/865725/angels-they-re-just-like-us-but-cooler-and-with-wings",
+      "sha256": "0ddf93e29f30244ae5d9fbb2da96c7b78431f82f289682a5248acbf194865578"
+    },
+    "wizards_announcement": "https://magic.wizards.com/en/news/announcements/secret-lairs-next-commander-deck-takes-flight",
+    "publisher_contents": "Both foil meld components are included in the 100 and two display cards are separate. Gisela appears first in the store contents. Neither page explicitly identifies a single designated commander.",
+    "fingerprint_and_mtgjson_label": "Gisela, the Broken Blade",
+    "precon_catalog_label": "Bruna, the Fading Light",
+    "membership": "Both playable cards appear once, independently. Do not infer a paired commander configuration from the two display cards."
+  }
+}

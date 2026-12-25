@@ -1,0 +1,65 @@
+{
+ "AAA Combos.pdf": {
+  "bytes": 4639113,
+  "sha256": "a7784f922db1b1c2c596e988d3ff6cafc466ed129a70bc6b2dc18b4d7c941411"
+ },
+ "AllIdentifiers.gz": {
+  "bytes": 237632897,
+  "sha256": "a9a44c328686ffc95b44b0d19bfde661dfa5b8d6768c902e62c5c1739b624a35",
+  "url": "https://mtgjson.com/api/v5/AllIdentifiers.json.gz"
+ },
+ "AllPricesToday.gz": {
+  "bytes": 5656849,
+  "sha256": "411345987042d7cf428c720bedeb09c1099dcb5d0412d721d44e30c59573b8d1",
+  "url": "https://mtgjson.com/api/v5/AllPricesToday.json.gz"
+ },
+ "AllPrintings.gz": {
+  "bytes": 185937088,
+  "sha256": "426474220488d067fabc5a03a4737b4cf0397e4afb47f7ddcdb4940f2ddb4b9f",
+  "url": "https://mtgjson.com/api/v5/AllPrintings.json.gz"
+ },
+ "AtomicCards.gz": {
+  "bytes": 52817410,
+  "sha256": "65edd8208bd9006eac12f231a53d5307237df2aeabfe525dcee1b018a420f749",
+  "url": "https://mtgjson.com/api/v5/AtomicCards.json.gz"
+ },
+ "GP-001D-oracle-audit.json": {
+  "bytes": 98603,
+  "sha256": "20e525f54766e2810bb9d0faf71147ebb1400b2550117040bb791c5277d7242f"
+ },
+ "banned": {
+  "bytes": 223720,
+  "reference": "https://magic.wizards.com/en/banned-restricted-list",
+  "sha256": "05bd9f423ce18eb7e6e67dd635793151b719fc89429177945eb2ee5833e788d9"
+ },
+ "bracket": {
+  "bytes": 285685,
+  "reference": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+  "sha256": "1de2d6d91316c8f2a82993d7f485684f2b49691adaed3323764a02606fa2f238"
+ },
+ "deck-cohort-reconciliation-2026-12-14.json": {
+  "bytes": 3694,
+  "sha256": "4718f4902de94a99a9f42cc8227024b3e938aa65080133d2045207a4acdd39bf"
+ },
+ "deck-cohort-v0.1.json": {
+  "bytes": 11037,
+  "sha256": "9477a47151293330189851f283452abc1ef10bc35a2b6dac985037e31153dc9b"
+ },
+ "oracle.gz": {
+  "bytes": 25590784,
+  "sha256": "181fcaf0969f9d4c8035e4c0b02a5715e567b0f37484d0d9d587c76833a1420f",
+  "url": "https://data.scryfall.io/oracle-cards/oracle-cards-20261214220203.jsonl.gz"
+ },
+ "payoff-integrated-2026-12-14.json": {
+  "bytes": 137032,
+  "sha256": "947b490f25a511acc5fcaf54ef314f1948bb9d30ae05d2ff85d15a9ee733d841"
+ },
+ "payoff-ledger-2026-12-13.json": {
+  "bytes": 2341,
+  "sha256": "9d680158bbe74e75e3758ae0ab20f2292a76fca055a5122a1e98d8050bcaa89e"
+ },
+ "price-001-benchmark-manifest.json": {
+  "bytes": 30781,
+  "sha256": "90aeb0495c255e0d4fcb7cdf44ddcaf68928a821ae74c169e0d6b6b3a7b51dbd"
+ }
+}

@@ -1,0 +1,12 @@
+id,deck,first,second,finding,table_if_planned,condition,output,stock_examples,pc_source
+PC-001.003,Blight Curse,"Hapatra, Vizier of Poisons",Blowfly Infestation,assisted,B3,Extra surviving target at trigger placement. See one-body route.,Repeat deaths and counter placements. Mandatory draws can cap the line.,"Ignoble Hierarch | Auntie Ool, Cursewretch",pc-001-batch-002.md
+PC-001.004,Power Hungry,Primal Vigor,Tooth and Claw,assisted,B3,Two expendable bodies. Prossh supplies both.,Repeat sacrifices with zero net bodies. Damage needs a payoff.,"Prossh, Skyraider of Kher | Goblin Sharpshooter",pc-001-batch-002.md
+PC-001.009,Creative Energy,"Satya, Aetherflux Genius",Lightning Runner,pair,B4,Pair banks its own energy over normal combats.,Repeat extra combats with growing Runner count.,,pc-001-batch-004.md
+PC-001.010,Living Energy,Aetherwind Basker,Lightning Runner,assisted,B3,Four more bodies for steady state with no outside energy.,Repeat extra combats at six creatures.,,pc-001-batch-004.md
+PC-001.013,Jeskai Striker,Expansion,Narset's Reversal,assisted,B3,Initial legal instant or sorcery of mana value at most four.,Repeat copies. Artist makes Treasure if present.,Prismari Command | Storm-Kiln Artist,pc-001-batch-005.md
+PC-001.014,Multiverse Reforged,"Dack Fayden, Helping Hand","Venser, Fervent Forger",pair,B4,Venser must be a Dack hit. Topdeck setup improves reliability.,Renew entry triggers and copy available opposing permanents.,Brainstorm,pc-001-batch-005.md
+PC-001.015,Goblin Storm,Storm-Kiln Artist,Haze of Rage,pair,B4,Artist already present. Ten mana suffices from zero prior spells.,"Repeat casts and copies, pump and surplus Treasure.",,pc-001-batch-006.md
+PC-001.060,Blame Game,Boros Reckoner,Redemption Arc,assisted,B3,Damage to Reckoner. Neither piece supplies the first hit.,Repeat damage events. Exit hit retains original size.,,pc-001-batch-019.md
+PC-001.115,Vampiric Bloodlust,Blood Tribute,Sanguine Bond,assisted,B3,Untapped Vampire required for kicker.,Eliminate one opponent at ordinary life totals. No recurrence.,Vampire Nighthawk,pc-001-batch-033.md
+PC-001.117,Breed Lethality,Enduring Scalelord,Spitting Image,assisted,B3,A counter placement after the copy exists.,Arbitrary growth. Combat conversion separate.,"Ghave, Guru of Spores",pc-001-batch-034.md
+PC-001.141,Call for Backup,Enduring Scalelord,Flameshadow Conjuring,assisted,B3,A counter placement before the temporary copy expires.,Arbitrary growth. Shalai and Hallar adds damage.,Gavony Township | Shalai and Hallar,pc-001-batch-039.md

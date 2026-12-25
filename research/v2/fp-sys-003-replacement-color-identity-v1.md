@@ -1,0 +1,11 @@
+# Replacement Theory — Color identity and architecture constraints v1
+
+User-directed extension to deficit discovery 33e684578c939d3ffacff952d6e412caeda56fc8. Independent research; no production branch writes.
+
+Separate rules-level capability compatibility, fixed-commander color identity legality, assembly access, deployment feasibility and architecture migration. Color identity is not card color, nor does legal identity guarantee sufficient colored mana. In fixed commander mode filter by identity subset before ranking; retain rejected candidates with reasons for research. In exploratory mode allow explicit commander migration as a separate branch, never silently expand identity. Evaluate commander role loss, command-zone access, land/ramp changes, tutor coverage, deployment costs, displaced slots and new dependencies. Include other Commander construction restrictions separately.
+
+Illustrative manually specified identity screening for the previous five compensation candidates in WU: Heartstone {} and Training Grounds {U} pass; Biomancer's Familiar {G,U}, Pitiless Plunderer {B}, Pawn of Ulamog {B} fail. These identities are known-card descriptors, not fresh archive verification. Heartstone is artifact MV3 (Pathmaker to hand); Training Grounds enchantment MV1 (not Pathmaker eligible). Both require deployment. Black candidates may be valid in a different commander shell but cannot be treated as drop-in replacements.
+
+Proposed output: operational compatibility, required identity, missing colors, fixed-shell legality, acquisition route, deployment resource demand, commander-role preservation, migration dependencies, evidence/unknowns. Prefer Pareto comparison over invented aggregate scores. A new color can open compensation families while introducing structural costs. Do not assume all decks of a color identity have equivalent mana access.
+
+Controls: colorless card with colored activated symbol; hybrid identity; off-color back face; reminder text exclusion; legal identity but inadequate colored sources; commander migration removes essential command-zone engine; same identity but tutor incompatibility; alternative compensation with no color expansion. Verify exact archived identity and rules before production acceptance.

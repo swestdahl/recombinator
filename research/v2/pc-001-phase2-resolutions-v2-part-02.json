@@ -1,0 +1,977 @@
+[
+  {
+    "deck_id": "PC-001.059",
+    "name": "Deep Clue Sea",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/DeepClueSea_MKC.json",
+    "mtgjson_sha256": "b9e3c00d647ad794c2d7f5fbff42cbfba2a1d95108484fba57143bf7580bc675",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.060",
+    "name": "Blame Game",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/BlameGame_MKC.json",
+    "mtgjson_sha256": "20a3c6a687d9a757bb021ce32620ed310e77cd4397f7de965e8fe6b233cfdd97",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.062",
+    "name": "Blood Rites",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/BloodRites_LCC.json",
+    "mtgjson_sha256": "1be865273b92c30acaf34cdf601938e6071eb5f278a50e207404409580b9de0a",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.064",
+    "name": "Explorers of the Deep",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/ExplorersOfTheDeep_LCC.json",
+    "mtgjson_sha256": "5c1e72566e0830d9a802168266e1487c8c163e7f3048cfde87d0ed5f845a7182",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.065",
+    "name": "Witherbloom Pestilence",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/WitherbloomPestilence_SOC.json",
+    "mtgjson_sha256": "141391ff33f1220a2445b5f6d2e3245b1bd035021430be88cbae789e39ed33e6",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.066",
+    "name": "Virtue and Valor",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/VirtueAndValor_WOC.json",
+    "mtgjson_sha256": "6f9621abc411880b65dc00a17c23c11e480435751d0ebd94555185183a446e3d",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.068",
+    "name": "Quandrix Unlimited",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/QuandrixUnlimited_SOC.json",
+    "mtgjson_sha256": "d1ca4f1aec444e39157b32cb5ac4bc3f95ae2c4a6cae4aace85c1947d69b76e8",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.070",
+    "name": "Dance of the Elements",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/DanceOfTheElements_ECC.json",
+    "mtgjson_sha256": "4b163542a65fdc803d7c90c865dd3362ac78788cbc33ea2b44f6e30ea059e441",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.071",
+    "name": "Turtle Power!",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/TurtlePower_TMC.json",
+    "mtgjson_sha256": "528f41cd2c05fde8bf8d5f5a96fbbcc0c039660cfd32728edcde8ebd668a95f3",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.072",
+    "name": "Lorehold Spirit",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/LoreholdSpirit_SOC.json",
+    "mtgjson_sha256": "6b0c5f6045a511e7b8fd19b0603c928961eb4afc199cf05d1a15d50abc9531f0",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.073",
+    "name": "Prismari Artistry",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/PrismariArtistry_SOC.json",
+    "mtgjson_sha256": "8b2c9ffa23d7609ac9ac9b94dc4abc9b042b52c761c19c511b99e8eb0d11153e",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.074",
+    "name": "Silverquill Influence",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/SilverquillInfluence_SOC.json",
+    "mtgjson_sha256": "c1ba11eaa1a0e071ee34fa77efb0c35f5d75f0edfe1d0f0a920d7a9209c43f09",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.088",
+    "name": "Aura of Courage",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/AuraOfCourage_AFC.json",
+    "mtgjson_sha256": "9cd8b9bc49fb52a6c9f651b8fb73e25218a0cb5e19854b9f803e758f71f8d412",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.089",
+    "name": "Dungeons of Death",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/DungeonsOfDeath_AFC.json",
+    "mtgjson_sha256": "13f9532c1bf27be10d1ae424343ddab9351259a365930f8a99f2a2ae2f6695c5",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/articles/archive/news/adventures-forgotten-realms-commander-decklists-2021-07-09"
+  },
+  {
+    "deck_id": "PC-001.098",
+    "name": "Land's Wrath",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/LandSWrath_ZNC.json",
+    "mtgjson_sha256": "1dae83f98623251c76fca8fcf3d042e99f55d4618ec5be5707f6628a3e45a34a",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.102",
+    "name": "Enhanced Evolution",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/EnhancedEvolution_C20.json",
+    "mtgjson_sha256": "fbb72cb7543a4957c521613c3d172063ce7891db636383bd49620d90fc741b04",
+    "status": "primary_name_quantity_match",
+    "primary": [
+      {
+        "url": "https://magic.wizards.com/en/articles/archive/news/enhanced-evolution-2020-04-06",
+        "html_sha256": "7bfae86ef3b8eb016f41433c806d928ccd2e15744580f0de1aa049bd56985dd0",
+        "deck_title": "Enhanced Evolution",
+        "name_quantity_delta": []
+      },
+      {
+        "url": "https://magic.wizards.com/en/articles/archive/news/symbiotic-swarm-2020-04-06",
+        "html_sha256": "6dd02823d851937b18eae254c68c740e788467c4809761243d6f417568ec5161",
+        "deck_title": "Enhanced Evolution",
+        "name_quantity_delta": [
+          {
+            "name": "Abzan Ascendancy",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Abzan Charm",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Acidic Slime",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Aerial Responder",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Ajani Unyielding",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Akroma, Angel of Wrath",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Angel of Finality",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Animist's Awakening",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Archipelagore",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Archon of Valor's Reach",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Auspicious Starrix",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Avenging Huntbonder",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Beast Whisperer",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Beast Within",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Blood Curdle",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Blossoming Sands",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Boneyard Lurker",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Boneyard Mycodrax",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Cairn Wanderer",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Canopy Vista",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Capricopian",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Cartographer's Hawk",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Cataclysmic Gearhulk",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Cavern Whisperer",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Caves of Koilos",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Cazur, Ruthless Stalker",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Chittering Harvester",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Cold-Eyed Selkie",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Commander's Sphere",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Cultivate",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Daring Fiendbonder",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Darkwater Catacombs",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Deadbridge Chant",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Deadly Rollick",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Deadly Tempest",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Deathsprout",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Despark",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Dimir Aqueduct",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Dismal Backwater",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Dreamtail Heron",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Dredge the Mire",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Duneblast",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Endless Sands",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Ever After",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Evolving Wilds",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Fertilid",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Find // Finality",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Forest",
+            "fixture": 11,
+            "publisher": 4
+          },
+          {
+            "name": "Gavony Township",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Gaze of Granite",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Genesis Hydra",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Glowstone Recluse",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Grim Backwoods",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Grisly Salvage",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Harmonize",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Heroes' Bane",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Hornet Queen",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Hungering Hydra",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Illusory Ambusher",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Insatiable Hemophage",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Island",
+            "fixture": 2,
+            "publisher": 0
+          },
+          {
+            "name": "Kalemne's Captain",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Karametra, God of Harvests",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Kathril, Aspect Warper",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Kodama's Reach",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Krosan Grip",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Krosan Verge",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Lifecrafter's Bestiary",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Llanowar Wastes",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Majestic Myriarch",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Manascape Refractor",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Martial Impetus",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Masked Admirers",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Memorial to Folly",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Migration Path",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Migratory Greathorn",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Mimic Vat",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Mind Spring",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Mindleecher",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Mortuary Mire",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Mulldrifter",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Nesting Grounds",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Netherborn Altar",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Nikara, Lair Scavenger",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Nissa, Steward of Elements",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Nyx Weaver",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Obscuring Haze",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Odric, Lunarch Marshal",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Opulent Palace",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Orzhov Basilica",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Otrimi, the Ever-Playful",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Plains",
+            "fixture": 0,
+            "publisher": 7
+          },
+          {
+            "name": "Pouncing Shoreshark",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Predator Ooze",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Profane Command",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Propaganda",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Psychic Impetus",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Putrefy",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Reclamation Sage",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Reveillark",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Rogue's Passage",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Sakura-Tribe Elder",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Sandsteppe Citadel",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Satyr Wayfinder",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Sawtusk Demolisher",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Scoured Barrens",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Selective Adaptation",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Selesnya Sanctuary",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Shriekmaw",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Silent Arbiter",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Simic Growth Chamber",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Skullwinder",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Slippery Bogbonder",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Soaring Seacliff",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Solemn Recruit",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Soul of Innistrad",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Soulflayer",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Souvenir Snatcher",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Splinterfright",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Sunblast Angel",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Sungrass Prairie",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Sunken Hollow",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Swamp",
+            "fixture": 5,
+            "publisher": 7
+          },
+          {
+            "name": "Swiftfoot Boots",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Tayam, Luminous Enigma",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Temple of the False God",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Thornwood Falls",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Tidal Barracuda",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Titanoth Rex",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Together Forever",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Trumpeting Gnarr",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Trygon Predator",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Ukkima, Stalking Shadow",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Unbreakable Bond",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Unburial Rites",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Vampire Nighthawk",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Vastwood Hydra",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Villainous Wealth",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Vitality Hunter",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Void Beckoner",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Vorapede",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Wydwen, the Biting Gale",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Yannik, Scavenging Sentinel",
+            "fixture": 0,
+            "publisher": 1
+          },
+          {
+            "name": "Yavimaya Dryad",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Zaxara, the Exemplary",
+            "fixture": 1,
+            "publisher": 0
+          },
+          {
+            "name": "Zetalpa, Primal Dawn",
+            "fixture": 0,
+            "publisher": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "deck_id": "PC-001.103",
+    "name": "Symbiotic Swarm",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/SymbioticSwarm_C20.json",
+    "mtgjson_sha256": "93e37b20afb758c12ebb162a837bc5ac682c22bc1020cb23279d71c1c6e0a377",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/articles/archive/news/symbiotic-swarm-2020-04-06"
+  },
+  {
+    "deck_id": "PC-001.104",
+    "name": "Timeless Wisdom",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/TimelessWisdom_C20.json",
+    "mtgjson_sha256": "43d4b91f20f81a681a0e56b1d7abdb71cf470e59d48414f65e8ed46929c30f14",
+    "status": "primary_name_quantity_match",
+    "primary": [
+      {
+        "url": "https://magic.wizards.com/en/articles/archive/news/timeless-wisdom-2020-04-06",
+        "html_sha256": "68eace4f6b75ab9760319d8539cb1de1ccd61a0983daf86825be08d468319030",
+        "deck_title": "Timeless Wisdom",
+        "name_quantity_delta": []
+      }
+    ]
+  },
+  {
+    "deck_id": "PC-001.105",
+    "name": "Arcane Maelstrom",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/ArcaneMaelstrom_C20.json",
+    "mtgjson_sha256": "32951fcfdf2e6703c27d16c00ecd94cedbc15871c49b26c96f14c09e896dbf41",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/articles/archive/news/arcane-maelstrom-2020-04-06"
+  },
+  {
+    "deck_id": "PC-001.110",
+    "name": "Exquisite Invention",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/ExquisiteInvention_C18.json",
+    "mtgjson_sha256": "ce9712441ccb0ad5a2eb45e4c5fb6c7dc13ba7160e37c4406d292ffe1b0432ad",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/articles/archive/feature/commander-2018-edition-decklists-and-tokens-2018-07-27"
+  },
+  {
+    "deck_id": "PC-001.111",
+    "name": "Nature's Vengeance",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/NatureSVengeance_C18.json",
+    "mtgjson_sha256": "47c2e72edb0f1939f524e6789b7963ce0a221ec46ccc8987d1c4319bb421d04d",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.121",
+    "name": "Stalwart Unity",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/StalwartUnity_C16.json",
+    "mtgjson_sha256": "2d79fe99578a3cbcc99afd920d1509daaf84c66d5c7b793efafd8944c11c58b6",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/content/commander-2016-cards"
+  },
+  {
+    "deck_id": "PC-001.123",
+    "name": "Seize Control",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/SeizeControl_C15.json",
+    "mtgjson_sha256": "9a4456682c228ce9895c1cbea97a8ff31ee46102820025039dc0d7a0d95d01e9",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.127",
+    "name": "Built from Scratch",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/BuiltFromScratch_C14.json",
+    "mtgjson_sha256": "d6f39564c2192e1be4570c8d1c92f6398f0141a44a8d0fe2e6876af407bde51b",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/products/card-set-archive/commander-2014/built-from-scratch"
+  }
+]

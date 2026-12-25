@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-25",
+  "initial_main": "2f1e66a8457feedb3740080f60f52b7acc520221",
+  "initial_files_bytes": [
+    133,
+    1422007
+  ],
+  "candidate": "bf6ae9b5e58e54a8e93654072e01f3a3224d4e50",
+  "sources": {
+    "br-001/december-stock": {
+      "head": "f41d64b1c637a27a83aa57001819dbdba5fa69ab",
+      "main_merge_base": "49d11d5eb3220d35e4e804282cc807e19bec02e8",
+      "integration_merge": "d2db578205e7c9aac5830f47947e31fd42deb60c",
+      "status": "accepted via cumulative branch"
+    },
+    "gp-001-engine-assembly": {
+      "head": "e03fac8211de803af426e30650a430866a1ad433",
+      "main_merge_base": "49d11d5eb3220d35e4e804282cc807e19bec02e8",
+      "integration_merge": "bf6ae9b5e58e54a8e93654072e01f3a3224d4e50",
+      "status": "accepted via cumulative branch"
+    },
+    "pc-001-phase2-reconciliation-v1": {
+      "head": "67085d506865e6065f8f89015759e47641de0bb6",
+      "main_merge_base": "49d11d5eb3220d35e4e804282cc807e19bec02e8",
+      "integration_merge": "60d21c5a2a1bade6d26dfa28e9f920ea18762705",
+      "status": "accepted via cumulative branch"
+    },
+    "research/br-001-revision-b": {
+      "head": "4367ba5bd2fb7767fd5b7c041ae43da7b1185c4f",
+      "main_merge_base": "49d11d5eb3220d35e4e804282cc807e19bec02e8",
+      "integration_merge": "179f3f5859402670b6b5ea6852c05739f52b897b",
+      "status": "accepted via cumulative branch"
+    },
+    "research/br-001c-hardening": {
+      "head": "41de64b11ce391126cd3ee2d891823b33611a27a",
+      "main_merge_base": "49d11d5eb3220d35e4e804282cc807e19bec02e8",
+      "integration_merge": "087625a95520b91adab09880206f104e612ee9e7",
+      "status": "accepted via cumulative branch"
+    },
+    "research/br-002-engine-outlet": {
+      "head": "ff1a328911dd85e4274b13ae18b7f0369c20147f",
+      "main_merge_base": "49d11d5eb3220d35e4e804282cc807e19bec02e8",
+      "integration_merge": "d17c722b76d7b04253b6e8357b3481dc01317cd5",
+      "status": "accepted via cumulative branch"
+    },
+    "research/pc-001-closure": {
+      "head": "5d163315fc39b6e23215aee8669f9cb3679007d9",
+      "main_merge_base": "9569f68e5e41ddc5cf763a11a065df38ecf49f21",
+      "integration_merge": "a380c19170df3c0f8a8076a4b6cf29cfe57703dc",
+      "status": "accepted via cumulative branch"
+    },
+    "research/pc-001-provisional-nauctis": {
+      "head": "07c7d43df17d2aa16bcc35aa39bac839a90c4bec",
+      "main_merge_base": "9569f68e5e41ddc5cf763a11a065df38ecf49f21",
+      "integration_merge": null,
+      "status": "external provisional intake only"
+    },
+    "xra-001-audit-v1": {
+      "head": "ae1c000019a70c0de611553d2095667f3b3b5211",
+      "main_merge_base": "49d11d5eb3220d35e4e804282cc807e19bec02e8",
+      "integration_merge": "08295d1ac0c418d8508e36409202cac535517013",
+      "status": "accepted via cumulative branch"
+    }
+  },
+  "offline": "python3 -B research/verify.py",
+  "tests": {
+    "BR001B": 12,
+    "BR001C": 15,
+    "BR002": 13,
+    "PRICE001": 6
+  },
+  "unavailable": [
+    "AAA Combos.pdf original byte check"
+  ],
+  "external": "XRA-003.md"
+}

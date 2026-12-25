@@ -1,0 +1,15 @@
+# GAP-06 discovery audit v1
+Pinned Fingerprint c9c0850d0f70f922530a55ed3c4834e84b375fbc. Sources analyze_edges.py 45647a8cdb8c11d861e9c4eae155c876a6ce1ad6; deck_demo.py 33723996afaf7543f53f5c4157166fdf84608f39; dependency.py 90227d441ef48c690afdce83d487920046bd25d2; prior GAP-01–05 reports. Static audit of these paths, not exhaustive repo-wide absence claims.
+G06-01 analyze_edges references sys.path without importing sys; standalone execution expected NameError, not run. Fix only after reproduction.
+G06-02 NCARD=36000 hardcoded; degree arrays omit IDs >=NCARD and top IDs include zero-degree nodes. Derive population from verified manifest; test boundaries.
+G06-03 complete means byte alignment only, not verified source lineage, coverage or checksum. Distinguish format integrity from semantic coverage.
+G06-04 degree counts emitted records, not unique neighbors or validated engine value. Approximate bitmap pair counts and exact-record hash estimates must retain estimation labels. deck_demo hubs also count edges.
+G06-05 deck_demo summarizes legacy validity fields; semantic IR uses mechanical_match/applicability/parse_uncertainty. Do not reuse legacy buckets as IR validation without explicit adapter. Test known, conditional, unknown and rejected controls.
+G06-06 deck_demo strips quantity/printing selectors, uses name resolution, counts listed/resolved rows. Reuse FP-EVID exact manifest and explicit unresolved rows; distinguish copies, definitions and occurrences.
+G06-07 dependency heuristic explicitly not measured; preserve this safeguard. resolve_scaling_quantity substitutes count directly; verify multiplier and eligibility semantics before generalizing.
+G06-08 graph cycle is hypothesis, not resource closure. Reference JS three identical two-node cycles with resource deltas [-1,0], [0,1], [-1,1] yield nondepletion false,true,false. Arithmetic only, not legal execution; intermediate feasibility and obligations still required.
+G06-09 discovery observability: emitted-only summaries cannot distinguish unqueried, filtered, evaluated-no-result, unsupported, rejected and supported. Build bounded pair-attempt ledger before claiming recall or empty space. Use direct_ordered_pairs and candidate_sources; no full corpus Cartesian scan.
+## Proposed discovery workflow
+Exact evidence -> bounded cohort -> direct vs indexed pair comparison -> family-level coverage and explicit unknowns -> typed graph motifs as hypotheses -> existing contextual evaluators -> bounded state witnesses -> negative/degraded controls -> publish reproducible findings. Rank by evidence and information gain, not degree alone. Reuse PC-001 and XRA v3 controls, Named Tutors, existing IR tests. No new ontology or production edits.
+## Six-gap handoff
+49 documented findings (9+7+7+9+8+9), not 49 proven bugs. Highest-return first slice: bounded coverage/parity harness, then select one measured defect (narrow tutor retrieval or typed projection) rather than implement six gaps simultaneously. Composition is separate follow-on. No production runtime tests, no archive verification or corpus prevalence established here. Preserve pinned baseline and existing branches.

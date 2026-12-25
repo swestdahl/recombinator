@@ -1,0 +1,21 @@
+scenario,tracker,B2,B3,B4,B5,Hold
+B_factory,all,134,33,6,2,3
+B_factory,full ban,5,3,1,0,0
+B_factory,alternate required,1,2,0,0,0
+B_factory,listed unrestricted,128,28,5,2,3
+B_league,all,135,33,6,2,2
+B_league,full ban,5,3,1,0,0
+B_league,alternate required,1,2,0,0,0
+B_league,listed unrestricted,129,28,5,2,2
+C_factory,all,134,33,6,2,3
+C_factory,full ban,5,3,1,0,0
+C_factory,alternate required,1,2,0,0,0
+C_factory,listed unrestricted,128,28,5,2,3
+C_league,all,135,33,6,2,2
+C_league,full ban,5,3,1,0,0
+C_league,alternate required,1,2,0,0,0
+C_league,listed unrestricted,129,28,5,2,2
+C_league_evidence_only,all,135,39,0,2,2
+C_league_evidence_only,full ban,5,4,0,0,0
+C_league_evidence_only,alternate required,1,2,0,0,0
+C_league_evidence_only,listed unrestricted,129,33,0,2,2

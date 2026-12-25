@@ -1,0 +1,311 @@
+[
+  {
+    "deck_id": "PC-001.128",
+    "name": "Forged in Stone",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/ForgedInStone_C14.json",
+    "mtgjson_sha256": "3e5fc514ec892d6e8c7c680b6b0ab00a21616d15aeaefba711f7f477ae05773c",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/products/card-set-archive/commander-2014/forged-in-stone"
+  },
+  {
+    "deck_id": "PC-001.129",
+    "name": "Guided by Nature",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/GuidedByNature_C14.json",
+    "mtgjson_sha256": "f5d355ce1345173e285f9d86957edf6053b21d078f9bb61feaf67d5214e7addc",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/products/card-set-archive/commander-2014/guided-by-nature"
+  },
+  {
+    "deck_id": "PC-001.130",
+    "name": "Peer Through Time",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/PeerThroughTime_C14.json",
+    "mtgjson_sha256": "501cdf6a51825809eb6f8d54629a0b5a43584b4146f77e7b34920b233afbbcf0",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/products/card-set-archive/commander-2014/peer-through-time"
+  },
+  {
+    "deck_id": "PC-001.131",
+    "name": "Sworn to Darkness",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/SwornToDarkness_C14.json",
+    "mtgjson_sha256": "1d7f26b573060ccf7a1af0ee4ea9f04e66947170d99867a2ed0ce656d4544c2a",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/products/card-set-archive/commander-2014/sworn-to-darkness"
+  },
+  {
+    "deck_id": "PC-001.132",
+    "name": "Evasive Maneuvers",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/EvasiveManeuvers_C13.json",
+    "mtgjson_sha256": "0950b2b0a2ac9d0df2712ebcc0d151396687950360889ac903476923b130dbd6",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/content/evasive-maneuvers-commander-2013-card-set-archive"
+  },
+  {
+    "deck_id": "PC-001.133",
+    "name": "Eternal Bargain",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/EternalBargain_C13.json",
+    "mtgjson_sha256": "9d7a5180892a4080e6f5631687fd8f37c060ec12b3488838fa5505393ea8e43d",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/content/eternal-bargain-commander-2013-card-set-archive"
+  },
+  {
+    "deck_id": "PC-001.134",
+    "name": "Mind Seize",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/MindSeize_C13.json",
+    "mtgjson_sha256": "522cdc51fb7fc89581c0782914432725150e5a29214686c3b05c547db370e197",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/content/mind-seize-commander-2013-card-set-archive"
+  },
+  {
+    "deck_id": "PC-001.135",
+    "name": "Nature of the Beast",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/NatureOfTheBeast_C13.json",
+    "mtgjson_sha256": "ed3503a11a9e0ac8a946daca49cdfc7e57bb7abcd639c50ebe13ed2b3190ea5f",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/content/nature-beast-commander-2013-card-set-archive"
+  },
+  {
+    "deck_id": "PC-001.136",
+    "name": "Heavenly Inferno",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/HeavenlyInferno_CMD.json",
+    "mtgjson_sha256": "58d75dc1538c2b0347b7f008c10b130a09a334ab7d84739ec7088a3c061c30bd",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/articles/archive/arcana/magic-gathering-commander-decklists-2011-06-14"
+  },
+  {
+    "deck_id": "PC-001.137",
+    "name": "Mirror Mastery",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/MirrorMastery_CMD.json",
+    "mtgjson_sha256": "217e700679613f1512ccbc0dc5ee7900925ad5b10347de0d309ea56d5666b8ea",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/articles/archive/arcana/magic-gathering-commander-decklists-2011-06-14"
+  },
+  {
+    "deck_id": "PC-001.138",
+    "name": "Counterpunch",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/Counterpunch_CMD.json",
+    "mtgjson_sha256": "0af98fd19aa04baa66c765221973d4eb41edc3bc8b6de52b7527a8e46c23b143",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/articles/archive/arcana/magic-gathering-commander-decklists-2011-06-14"
+  },
+  {
+    "deck_id": "PC-001.139",
+    "name": "Political Puppets",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/PoliticalPuppets_CMD.json",
+    "mtgjson_sha256": "9813717a12f5c4d1f633f6dc40fde66856a96739aec8511d2ba0544f3e2dee02",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/articles/archive/arcana/magic-gathering-commander-decklists-2011-06-14"
+  },
+  {
+    "deck_id": "PC-001.140",
+    "name": "Devour for Power",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/DevourForPower_CMD.json",
+    "mtgjson_sha256": "47a4dc4fd02ff1ad8dba98fafbaa2ea05000421e94a9dd2cf88bad416d401c34",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/articles/archive/arcana/magic-gathering-commander-decklists-2011-06-14"
+  },
+  {
+    "deck_id": "PC-001.141",
+    "name": "Call for Backup",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/CallForBackup_MOC.json",
+    "mtgjson_sha256": "566fe666a2739f4840604539ba7c2e1d99c9a8963f0e9389f4cdbb21cda870d0",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.142",
+    "name": "Cavalry Charge",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/CavalryCharge_MOC.json",
+    "mtgjson_sha256": "cedb2fa871ea0ff8ca1241334a04a74cee96432419fadd2ae7df8aea5ba4b061",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.145",
+    "name": "Tinker Time",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/TinkerTime_MOC.json",
+    "mtgjson_sha256": "0f032674f98850d1a20757b3fcb05595ef66ca69aa840419f664f4bd59e2cb90",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.157",
+    "name": "Exit from Exile",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/ExitFromExile_CLB.json",
+    "mtgjson_sha256": "59f030c6cbea01ce836240fab82560dbccc549e096a8e81122a6819793f76cc8",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.159",
+    "name": "Eternal Might",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/EternalMight_DRC.json",
+    "mtgjson_sha256": "dcb6736700032d318486d31187900acdd4f8fe8801828ea27a3d6ee03a0ac992",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  },
+  {
+    "deck_id": "PC-001.160",
+    "name": "Ruthless Regiment",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/RuthlessRegiment_C20.json",
+    "mtgjson_sha256": "55c73fbec2a572fe8e20518d729fa8f2482f84d14c5477b2e01c946c15bb170e",
+    "status": "primary_name_quantity_match",
+    "primary": [
+      {
+        "url": "https://magic.wizards.com/en/articles/archive/news/ruthless-regiment-2020-04-06",
+        "html_sha256": "cc6432212e0f8c31ce3010e3be377e03735d17e3461d6ed828ef21bf8a86e207",
+        "deck_title": "Ruthless Regiment",
+        "name_quantity_delta": []
+      }
+    ]
+  },
+  {
+    "deck_id": "PC-001.161",
+    "name": "Angels: They're Just Like Us but Cooler and with Wings",
+    "status_v1": "name_quantity_match",
+    "secondary_name_quantity_delta": [
+      {
+        "name": "bruna, the fading light",
+        "fixture": 1,
+        "secondary": 0
+      },
+      {
+        "name": "bruna, the fading light // brisela, voice of nightmares",
+        "fixture": 0,
+        "secondary": 1
+      },
+      {
+        "name": "gisela, the broken blade",
+        "fixture": 1,
+        "secondary": 0
+      },
+      {
+        "name": "gisela, the broken blade // brisela, voice of nightmares",
+        "fixture": 0,
+        "secondary": 1
+      }
+    ],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/AngelsTheyReJustLikeUsButCoolerAndWithWings_SLD.json",
+    "mtgjson_sha256": "a94163b4158f7136ece60c6c3f87b0dba2d71e6e5ea90e87c9dc739f193af161",
+    "status": "primary_name_quantity_match_face_label_open",
+    "secondary_commander_role": [
+      "Gisela, the Broken Blade // Brisela, Voice of Nightmares"
+    ],
+    "secondary_display_roles": [
+      "Gisela, the Broken Blade // Brisela, Voice of Nightmares",
+      "Bruna, the Fading Light // Brisela, Voice of Nightmares"
+    ]
+  },
+  {
+    "deck_id": "PC-001.166",
+    "name": "Raining Cats and Dogs",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [
+      {
+        "name": "anointed procession",
+        "fixture": 1,
+        "secondary": 0
+      },
+      {
+        "name": "anointed procession // anointed procession",
+        "fixture": 0,
+        "secondary": 1
+      },
+      {
+        "name": "jetmir, nexus of revels",
+        "fixture": 1,
+        "secondary": 0
+      },
+      {
+        "name": "jetmir, nexus of revels // jetmir, nexus of revels",
+        "fixture": 0,
+        "secondary": 1
+      },
+      {
+        "name": "jinnie fay, jetmir's second",
+        "fixture": 1,
+        "secondary": 0
+      },
+      {
+        "name": "jinnie fay, jetmir's second // jinnie fay, jetmir's second",
+        "fixture": 0,
+        "secondary": 1
+      },
+      {
+        "name": "rin and seri, inseparable",
+        "fixture": 1,
+        "secondary": 0
+      },
+      {
+        "name": "rin and seri, inseparable // rin and seri, inseparable",
+        "fixture": 0,
+        "secondary": 1
+      },
+      {
+        "name": "sol ring",
+        "fixture": 1,
+        "secondary": 0
+      },
+      {
+        "name": "sol ring // sol ring",
+        "fixture": 0,
+        "secondary": 1
+      }
+    ],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/RainingCatsAndDogs_SLD.json",
+    "mtgjson_sha256": "7bb3672929ad6f60c5bb49e22ea07ca021482ba668721f29980ea9032c49ad1c",
+    "status": "publisher_label_delta_stock_membership_corroborated",
+    "identity_note": "Five double-faced art variants repeat the same name in the MTGJSON export. Keep their physical printing/face evidence."
+  },
+  {
+    "deck_id": "PC-001.167",
+    "name": "Buckle Up",
+    "status_v1": "publisher_list_pending",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/BuckleUp_NEC.json",
+    "mtgjson_sha256": "17a3c4060767fd526e60e3d475aacfeab334ae5d0fd99cee8dff0ffa2a1f8364",
+    "status": "secondary_name_quantity_match_primary_pending",
+    "publisher_source_lead": "https://magic.wizards.com/en/articles/archive/feature/kamigawa-neon-dynasty-commander-decklists-2022-02-07"
+  },
+  {
+    "deck_id": "PC-001.178",
+    "name": "Temur Roar",
+    "status_v1": "name_quantity_delta",
+    "secondary_name_quantity_delta": [],
+    "mtgjson_source": "https://mtgjson.com/api/v5/decks/TemurRoar_TDC.json",
+    "mtgjson_sha256": "2b6589565c9f8f9e67707ab6614eba9ed96377ec4c5e67194fcd5adeb09ee2df",
+    "status": "publisher_label_delta_stock_membership_corroborated"
+  }
+]
