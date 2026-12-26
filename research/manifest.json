@@ -224,6 +224,8 @@
         "AAA"
       ],
       "check": "python3 -B research/gp-001/crypt_windows.py",
+      "follow_up": "gp-001/crypt_target.py",
+      "follow_up_check": "python3 -B research/gp-001/crypt_target.py PATH_TO_QS_DATA_002_SNAPSHOT",
       "limitations": "One exchange with no additional targets or triggers",
       "open_question": "How does another legal artifact target affect recovery versus preserving Diver?"
     }
