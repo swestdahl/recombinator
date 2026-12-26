@@ -25,6 +25,8 @@
         "QS_DATA_002_1"
       ],
       "check": "python3 -B research/qs-001/coverage.py PATH_TO_QS_DATA_002_SNAPSHOT",
+      "follow_up": "qs-001/edition_pairs.py",
+      "follow_up_check": "python3 -B research/qs-001/edition_pairs.py PATH_TO_QS_DATA_002_SNAPSHOT",
       "limitations": "Candidates only. Black is commander identity.",
       "open_question": "Which candidates qualify by ability and stock printing?"
     },
