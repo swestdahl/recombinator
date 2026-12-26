@@ -10,6 +10,24 @@
     "QS_DATA_002_1": "437b329fd3104f41ba826b9b6690ac4c3ee06f3f"
   },
   "projects": {
+    "QS-001": {
+      "title": "Quantum Deckbuilding generator coverage",
+      "status": "bounded",
+      "scope": "Paper historical links and all snapshot candidate rows",
+      "entry": "qs-001/coverage.py",
+      "evidence": [
+        "v2/pc-001-fp-evid-stock-v3.json.gz"
+      ],
+      "source": "bed953c33099b6ee1094929f07b25a804854ed25",
+      "dependencies": [
+        "PC-001",
+        "Fingerprint",
+        "QS_DATA_002_1"
+      ],
+      "check": "python3 -B research/qs-001/coverage.py PATH_TO_QS_DATA_002_SNAPSHOT",
+      "limitations": "Candidates only. Black is commander identity.",
+      "open_question": "Which candidates qualify by ability and stock printing?"
+    },
     "REC-001": {
       "title": "Commander pairing",
       "status": "frozen",
