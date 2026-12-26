@@ -9,7 +9,13 @@ Resolve main and retain its SHA. Use [manifest.json](manifest.json) for paths re
 * [PC-001-P](v2/pc-001-nauctis-provisional-cohort-02-sanity-audit.md) and [BR-001C](v2/br-001c/README.md) keep the four leaked lists separate. Preserve the 101-card observation and alias sensitivity. Use the [original intake](https://github.com/swestdahl/recombinator/blob/07c7d43df17d2aa16bcc35aa39bac839a90c4bec/research/v2/provisional/nauctis/intake-v1.json) only for provenance.
 * [BR-001](v2/BR-001.md) records the December screen. [Revision B](v2/br-001b/README.md) reclassifies assisted routes. Use C for count, support and intent. Keep the factory duplicate, inferred league substitution and hypothetical repair distinct. [BR-002](v2/br-002/README.md) separates restoration and conversion.
 * [XRA-001](v2/xra-001-engine-consolidation-v3.md) and [XRA-002](v2/xra-002-cross-thread-sweep-v1.md) track earlier evidence. Consult [XRA-003](XRA-003.md) for later availability, FP-EVID selectors, FP-SYS and PH boundaries.
-* [GP-001](gp-001/checkpoint-2026-12-25.json) records the latest bounded control. Retain earlier startup, payoff and production traces. [PRICE-001](gp-001/price-001/README.md) uses archived offers. Do not refresh prices during replay.
+* [GP-001](gp-001/crypt_windows.py) follows the [December 25 checkpoint](gp-001/checkpoint-2026-12-25.json). Retain earlier startup, payoff and production traces. [PRICE-001](gp-001/price-001/README.md) uses archived offers. Do not refresh prices during replay.
+
+## Guidelight interruption control
+
+Run `python3 -B research/gp-001/crypt_windows.py`. Use the four Oracle IDs in the script with the pinned Fingerprint QS-DATA-002.1 cards and [November 6 rules](https://media.wizards.com/2026/downloads/MagicCompRules%2020261106.txt) 117, 302.1, 400.7, 601.2, 603.3d, 605.3b and 608.2b. B, G, H, S and E denote battlefield, graveyard, hand, stack and exile. The number increments on each zone change.
+
+Start in your main phase with priority, empty stack, one spendable mana, Myr Retriever and Ashnod's Altar in play, Junk Diver alone in your graveyard and an opponent's ready Tormod's Crypt. No other relevant effects. Altar immediately adds two. Crypt can respond to the targeted trigger, exiling both cards. After return you may cast immediately. The return interruption requires passing and the opponent acting. If everyone passes on an empty stack the phase ends. After casting, opponents can respond before resolution. Both later interruptions exile only Retriever from your graveyard. Keeping Diver leaves zero mana. Voluntarily sacrificing it yields two and no legal target. Uninterrupted exchange restores orientation at a net cost of one. No renewable loop or payoff follows. Next compare an additional legal artifact target with preserving Diver.
 
 ## Retired work lists
 

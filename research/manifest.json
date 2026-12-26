@@ -209,22 +209,23 @@
     },
     "GP-001": {
       "title": "Guidelight Engine Assembly",
-      "status": "paused",
-      "scope": "Startup, removal and valuation controls",
-      "entry": "gp-001/checkpoint-2026-12-25.json",
+      "status": "bounded",
+      "scope": "Crypt timing and earlier startup and valuation controls",
+      "entry": "gp-001/crypt_windows.py",
       "evidence": [
+        "gp-001/checkpoint-2026-12-25.json",
         "gp-001/production-transition-2026-12-22.json",
         "gp-001/price-001-benchmark-manifest.json",
         "gp-001/price-001/README.md"
       ],
-      "source": "e03fac8211de803af426e30650a430866a1ad433",
+      "source": "8c6547bae654567cd19c5e9d46535adadcdeb607",
       "dependencies": [
         "Fingerprint",
         "AAA"
       ],
-      "check": "python3 -B research/verify.py",
-      "limitations": "Bounded arithmetic and archived offers",
-      "open_question": "How do pending obligations change across interruptions?"
+      "check": "python3 -B research/gp-001/crypt_windows.py",
+      "limitations": "One exchange with no additional targets or triggers",
+      "open_question": "How does another legal artifact target affect recovery versus preserving Diver?"
     }
   }
 }
