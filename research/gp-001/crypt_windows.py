@@ -17,48 +17,102 @@ ids = {
 }
 
 
-def run(window, reserve=1):
-    grave = ["Diver.G0"]
-    exile, trace = [], []
+def run(window, reserve=1, *, pass_before_cast=False, sacrifice_diver=True):
+    """One exchange. A requested return interruption needs an explicit pass."""
+    if window not in ("control", "sacrifice", "return", "cast") or reserve < 0:
+        raise ValueError("Invalid window or reserve")
+    zones = {"Retriever": "B0", "Diver": "G0", "Crypt": "B0", "Altar": "B0"}
     mana = reserve
+    trace = []
+
+    def record(action):
+        trace.append(dict(action=action, mana=mana, objects=zones.copy()))
+
+    def move(card, source, dest):
+        old = zones[card]
+        assert old[0] == source
+        zones[card] = dest + str(int(old[1:]) + 1)
+
+    def grave():
+        return [k for k in ("Diver", "Retriever") if zones[k].startswith("G")]
 
     def interrupt(point):
-        if point == window:
-            exile.extend(grave)
-            grave.clear()
-            trace.append([point, "Crypt sacrificed; exile", exile.copy()])
+        if point != window:
+            return
+        move("Crypt", "B", "G")  # Opponent's graveyard, targeting active player.
+        record("Crypt activated at " + point)
+        for card in grave():
+            move(card, "G", "E")
+        record("Crypt resolved")
 
-    # Altar mana resolves before priority. Sole target is the other card.
-    grave.append("Retriever.G1")
-    mana += 2
-    trace.append(["Retriever.B0 dies", mana, "target Diver.G0"])
-    interrupt("sacrifice")
-    if "Diver.G0" not in grave:
-        return dict(trace=trace, mana=mana, exile=exile, stop="illegal target")
-    grave.remove("Diver.G0")
-    trace.append(["Diver.H1"])
-    interrupt("return")
-    if mana < 3:
-        return dict(trace=trace, mana=mana, exile=exile, stop="short payment")
-    mana -= 3
-    trace.append(["Diver.S2", mana])
-    interrupt("cast")
-    trace.append(["Diver.B3 resolves"])
-    # Probe the next activation only. With no legal target the trigger is removed.
-    mana += 2
-    grave.append("Diver.G4")
-    if "Retriever.G1" not in grave:
-        return dict(trace=trace, mana=mana, exile=exile, stop="no return target")
-    grave.remove("Retriever.G1")
-    assert mana >= 2
-    trace.append(["Retriever.H2", "Retriever.S3", "Retriever.B4"])
-    return dict(trace=trace, mana=mana-2, grave=grave, stop="orientation restored")
+    def recover(body):
+        nonlocal mana
+        assert zones["Altar"] == "B0"
+        move(body, "B", "G")
+        mana += 2
+        record(body + " sacrificed for mana")
+        targets = [c for c in grave() if c != body]
+        if not targets:
+            record("Trigger removed without target")
+            return "no return target"
+        target, = targets
+        identity = zones[target]
+        record("Target " + target + "." + identity)
+        if body == "Retriever":
+            interrupt("sacrifice")
+        if zones[target] != identity:
+            return "illegal target"
+        move(target, "G", "H")
+        record(target + " returned, active player priority")
+        if target == "Diver" and pass_before_cast and window == "return":
+            interrupt("return")
+        cost = {"Diver": 3, "Retriever": 2}[target]
+        if mana < cost:
+            return "short payment"
+        move(target, "H", "S")
+        mana -= cost
+        record(target + " cast")
+        if target == "Diver":
+            interrupt("cast")
+        move(target, "S", "B")
+        record(target + " resolved")
+
+    record("Main phase, empty stack")
+    stop = recover("Retriever")
+    if not stop:
+        if sacrifice_diver:
+            stop = recover("Diver")
+        else:
+            stop = "Diver preserved"
+    if not stop:
+        assert zones["Retriever"] == "B4" and zones["Diver"] == "G4"
+        stop = "orientation restored"
+    return dict(trace=trace, mana=mana, objects=zones, stop=stop)
 
 
 if __name__ == "__main__":
-    results = {w: run(w) for w in ("control", "sacrifice", "return", "cast")}
-    assert [(r["stop"], r["mana"]) for r in results.values()] == [
-        ("orientation restored", 0), ("illegal target", 3),
-        ("no return target", 2), ("no return target", 2)]
-    assert run("control", 0)["stop"] == "short payment"
+    if not __debug__:
+        raise RuntimeError("Assertions required")
+    results = {w: run(w, pass_before_cast=w == "return")
+               for w in ("control", "sacrifice", "return", "cast")}
+    for key, stop, mana, retriever, diver, crypt in [
+        ("control", "orientation restored", 0, "B4", "G4", "B0"),
+        ("sacrifice", "illegal target", 3, "E2", "E1", "G1"),
+        ("return", "no return target", 2, "E2", "G4", "G1"),
+        ("cast", "no return target", 2, "E2", "G4", "G1"),
+    ]:
+        r = results[key]
+        assert (r["stop"], r["mana"]) == (stop, mana)
+        assert r["objects"] == dict(Retriever=retriever, Diver=diver, Crypt=crypt, Altar="B0")
+    for key, zone, mana in [("sacrifice", "G0", 3), ("return", "H1", 3), ("cast", "S2", 0)]:
+        event, = [e for e in results[key]["trace"] if e["action"] == "Crypt activated at " + key]
+        assert (event["objects"]["Retriever"], event["objects"]["Diver"], event["mana"]) == ("G1", zone, mana)
+    short = run("control", 0)
+    assert (short["stop"], short["mana"], short["objects"]["Diver"]) == ("short payment", 2, "H1")
+    assert run("control", 2)["mana"] == 1
+    assert run("return", pass_before_cast=False) == results["control"]
+    for key in ("return", "cast"):
+        kept = run(key, pass_before_cast=True, sacrifice_diver=False)
+        assert kept["mana"] == 0 and kept["objects"]["Diver"] == "B3"
+        assert kept["objects"]["Retriever"] == "E2"
     print(json.dumps(results, indent=2))
