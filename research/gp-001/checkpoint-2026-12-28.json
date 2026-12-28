@@ -1,0 +1,282 @@
+{
+  "status": "conditional abstract control; not authenticated selective-exile card or full legal witness",
+  "base": "a40c0472b6c995ffb9329147210b6ebb76970694",
+  "fingerprint": "e3c6891a251d6ede95608f2a00171efa3f2ea196",
+  "source": "f76452c66c0274624dfc2bf788f88e6df42267de",
+  "pending_pr": 11,
+  "pending_head": "8f45d1869180141e933b0c2c9a2b556e6cd8b22e",
+  "review_seed": "PR #9 3a2975efeb21ff860958a29c1ac74664e8f92be0; one mana loss and explicit passes retained in existing baseline; no retargeting",
+  "assumptions": "Counterfactual selective exile replaces Crypt; both artifact cards already in active player's graveyard, Diver battlefield, Altar available, two floating mana. Opponent has an unspecified legal single-target exile effect and priority after Diver trigger is stacked. All pass on effect then trigger. No other effects. No claim of reachability from original startup.",
+  "model": "function trial(exile,choice){const z={Retriever:\"G1\",Ornithopter:\"G1\",Diver:\"B3\"};let mana=2;const trace=[{action:\"post-Ornithopter sacrifice; Diver ready\",mana,z:{...z}}];z.Diver=\"G4\";mana+=2;const locked=choice+\".\"+z[choice];trace.push({action:\"Diver dies; lock \"+locked,mana,z:{...z}});if(exile){z[exile]=\"E2\";trace.push({action:\"conditional selective exile resolves\",mana,z:{...z}})}if(locked===choice+\".\"+z[choice])z[choice]=\"H2\";trace.push({action:\"resolve locked target or fail\",mana,z:{...z}});return {mana,z,trace}}",
+  "results": [
+    {
+      "exile": "Retriever",
+      "choice": "Retriever",
+      "expected": {
+        "Retriever": "E2",
+        "Ornithopter": "G1",
+        "Diver": "G4"
+      },
+      "actual": {
+        "mana": 4,
+        "z": {
+          "Retriever": "E2",
+          "Ornithopter": "G1",
+          "Diver": "G4"
+        },
+        "trace": [
+          {
+            "action": "post-Ornithopter sacrifice; Diver ready",
+            "mana": 2,
+            "z": {
+              "Retriever": "G1",
+              "Ornithopter": "G1",
+              "Diver": "B3"
+            }
+          },
+          {
+            "action": "Diver dies; lock Retriever.G1",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Ornithopter": "G1",
+              "Diver": "G4"
+            }
+          },
+          {
+            "action": "conditional selective exile resolves",
+            "mana": 4,
+            "z": {
+              "Retriever": "E2",
+              "Ornithopter": "G1",
+              "Diver": "G4"
+            }
+          },
+          {
+            "action": "resolve locked target or fail",
+            "mana": 4,
+            "z": {
+              "Retriever": "E2",
+              "Ornithopter": "G1",
+              "Diver": "G4"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "exile": "Ornithopter",
+      "choice": "Retriever",
+      "expected": {
+        "Retriever": "H2",
+        "Ornithopter": "E2",
+        "Diver": "G4"
+      },
+      "actual": {
+        "mana": 4,
+        "z": {
+          "Retriever": "H2",
+          "Ornithopter": "E2",
+          "Diver": "G4"
+        },
+        "trace": [
+          {
+            "action": "post-Ornithopter sacrifice; Diver ready",
+            "mana": 2,
+            "z": {
+              "Retriever": "G1",
+              "Ornithopter": "G1",
+              "Diver": "B3"
+            }
+          },
+          {
+            "action": "Diver dies; lock Retriever.G1",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Ornithopter": "G1",
+              "Diver": "G4"
+            }
+          },
+          {
+            "action": "conditional selective exile resolves",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Ornithopter": "E2",
+              "Diver": "G4"
+            }
+          },
+          {
+            "action": "resolve locked target or fail",
+            "mana": 4,
+            "z": {
+              "Retriever": "H2",
+              "Ornithopter": "E2",
+              "Diver": "G4"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "exile": "Retriever",
+      "choice": "Ornithopter",
+      "expected": {
+        "Retriever": "E2",
+        "Ornithopter": "H2",
+        "Diver": "G4"
+      },
+      "actual": {
+        "mana": 4,
+        "z": {
+          "Retriever": "E2",
+          "Ornithopter": "H2",
+          "Diver": "G4"
+        },
+        "trace": [
+          {
+            "action": "post-Ornithopter sacrifice; Diver ready",
+            "mana": 2,
+            "z": {
+              "Retriever": "G1",
+              "Ornithopter": "G1",
+              "Diver": "B3"
+            }
+          },
+          {
+            "action": "Diver dies; lock Ornithopter.G1",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Ornithopter": "G1",
+              "Diver": "G4"
+            }
+          },
+          {
+            "action": "conditional selective exile resolves",
+            "mana": 4,
+            "z": {
+              "Retriever": "E2",
+              "Ornithopter": "G1",
+              "Diver": "G4"
+            }
+          },
+          {
+            "action": "resolve locked target or fail",
+            "mana": 4,
+            "z": {
+              "Retriever": "E2",
+              "Ornithopter": "H2",
+              "Diver": "G4"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "exile": "Ornithopter",
+      "choice": "Ornithopter",
+      "expected": {
+        "Retriever": "G1",
+        "Ornithopter": "E2",
+        "Diver": "G4"
+      },
+      "actual": {
+        "mana": 4,
+        "z": {
+          "Retriever": "G1",
+          "Ornithopter": "E2",
+          "Diver": "G4"
+        },
+        "trace": [
+          {
+            "action": "post-Ornithopter sacrifice; Diver ready",
+            "mana": 2,
+            "z": {
+              "Retriever": "G1",
+              "Ornithopter": "G1",
+              "Diver": "B3"
+            }
+          },
+          {
+            "action": "Diver dies; lock Ornithopter.G1",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Ornithopter": "G1",
+              "Diver": "G4"
+            }
+          },
+          {
+            "action": "conditional selective exile resolves",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Ornithopter": "E2",
+              "Diver": "G4"
+            }
+          },
+          {
+            "action": "resolve locked target or fail",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Ornithopter": "E2",
+              "Diver": "G4"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "exile": null,
+      "choice": "Retriever",
+      "expected": {
+        "Retriever": "H2",
+        "Ornithopter": "G1",
+        "Diver": "G4"
+      },
+      "actual": {
+        "mana": 4,
+        "z": {
+          "Retriever": "H2",
+          "Ornithopter": "G1",
+          "Diver": "G4"
+        },
+        "trace": [
+          {
+            "action": "post-Ornithopter sacrifice; Diver ready",
+            "mana": 2,
+            "z": {
+              "Retriever": "G1",
+              "Ornithopter": "G1",
+              "Diver": "B3"
+            }
+          },
+          {
+            "action": "Diver dies; lock Retriever.G1",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Ornithopter": "G1",
+              "Diver": "G4"
+            }
+          },
+          {
+            "action": "resolve locked target or fail",
+            "mana": 4,
+            "z": {
+              "Retriever": "H2",
+              "Ornithopter": "G1",
+              "Diver": "G4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "next": "Authenticate selective exile card and its costs; trace reachable prefix, explicit priority and grouped events; run full verifier. Pending PR11 must be reviewed.",
+  "limitations": "Acceptance ledger unavailable; full verifier not run; source transcription not reread; no new rules authentication.",
+  "reproduce": "node research/gp-001/selective-exile-control.js"
+}
