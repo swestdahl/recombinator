@@ -216,7 +216,9 @@
         "gp-001/checkpoint-2026-12-25.json",
         "gp-001/production-transition-2026-12-22.json",
         "gp-001/price-001-benchmark-manifest.json",
-        "gp-001/price-001/README.md"
+        "gp-001/price-001/README.md",
+        "gp-001/checkpoint-2026-12-28.json",
+        "gp-001/selective-exile-control.js"
       ],
       "source": "8c6547bae654567cd19c5e9d46535adadcdeb607",
       "dependencies": [
@@ -227,7 +229,7 @@
       "follow_up": "gp-001/crypt_target.py",
       "follow_up_check": "python3 -B research/gp-001/crypt_target.py PATH_TO_QS_DATA_002_SNAPSHOT",
       "limitations": "One exchange with no additional targets or triggers",
-      "open_question": "How does another legal artifact target affect recovery versus preserving Diver?"
+      "open_question": "Authenticate selective exile and reachable prefix; review pending Ornithopter and conditional target controls."
     }
   }
 }
