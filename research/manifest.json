@@ -27,6 +27,11 @@
       "check": "python3 -B research/qs-001/coverage.py PATH_TO_QS_DATA_002_SNAPSHOT",
       "follow_up": "qs-001/edition_pairs.py",
       "follow_up_check": "python3 -B research/qs-001/edition_pairs.py PATH_TO_QS_DATA_002_SNAPSHOT",
+      "omega": {
+        "entry": "qs-001/README.md",
+        "check": "python3 -B research/qs-001/test_omega.py",
+        "evidence": ["qs-001/faces.json", "qs-001/modes.json", "qs-001/omega.json", "qs-001/cards.json", "qs-001/policy.json", "qs-001/results.json", "qs-001/ledger.json"]
+      },
       "limitations": "Candidates only. Black is commander identity.",
       "open_question": "Which candidates qualify by ability and stock printing?",
       "candidate_membership": {

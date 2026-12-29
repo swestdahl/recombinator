@@ -1,0 +1,103 @@
+Commander
+1 Omnath, Locus of All
+
+Deck
+1 Abzan Charm
+1 Bant Charm
+1 Boros Charm
+1 Brokers Charm
+1 Cabaretti Charm
+1 Dawn Charm
+1 Esper Charm
+1 Golgari Charm
+1 Grixis Charm
+1 Izzet Charm
+1 Jeskai Charm
+1 Jund Charm
+1 Maestros Charm
+1 Mardu Charm
+1 Naya Charm
+1 Obscura Charm
+1 Quandrix Charm
+1 Riveteers Charm
+1 Sultai Charm
+1 Temur Charm
+1 Austere Command
+1 Cryptic Command
+1 Fiery Confluence
+1 Kolaghan's Command
+1 Mystic Confluence
+1 Prismari Command
+1 Quandrix Command
+1 Return the Favor
+1 Sublime Epiphany
+1 Three Steps Ahead
+1 Disciple of the Ring
+1 Gala Greeters
+1 Galadriel, Light of Valinor
+1 Hullbreaker Horror
+1 Jin Sakai, Ghost of Tsushima
+1 Chromatic Orrery
+1 Elsha of the Infinite
+1 Riku of Many Paths
+1 The Vision
+1 Vision, Synthezoid Avenger
+1 Felidar Retreat
+1 Retreat to Coralhelm
+1 Teval's Judgment
+1 Lost Jitte
+1 Umezawa's Jitte
+1 Elim Garak, Simple Tailor
+1 Lwaxana Troi, Charming Guest
+1 Obsidian Order Operative
+1 Seven of Nine
+1 Eternal Witness
+1 Kess, Dissident Mage
+1 Snapcaster Mage
+1 Regrowth
+1 Sol Ring
+1 Arcane Signet
+1 Chromatic Lantern
+1 Birds of Paradise
+1 Nature's Lore
+1 Three Visits
+1 Farseek
+1 Harrow
+1 Wilderness Reclamation
+1 Exsanguinate
+1 Command Tower
+1 Exotic Orchard
+1 City of Brass
+1 Mana Confluence
+1 Reflecting Pool
+1 The World Tree
+1 Flooded Strand
+1 Polluted Delta
+1 Bloodstained Mire
+1 Wooded Foothills
+1 Windswept Heath
+1 Marsh Flats
+1 Scalding Tarn
+1 Verdant Catacombs
+1 Arid Mesa
+1 Misty Rainforest
+1 Hallowed Fountain
+1 Watery Grave
+1 Blood Crypt
+1 Stomping Ground
+1 Temple Garden
+1 Godless Shrine
+1 Steam Vents
+1 Overgrown Tomb
+1 Sacred Foundry
+1 Breeding Pool
+1 Spara's Headquarters
+1 Raffine's Tower
+1 Xander's Lounge
+1 Ziatora's Proving Ground
+1 Jetmir's Garden
+1 Forest
+1 Island
+1 Plains
+1 Swamp
+1 Mountain

@@ -42,3 +42,5 @@ python3 -B research/verify.py
 ```
 
 Replay passed for 12 pairs, two additional candidate decks in sensitivity only, six candidate rows across four decks and six physical slots across PC-001.165/.166. Strict 59/29 unchanged. [Face fixture](qs-001/faces.json) records Oracle ID, printing, SLD number, front and paired UUIDs, layout, source status and labels. Virtue has reciprocal Adventure references with conflicting release metadata. Five reversible pairs share printing and identity with distinct sides and UUIDs. No new slots or resolution of release dates. Optional original AAA PDF unavailable.
+
+[Omega lists, modal controls, paired mana experiments and cut ledger](qs-001/README.md)

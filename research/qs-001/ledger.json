@@ -1,0 +1,118 @@
+[
+  {
+    "added": "Bender's Waterskin",
+    "adopted": false,
+    "builds_examined": 2,
+    "cut": "Harrow",
+    "decision": "retain control pending lost-role tests",
+    "eligible_builds": 1,
+    "lost_roles": [
+      "instant basic land search",
+      "multiple land entries"
+    ],
+    "negative_cells": [
+      "normal",
+      "hit",
+      "removed",
+      "no_omnath"
+    ],
+    "pairs_per_scenario": 128,
+    "positive_cells": [
+      "orrery"
+    ],
+    "reinstatement_valid": true
+  },
+  {
+    "added": "Victory Chimes",
+    "adopted": false,
+    "builds_examined": 2,
+    "cut": "Sublime Epiphany",
+    "decision": "retain control pending lost-role tests",
+    "eligible_builds": 1,
+    "lost_roles": [
+      "ability counter",
+      "spell counter",
+      "creature copy"
+    ],
+    "negative_cells": [
+      "normal",
+      "hit",
+      "removed",
+      "no_omnath"
+    ],
+    "pairs_per_scenario": 128,
+    "positive_cells": [
+      "orrery"
+    ],
+    "reinstatement_valid": true
+  },
+  {
+    "added": "Seedborn Muse",
+    "adopted": false,
+    "builds_examined": 2,
+    "cut": "Fiery Confluence",
+    "decision": "retain control pending lost-role tests",
+    "eligible_builds": 1,
+    "lost_roles": [
+      "sweeper",
+      "artifact removal",
+      "opponent damage"
+    ],
+    "negative_cells": [
+      "removed"
+    ],
+    "pairs_per_scenario": 128,
+    "positive_cells": [
+      "normal",
+      "hit",
+      "orrery",
+      "no_omnath"
+    ],
+    "reinstatement_valid": true
+  },
+  {
+    "added": "Nature's Will",
+    "adopted": false,
+    "builds_examined": 2,
+    "cut": "Cryptic Command",
+    "decision": "retain control pending lost-role tests",
+    "eligible_builds": 1,
+    "lost_roles": [
+      "spell counter",
+      "bounce",
+      "team tap"
+    ],
+    "negative_cells": [
+      "normal",
+      "removed",
+      "orrery",
+      "no_omnath"
+    ],
+    "pairs_per_scenario": 128,
+    "positive_cells": [
+      "hit"
+    ],
+    "reinstatement_valid": true
+  },
+  {
+    "added": "Black Market Connections",
+    "adopted": false,
+    "builds_examined": 2,
+    "cut": "Regrowth",
+    "decision": "retain control pending lost-role tests",
+    "eligible_builds": 1,
+    "lost_roles": [
+      "return any graveyard card to hand"
+    ],
+    "negative_cells": [
+      "normal",
+      "hit",
+      "removed",
+      "orrery",
+      "no_omnath"
+    ],
+    "pairs_per_scenario": 128,
+    "positive_cells": [],
+    "reinstatement_valid": true
+  }
+]
