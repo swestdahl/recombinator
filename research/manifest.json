@@ -32,7 +32,7 @@
       "candidate_membership": {
         "entry": "qs-001/candidate_membership.py",
         "check": "python3 -B research/qs-001/candidate_membership.py PATH_TO_QS_DATA_002_SNAPSHOT",
-        "status": "pending review; connector equivalent executed; Python replay pending",
+        "status": "Python replay passed, pending review",
         "expected": {
           "rows": 6,
           "decks": 4,
@@ -41,7 +41,7 @@
           "repeatable": 2,
           "one_shot": 1
         },
-        "next": "Adjudicate PC-001.165/.166 face selectors and random choice attribution; do not promote candidate rows to events."
+        "next": "See face_membership.py and faces.json. Random attribution remains separate."
       }
     },
     "REC-001": {
