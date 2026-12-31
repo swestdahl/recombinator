@@ -13,6 +13,8 @@ Resolve main and retain its SHA. Use [manifest.json](manifest.json) for paths re
 
 ## Guidelight interruption control
 
+Pending PR #11: [Macabre controls](gp-001/checkpoint-2026-12-31.json), run `node research/gp-001/macabre-control.js`. Five outcome cases and two rejected selections; pinned card identity and reachable prefix. No recurrence claim.
+
 [GP-001 follow-up](gp-001/crypt_target.py) runs with `python3 -B research/gp-001/crypt_target.py PATH_TO_QS_DATA_002_SNAPSHOT`. PR #9 correction retained. Recheck one-mana loss and voluntary preservation. Pass priority on Diver, then compare five continuations. Sacrificing Ornithopter before Crypt resolves, after resolution before Diver dies, or after the targetless trigger leaves four mana but puts it in exile, hand or graveyard respectively. Opponent owns Crypt. No retargeting. Next compare selective exile.
 
 Run `python3 -B research/gp-001/crypt_windows.py`. Use the four Oracle IDs in the script with the pinned Fingerprint QS-DATA-002.1 cards and [November 6 rules](https://media.wizards.com/2026/downloads/MagicCompRules%2020261106.txt) 117, 302.1, 400.7, 601.2, 603.3d, 605.3b and 608.2b. B, G, H, S and E denote battlefield, graveyard, hand, stack and exile. The number increments on each zone change.
