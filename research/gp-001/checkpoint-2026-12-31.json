@@ -1,0 +1,705 @@
+{
+  "status": "executed bounded model, pending review",
+  "main": "a40c0472b6c995ffb9329147210b6ebb76970694",
+  "fingerprint": "e3c6891a251d6ede95608f2a00171efa3f2ea196",
+  "prior": "08e66452040dc0d774a1345b9fb217372a1c026b",
+  "source": "f76452c66c0274624dfc2bf788f88e6df42267de",
+  "review": "PR9 seed 3a2975efeb21ff860958a29c1ac74664e8f92be0; explicit passes, one mana loss, locked targets; PR11 pending",
+  "card": {
+    "oracle_id": "c7d8beb6-472c-4758-9876-e8cbf98f4f72",
+    "blob": "bb17c5fdb2f6d99edd8abf18affd0243d1a48276",
+    "name_index_blob": "6d92efdb25e0564ae45b973d29bfa233e4a1f14a"
+  },
+  "assumptions": "Same accepted main-phase prefix, replace Crypt with opponent Faerie in hand, add battlefield Ornithopter. Altar available throughout; no other effects. No SBA changes other than trigger processing. Opponent passes except indicated activation. No restart or recurrence claimed.",
+  "results": [
+    {
+      "exiles": [],
+      "expected": [
+        4,
+        "H2",
+        "G1",
+        "G1"
+      ],
+      "actual": {
+        "mana": 4,
+        "z": {
+          "Retriever": "H2",
+          "Diver": "G4",
+          "Ornithopter": "G1",
+          "Faerie": "G1"
+        },
+        "trace": [
+          {
+            "action": "active main priority",
+            "mana": 1,
+            "z": {
+              "Retriever": "B0",
+              "Diver": "G0",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "sacrifice Retriever; lock Diver",
+            "mana": 3,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "G0",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": [
+              "return Diver.G0"
+            ]
+          },
+          {
+            "action": "all pass; return Diver",
+            "mana": 3,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "H1",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "cast Diver",
+            "mana": 0,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "S2",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": [
+              "Diver spell"
+            ]
+          },
+          {
+            "action": "all pass; resolve Diver",
+            "mana": 0,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "B3",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "sacrifice Ornithopter",
+            "mana": 2,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "B3",
+              "Ornithopter": "G1",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "sacrifice Diver; lock target",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "G4",
+              "Ornithopter": "G1",
+              "Faerie": "H0"
+            },
+            "stack": [
+              "return Retriever.G1"
+            ]
+          },
+          {
+            "action": "active passes; opponent discards Faerie; targets selected",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "G4",
+              "Ornithopter": "G1",
+              "Faerie": "G1"
+            },
+            "stack": [
+              "return Retriever.G1",
+              "Macabre "
+            ]
+          },
+          {
+            "action": "all pass; exile simultaneously",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "G4",
+              "Ornithopter": "G1",
+              "Faerie": "G1"
+            },
+            "stack": [
+              "return Retriever.G1"
+            ]
+          },
+          {
+            "action": "all pass; resolve or fail locked return",
+            "mana": 4,
+            "z": {
+              "Retriever": "H2",
+              "Diver": "G4",
+              "Ornithopter": "G1",
+              "Faerie": "G1"
+            },
+            "stack": []
+          }
+        ]
+      }
+    },
+    {
+      "exiles": [
+        "Retriever"
+      ],
+      "expected": [
+        4,
+        "E2",
+        "G1",
+        "G1"
+      ],
+      "actual": {
+        "mana": 4,
+        "z": {
+          "Retriever": "E2",
+          "Diver": "G4",
+          "Ornithopter": "G1",
+          "Faerie": "G1"
+        },
+        "trace": [
+          {
+            "action": "active main priority",
+            "mana": 1,
+            "z": {
+              "Retriever": "B0",
+              "Diver": "G0",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "sacrifice Retriever; lock Diver",
+            "mana": 3,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "G0",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": [
+              "return Diver.G0"
+            ]
+          },
+          {
+            "action": "all pass; return Diver",
+            "mana": 3,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "H1",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "cast Diver",
+            "mana": 0,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "S2",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": [
+              "Diver spell"
+            ]
+          },
+          {
+            "action": "all pass; resolve Diver",
+            "mana": 0,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "B3",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "sacrifice Ornithopter",
+            "mana": 2,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "B3",
+              "Ornithopter": "G1",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "sacrifice Diver; lock target",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "G4",
+              "Ornithopter": "G1",
+              "Faerie": "H0"
+            },
+            "stack": [
+              "return Retriever.G1"
+            ]
+          },
+          {
+            "action": "active passes; opponent discards Faerie; targets selected",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "G4",
+              "Ornithopter": "G1",
+              "Faerie": "G1"
+            },
+            "stack": [
+              "return Retriever.G1",
+              "Macabre Retriever"
+            ]
+          },
+          {
+            "action": "all pass; exile simultaneously",
+            "mana": 4,
+            "z": {
+              "Retriever": "E2",
+              "Diver": "G4",
+              "Ornithopter": "G1",
+              "Faerie": "G1"
+            },
+            "stack": [
+              "return Retriever.G1"
+            ]
+          },
+          {
+            "action": "all pass; resolve or fail locked return",
+            "mana": 4,
+            "z": {
+              "Retriever": "E2",
+              "Diver": "G4",
+              "Ornithopter": "G1",
+              "Faerie": "G1"
+            },
+            "stack": []
+          }
+        ]
+      }
+    },
+    {
+      "exiles": [
+        "Ornithopter"
+      ],
+      "expected": [
+        4,
+        "H2",
+        "E2",
+        "G1"
+      ],
+      "actual": {
+        "mana": 4,
+        "z": {
+          "Retriever": "H2",
+          "Diver": "G4",
+          "Ornithopter": "E2",
+          "Faerie": "G1"
+        },
+        "trace": [
+          {
+            "action": "active main priority",
+            "mana": 1,
+            "z": {
+              "Retriever": "B0",
+              "Diver": "G0",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "sacrifice Retriever; lock Diver",
+            "mana": 3,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "G0",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": [
+              "return Diver.G0"
+            ]
+          },
+          {
+            "action": "all pass; return Diver",
+            "mana": 3,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "H1",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "cast Diver",
+            "mana": 0,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "S2",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": [
+              "Diver spell"
+            ]
+          },
+          {
+            "action": "all pass; resolve Diver",
+            "mana": 0,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "B3",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "sacrifice Ornithopter",
+            "mana": 2,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "B3",
+              "Ornithopter": "G1",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "sacrifice Diver; lock target",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "G4",
+              "Ornithopter": "G1",
+              "Faerie": "H0"
+            },
+            "stack": [
+              "return Retriever.G1"
+            ]
+          },
+          {
+            "action": "active passes; opponent discards Faerie; targets selected",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "G4",
+              "Ornithopter": "G1",
+              "Faerie": "G1"
+            },
+            "stack": [
+              "return Retriever.G1",
+              "Macabre Ornithopter"
+            ]
+          },
+          {
+            "action": "all pass; exile simultaneously",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "G4",
+              "Ornithopter": "E2",
+              "Faerie": "G1"
+            },
+            "stack": [
+              "return Retriever.G1"
+            ]
+          },
+          {
+            "action": "all pass; resolve or fail locked return",
+            "mana": 4,
+            "z": {
+              "Retriever": "H2",
+              "Diver": "G4",
+              "Ornithopter": "E2",
+              "Faerie": "G1"
+            },
+            "stack": []
+          }
+        ]
+      }
+    },
+    {
+      "exiles": [
+        "Retriever",
+        "Ornithopter"
+      ],
+      "expected": [
+        4,
+        "E2",
+        "E2",
+        "G1"
+      ],
+      "actual": {
+        "mana": 4,
+        "z": {
+          "Retriever": "E2",
+          "Diver": "G4",
+          "Ornithopter": "E2",
+          "Faerie": "G1"
+        },
+        "trace": [
+          {
+            "action": "active main priority",
+            "mana": 1,
+            "z": {
+              "Retriever": "B0",
+              "Diver": "G0",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "sacrifice Retriever; lock Diver",
+            "mana": 3,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "G0",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": [
+              "return Diver.G0"
+            ]
+          },
+          {
+            "action": "all pass; return Diver",
+            "mana": 3,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "H1",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "cast Diver",
+            "mana": 0,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "S2",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": [
+              "Diver spell"
+            ]
+          },
+          {
+            "action": "all pass; resolve Diver",
+            "mana": 0,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "B3",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "sacrifice Ornithopter",
+            "mana": 2,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "B3",
+              "Ornithopter": "G1",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "sacrifice Diver; lock target",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "G4",
+              "Ornithopter": "G1",
+              "Faerie": "H0"
+            },
+            "stack": [
+              "return Retriever.G1"
+            ]
+          },
+          {
+            "action": "active passes; opponent discards Faerie; targets selected",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "G4",
+              "Ornithopter": "G1",
+              "Faerie": "G1"
+            },
+            "stack": [
+              "return Retriever.G1",
+              "Macabre Retriever,Ornithopter"
+            ]
+          },
+          {
+            "action": "all pass; exile simultaneously",
+            "mana": 4,
+            "z": {
+              "Retriever": "E2",
+              "Diver": "G4",
+              "Ornithopter": "E2",
+              "Faerie": "G1"
+            },
+            "stack": [
+              "return Retriever.G1"
+            ]
+          },
+          {
+            "action": "all pass; resolve or fail locked return",
+            "mana": 4,
+            "z": {
+              "Retriever": "E2",
+              "Diver": "G4",
+              "Ornithopter": "E2",
+              "Faerie": "G1"
+            },
+            "stack": []
+          }
+        ]
+      }
+    },
+    {
+      "exiles": null,
+      "expected": [
+        4,
+        "H2",
+        "G1",
+        "H0"
+      ],
+      "actual": {
+        "mana": 4,
+        "z": {
+          "Retriever": "H2",
+          "Diver": "G4",
+          "Ornithopter": "G1",
+          "Faerie": "H0"
+        },
+        "trace": [
+          {
+            "action": "active main priority",
+            "mana": 1,
+            "z": {
+              "Retriever": "B0",
+              "Diver": "G0",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "sacrifice Retriever; lock Diver",
+            "mana": 3,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "G0",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": [
+              "return Diver.G0"
+            ]
+          },
+          {
+            "action": "all pass; return Diver",
+            "mana": 3,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "H1",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "cast Diver",
+            "mana": 0,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "S2",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": [
+              "Diver spell"
+            ]
+          },
+          {
+            "action": "all pass; resolve Diver",
+            "mana": 0,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "B3",
+              "Ornithopter": "B0",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "sacrifice Ornithopter",
+            "mana": 2,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "B3",
+              "Ornithopter": "G1",
+              "Faerie": "H0"
+            },
+            "stack": []
+          },
+          {
+            "action": "sacrifice Diver; lock target",
+            "mana": 4,
+            "z": {
+              "Retriever": "G1",
+              "Diver": "G4",
+              "Ornithopter": "G1",
+              "Faerie": "H0"
+            },
+            "stack": [
+              "return Retriever.G1"
+            ]
+          },
+          {
+            "action": "all pass; resolve or fail locked return",
+            "mana": 4,
+            "z": {
+              "Retriever": "H2",
+              "Diver": "G4",
+              "Ornithopter": "G1",
+              "Faerie": "H0"
+            },
+            "stack": []
+          }
+        ]
+      }
+    }
+  ],
+  "rejected": 2,
+  "reproduce": "node research/gp-001/macabre-control.js",
+  "limitations": "Rules inherited from accepted prefix, no fresh full CR authentication or full verifier. Model tracks relevant objects only; opponent mana unchanged.",
+  "next": "Compare restart by recasting returned Retriever for two and recovering Diver; test opponent targeting Diver instead."
+}
