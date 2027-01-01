@@ -47,11 +47,13 @@ def trial(when, spend):
     def cash():
         move("Ornithopter", "B", "G", "Altar with priority", 2)
 
+    trace.append(dict(action="Crypt controller passes priority", mana=m, objects=z.copy()))
     if when == "before":
         cash()  # opponent passed after Crypt activation
     for name in ("Retriever", "Ornithopter"):
         if z[name][0] == "G":
-            move(name, "G", "E", "All pass; Crypt resolves (same exile event)")
+            z[name] = "E" + str(int(z[name][1:]) + 1)
+    trace.append(dict(action="All pass; Crypt resolves simultaneously", mana=m, objects=z.copy()))
     move("Diver", "S", "B", "All pass on Diver; active player gets priority")
     if when == "after":
         cash()
