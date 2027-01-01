@@ -256,6 +256,12 @@ def formats():
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Do not disable assertions")
+    import acceptance_checks
+    acceptance_checks.verify()
+    for script in ("crypt_windows.py", "../qs-001/test_omega.py"):
+        subprocess.run([sys.executable, "-B", gp / script], check=True, stdout=subprocess.DEVNULL)
+    for script in ("macabre-control.js", "selective-exile-control.js"):
+        subprocess.run(["node", gp / script], check=True, stdout=subprocess.DEVNULL)
     original()
     formats()
     stock()

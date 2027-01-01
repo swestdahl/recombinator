@@ -6,3 +6,4 @@
 4. Publish the smallest reproducible change with source revisions, commands, assumptions, controls and unresolved questions. Keep raw downloads and credentials out of Git. Update the index for new entry points.
 5. Run python3 -B research/verify.py with Node available. Check downstream references including Fingerprint and scheduled research before moving files. Record unavailable checks separately.
 6. Review the diff and current remote heads. Integrate accepted work promptly through a reviewed PR when authorized. Verify ancestry, record limitations and retire obsolete scratch material only after checking consumers. Keep historical evidence accessible by commit.
+7. Resolve research/acceptance-ledger.json at the fetched main SHA. Follow the manifest accepted_pr for each project. Append review decisions with pinned evidence, actual results and remaining limits. Keep earlier events and acceptance.json intact. Never infer acceptance from a draft or a passing automation.

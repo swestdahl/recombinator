@@ -1,4 +1,5 @@
 {
+  "acceptance_ledger": "acceptance-ledger.json",
   "integration": "c7bd8576f703307166ab06e90c401c812c55a8bc",
   "path_base": "research/",
   "external": {
@@ -11,6 +12,7 @@
   },
   "projects": {
     "QS-001": {
+      "accepted_pr": 12,
       "title": "Quantum Deckbuilding generator coverage",
       "status": "bounded",
       "scope": "Paper historical links and all snapshot candidate rows",
@@ -37,7 +39,7 @@
       "candidate_membership": {
         "entry": "qs-001/candidate_membership.py",
         "check": "python3 -B research/qs-001/candidate_membership.py PATH_TO_QS_DATA_002_SNAPSHOT",
-        "status": "Python replay passed, pending review",
+        "status": "Bounded membership replay accepted",
         "expected": {
           "rows": 6,
           "decks": 4,
@@ -229,6 +231,7 @@
       "open_question": "Which printing and execution gaps remain?"
     },
     "GP-001": {
+      "accepted_pr": 11,
       "title": "Guidelight Engine Assembly",
       "status": "bounded",
       "scope": "Crypt timing and earlier startup and valuation controls",
@@ -252,7 +255,7 @@
       "follow_up": "gp-001/crypt_target.py",
       "follow_up_check": "python3 -B research/gp-001/crypt_target.py PATH_TO_QS_DATA_002_SNAPSHOT",
       "limitations": "One exchange with no additional targets or triggers",
-      "open_question": "Compare post-Macabre restart and targeting Diver; pending review."
+      "open_question": "Compare one recast after exiling Diver alone versus Retriever alone."
     }
   }
 }

@@ -1,0 +1,546 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "project": "PC-001",
+      "pr": 1,
+      "submission": null,
+      "corrective_commits": [],
+      "accepted_head": "67085d506865e6065f8f89015759e47641de0bb6",
+      "integration": "c7bd8576f703307166ab06e90c401c812c55a8bc",
+      "status": "accepted",
+      "evidence": {
+        "recombinator": "67085d506865e6065f8f89015759e47641de0bb6"
+      },
+      "files": [
+        "acceptance.json",
+        "v2/pc-001-phase2-reconciliation-v3.md"
+      ],
+      "finding": "Inventory reconciliation via #6",
+      "defects": "Review details unreconstructed",
+      "corrections": null,
+      "lesson": "Use acceptance.json for provenance and consult the dated project report for scope.",
+      "regression": [
+        "python3 -B research/verify.py"
+      ],
+      "tests": [
+        {
+          "command": "python3 -B research/verify.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 combined replay at cd6b781c15927a8123d230d25a7792a05515ecd5"
+        }
+      ],
+      "unavailable": [
+        "Original AAA PDF"
+      ],
+      "limitations": "Bounded to listed evidence.",
+      "history_gap": "Original submission and individual review chronology unreconstructed. Cumulative provenance in acceptance.json. Current suite does not certify historical execution.",
+      "next_investigation": "Recheck dated limitations before extending this cohort."
+    },
+    {
+      "project": "BR-001",
+      "pr": 2,
+      "submission": null,
+      "corrective_commits": [],
+      "accepted_head": "f41d64b1c637a27a83aa57001819dbdba5fa69ab",
+      "integration": "c7bd8576f703307166ab06e90c401c812c55a8bc",
+      "status": "accepted",
+      "evidence": {
+        "recombinator": "f41d64b1c637a27a83aa57001819dbdba5fa69ab"
+      },
+      "files": [
+        "acceptance.json",
+        "v2/BR-001.md"
+      ],
+      "finding": "December stock screen via #6",
+      "defects": "Review details unreconstructed",
+      "corrections": null,
+      "lesson": "Use acceptance.json for provenance and consult the dated project report for scope.",
+      "regression": [
+        "python3 -B research/verify.py"
+      ],
+      "tests": [
+        {
+          "command": "python3 -B research/verify.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 combined replay at cd6b781c15927a8123d230d25a7792a05515ecd5"
+        }
+      ],
+      "unavailable": [
+        "Original AAA PDF"
+      ],
+      "limitations": "Bounded to listed evidence.",
+      "history_gap": "Original submission and individual review chronology unreconstructed. Cumulative provenance in acceptance.json. Current suite does not certify historical execution.",
+      "next_investigation": "Recheck dated limitations before extending this cohort."
+    },
+    {
+      "project": "BR-001B",
+      "pr": 3,
+      "submission": null,
+      "corrective_commits": [],
+      "accepted_head": "4367ba5bd2fb7767fd5b7c041ae43da7b1185c4f",
+      "integration": "c7bd8576f703307166ab06e90c401c812c55a8bc",
+      "status": "accepted",
+      "evidence": {
+        "recombinator": "4367ba5bd2fb7767fd5b7c041ae43da7b1185c4f"
+      },
+      "files": [
+        "acceptance.json",
+        "v2/br-001b/README.md"
+      ],
+      "finding": "Assisted route classification via #6",
+      "defects": "Review details unreconstructed",
+      "corrections": null,
+      "lesson": "Use acceptance.json for provenance and consult the dated project report for scope.",
+      "regression": [
+        "python3 -B research/verify.py"
+      ],
+      "tests": [
+        {
+          "command": "python3 -B research/verify.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 combined replay at cd6b781c15927a8123d230d25a7792a05515ecd5"
+        }
+      ],
+      "unavailable": [
+        "Original AAA PDF"
+      ],
+      "limitations": "Bounded to listed evidence.",
+      "history_gap": "Original submission and individual review chronology unreconstructed. Cumulative provenance in acceptance.json. Current suite does not certify historical execution.",
+      "next_investigation": "Recheck dated limitations before extending this cohort."
+    },
+    {
+      "project": "BR-001C",
+      "pr": 4,
+      "submission": null,
+      "corrective_commits": [],
+      "accepted_head": "41de64b11ce391126cd3ee2d891823b33611a27a",
+      "integration": "c7bd8576f703307166ab06e90c401c812c55a8bc",
+      "status": "accepted",
+      "evidence": {
+        "recombinator": "41de64b11ce391126cd3ee2d891823b33611a27a"
+      },
+      "files": [
+        "acceptance.json",
+        "v2/br-001c/README.md"
+      ],
+      "finding": "Separate provisional cohort via #6",
+      "defects": "Review details unreconstructed",
+      "corrections": null,
+      "lesson": "Use acceptance.json for provenance and consult the dated project report for scope.",
+      "regression": [
+        "python3 -B research/verify.py"
+      ],
+      "tests": [
+        {
+          "command": "python3 -B research/verify.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 combined replay at cd6b781c15927a8123d230d25a7792a05515ecd5"
+        }
+      ],
+      "unavailable": [
+        "Original AAA PDF"
+      ],
+      "limitations": "Bounded to listed evidence.",
+      "history_gap": "Original submission and individual review chronology unreconstructed. Cumulative provenance in acceptance.json. Current suite does not certify historical execution.",
+      "next_investigation": "Recheck dated limitations before extending this cohort."
+    },
+    {
+      "project": "BR-002",
+      "pr": 5,
+      "submission": null,
+      "corrective_commits": [],
+      "accepted_head": "ff1a328911dd85e4274b13ae18b7f0369c20147f",
+      "integration": "c7bd8576f703307166ab06e90c401c812c55a8bc",
+      "status": "accepted",
+      "evidence": {
+        "recombinator": "ff1a328911dd85e4274b13ae18b7f0369c20147f"
+      },
+      "files": [
+        "acceptance.json",
+        "v2/br-002/README.md"
+      ],
+      "finding": "Restoration distinguished from conversion via #6",
+      "defects": "Review details unreconstructed",
+      "corrections": null,
+      "lesson": "Use acceptance.json for provenance and consult the dated project report for scope.",
+      "regression": [
+        "python3 -B research/verify.py"
+      ],
+      "tests": [
+        {
+          "command": "python3 -B research/verify.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 combined replay at cd6b781c15927a8123d230d25a7792a05515ecd5"
+        }
+      ],
+      "unavailable": [
+        "Original AAA PDF"
+      ],
+      "limitations": "Bounded to listed evidence.",
+      "history_gap": "Original submission and individual review chronology unreconstructed. Cumulative provenance in acceptance.json. Current suite does not certify historical execution.",
+      "next_investigation": "Recheck dated limitations before extending this cohort."
+    },
+    {
+      "project": "REC-INTEGRATION-001",
+      "pr": 6,
+      "submission": null,
+      "corrective_commits": [],
+      "accepted_head": "faeb660e2d1ed02175b09cfbfff85abbd82d188c",
+      "integration": "c7bd8576f703307166ab06e90c401c812c55a8bc",
+      "status": "accepted",
+      "evidence": {
+        "recombinator": "faeb660e2d1ed02175b09cfbfff85abbd82d188c"
+      },
+      "files": [
+        "acceptance.json",
+        "XRA-003.md",
+        "verify.py"
+      ],
+      "finding": "Cumulative PC, BR, XRA and GP intake including non-PR heads in acceptance.json",
+      "defects": "Individual reviews unreconstructed",
+      "corrections": null,
+      "lesson": "Use acceptance.json for provenance and consult the dated project report for scope.",
+      "regression": [
+        "python3 -B research/verify.py"
+      ],
+      "tests": [
+        {
+          "command": "python3 -B research/verify.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 combined replay at cd6b781c15927a8123d230d25a7792a05515ecd5"
+        }
+      ],
+      "unavailable": [
+        "Original AAA PDF"
+      ],
+      "limitations": "Bounded to listed evidence.",
+      "history_gap": "Original submission and individual review chronology unreconstructed. Cumulative provenance in acceptance.json. Current suite does not certify historical execution.",
+      "next_investigation": "Verify original AAA bytes if supplied."
+    },
+    {
+      "project": "REC-HOUSEKEEPING-001",
+      "pr": 7,
+      "submission": "6059290b595958719fa66812c8e5c6529491b2e8",
+      "corrective_commits": [],
+      "accepted_head": "6059290b595958719fa66812c8e5c6529491b2e8",
+      "integration": "863211de215307393f0b1f91457a13c983c7b66d",
+      "status": "accepted",
+      "evidence": {
+        "recombinator": "6059290b595958719fa66812c8e5c6529491b2e8"
+      },
+      "files": [
+        "README.md",
+        "manifest.json"
+      ],
+      "finding": "Research index and queue retirement",
+      "defects": "Obsolete work lists",
+      "corrections": "Use immutable queue links",
+      "lesson": "Use immutable queue links",
+      "regression": [
+        "python3 -B research/verify.py"
+      ],
+      "tests": [
+        {
+          "command": "python3 -B research/verify.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 combined replay at cd6b781c15927a8123d230d25a7792a05515ecd5"
+        }
+      ],
+      "unavailable": [
+        "Original AAA PDF"
+      ],
+      "limitations": "Bounded to listed evidence.",
+      "history_gap": "Historical test log unavailable. Current suite replay only.",
+      "next_investigation": "Check downstream references before retirement."
+    },
+    {
+      "project": "QS-001",
+      "pr": 8,
+      "submission": "bed953c33099b6ee1094929f07b25a804854ed25",
+      "corrective_commits": [
+        "e2fd9ab9574c5fd990a12ca9f0ea44163abd28dc"
+      ],
+      "accepted_head": "e2fd9ab9574c5fd990a12ca9f0ea44163abd28dc",
+      "integration": "cc4cce46313354b0999f22dd6898061fa443da7f",
+      "status": "accepted",
+      "evidence": {
+        "recombinator": "e2fd9ab9574c5fd990a12ca9f0ea44163abd28dc",
+        "fingerprint": "e3c6891a251d6ede95608f2a00171efa3f2ea196"
+      },
+      "files": [
+        "qs-001/coverage.py"
+      ],
+      "finding": "166 unique links, strict hits 59/29",
+      "defects": "Mixed links can inflate coverage",
+      "corrections": "Count all observations before singleton filtering",
+      "lesson": "Count all observations before singleton filtering",
+      "regression": [
+        "python3 -B research/qs-001/coverage.py \"$S\""
+      ],
+      "tests": [
+        {
+          "command": "python3 -B research/qs-001/coverage.py \"$S\"",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 focused replay"
+        },
+        {
+          "command": "python3 -B research/verify.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 combined replay at cd6b781c15927a8123d230d25a7792a05515ecd5"
+        }
+      ],
+      "unavailable": [
+        "Original AAA PDF"
+      ],
+      "limitations": "Bounded to listed evidence.",
+      "history_gap": null,
+      "next_investigation": "Compare excluded edition pairs."
+    },
+    {
+      "project": "GP-001",
+      "pr": 9,
+      "submission": "8c6547bae654567cd19c5e9d46535adadcdeb607",
+      "corrective_commits": [
+        "3a2975efeb21ff860958a29c1ac74664e8f92be0"
+      ],
+      "accepted_head": "3a2975efeb21ff860958a29c1ac74664e8f92be0",
+      "integration": "a40c0472b6c995ffb9329147210b6ebb76970694",
+      "status": "accepted",
+      "evidence": {
+        "recombinator": "3a2975efeb21ff860958a29c1ac74664e8f92be0",
+        "fingerprint": "e3c6891a251d6ede95608f2a00171efa3f2ea196"
+      },
+      "files": [
+        "gp-001/crypt_windows.py"
+      ],
+      "finding": "1+2-3+2-2=0. Orientation restored at a loss of one mana. Early Crypt strands both with three mana.",
+      "defects": "Priority and voluntary sacrifice were underspecified",
+      "corrections": "Require a pass before return interruption and distinguish keeping Diver from sacrificing for two",
+      "lesson": "Require a pass before return interruption and distinguish keeping Diver from sacrificing for two",
+      "regression": [
+        "python3 -B research/gp-001/crypt_windows.py"
+      ],
+      "tests": [
+        {
+          "command": "python3 -B research/gp-001/crypt_windows.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 focused replay"
+        },
+        {
+          "command": "python3 -B research/verify.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 combined replay at cd6b781c15927a8123d230d25a7792a05515ecd5"
+        }
+      ],
+      "unavailable": [
+        "Original AAA PDF"
+      ],
+      "limitations": "Bounded to listed evidence.",
+      "history_gap": null,
+      "next_investigation": "Compare another artifact target."
+    },
+    {
+      "project": "QS-001",
+      "pr": 10,
+      "submission": "a9f34322dc106652b34d79780dff703e3c4c5cf0",
+      "corrective_commits": [],
+      "accepted_head": "dc8e0a23f0a69c0a7ad3bdb0fc179702bea8869d",
+      "integration": "fa11eaeec2119181af6b37685dc7b85c2dee621f",
+      "status": "accepted",
+      "evidence": {
+        "recombinator": "dc8e0a23f0a69c0a7ad3bdb0fc179702bea8869d",
+        "fingerprint": "e3c6891a251d6ede95608f2a00171efa3f2ea196"
+      },
+      "files": [
+        "qs-001/edition_pairs.py",
+        "qs-001/candidate_membership.py"
+      ],
+      "finding": "12 paired IDs across 24 editions, six candidate rows in four decks. Two sensitivity additions only.",
+      "defects": null,
+      "corrections": null,
+      "lesson": "No promotion into strict coverage.",
+      "regression": [
+        "python3 -B research/qs-001/edition_pairs.py \"$S\"",
+        "python3 -B research/qs-001/candidate_membership.py \"$S\""
+      ],
+      "tests": [
+        {
+          "command": "python3 -B research/qs-001/edition_pairs.py \"$S\"",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 focused replay"
+        },
+        {
+          "command": "python3 -B research/qs-001/candidate_membership.py \"$S\"",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 focused replay"
+        },
+        {
+          "command": "python3 -B research/verify.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 combined replay at cd6b781c15927a8123d230d25a7792a05515ecd5"
+        }
+      ],
+      "unavailable": [
+        "Original AAA PDF"
+      ],
+      "limitations": "No promotion into strict coverage.",
+      "history_gap": null,
+      "next_investigation": "Verify six physical face selectors."
+    },
+    {
+      "project": "GP-001",
+      "pr": 11,
+      "submission": "ac96560b94885920dd01ba789b17cab1ab010c4e",
+      "corrective_commits": [
+        "0da086403d4343bad09820740466a8b84f241ac7"
+      ],
+      "accepted_head": "0da086403d4343bad09820740466a8b84f241ac7",
+      "integration": "cd6b781c15927a8123d230d25a7792a05515ecd5",
+      "status": "accepted",
+      "evidence": {
+        "recombinator": "0da086403d4343bad09820740466a8b84f241ac7",
+        "fingerprint": "e3c6891a251d6ede95608f2a00171efa3f2ea196"
+      },
+      "files": [
+        "gp-001/crypt_target.py",
+        "gp-001/selective-exile-control.js",
+        "gp-001/macabre-control.js",
+        "gp-001/checkpoint-2026-12-28.json",
+        "gp-001/checkpoint-2026-12-31.json"
+      ],
+      "finding": "Crypt sweeps current graveyard only. Before, after and late sacrifices end with four mana but Ornithopter exiled, returned and stranded respectively. Keeping Diver retains recovery at two. Macabre discards even for zero targets. Exiling the locked object defeats return even with another available. Keeping both bodies leaves zero. With Retriever locked, no activation or zero targets returns it, Ornithopter alone also permits return, and Retriever alone or both prevent return. Each ends with four mana.",
+      "defects": "Self-target accepted, Crypt showed intermediate state and Macabre did not distinguish selection before payment.",
+      "corrections": "Validate another artifact, record one sweep, lock up to two distinct graveyard objects before discard. Reject duplicates and excess.",
+      "lesson": "An effect that removes a locked target cannot redirect the trigger. Equal floating mana can leave different recovery options.",
+      "regression": [
+        "python3 -B research/gp-001/crypt_target.py \"$S\"",
+        "node research/gp-001/selective-exile-control.js",
+        "node research/gp-001/macabre-control.js"
+      ],
+      "tests": [
+        {
+          "command": "python3 -B research/gp-001/crypt_target.py \"$S\"",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 focused replay"
+        },
+        {
+          "command": "node research/gp-001/selective-exile-control.js",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 focused replay"
+        },
+        {
+          "command": "node research/gp-001/macabre-control.js",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 focused replay"
+        },
+        {
+          "command": "python3 -B research/verify.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 combined replay at cd6b781c15927a8123d230d25a7792a05515ecd5"
+        }
+      ],
+      "unavailable": [
+        "Original AAA PDF"
+      ],
+      "limitations": "Generic selective exile is conditional arithmetic. Macabre card text verified under stipulated priority and starting state. No authenticated startup, loop or payoff.",
+      "history_gap": null,
+      "next_investigation": "Compare one recast and sacrifice after exiling Diver alone versus Retriever alone. Track remaining legal targets.",
+      "snapshot_sha256": {
+        "cards/d0.jsonl": "3fe70257427b25e998d6b67941436fb5835f9d510384aedd35e0db877b3b79b5",
+        "cards/08.jsonl": "6bbe31ffa9fd9b253024648ae4ac69c6161f777cc4cbf55c8f0552958b4ae231",
+        "cards/4d.jsonl": "e969b9e38b26fae8293fe5e23e6947cbaf1556a04e6336bd5361c8983a1cad75",
+        "cards/15.jsonl": "5ec368aab7323c30cd968f2c8b749cf7e89db659bef432bbde4417b309e19bfb",
+        "cards/a3.jsonl": "16d1f45ca4586edfe619f19bd6663b88e0cef703b488d788853d65d5984b1dce",
+        "cards/c7.jsonl": "e2db4821713d0d81e4dfa82eafb814c201295afaab5a1a5c11f5ba08891f153d"
+      }
+    },
+    {
+      "project": "QS-001",
+      "pr": 12,
+      "submission": "99e11bd434ed0563cc6de6536b3f4451aff2506a",
+      "corrective_commits": [],
+      "accepted_head": "dfc2c2becd381a5b8d819e0e137d1fa4b72267ab",
+      "integration": "49109eec6711def17579659058f4723516336c9e",
+      "status": "accepted",
+      "evidence": {
+        "recombinator": "dfc2c2becd381a5b8d819e0e137d1fa4b72267ab",
+        "fingerprint": "e3c6891a251d6ede95608f2a00171efa3f2ea196"
+      },
+      "files": [
+        "qs-001/face_membership.py",
+        "qs-001/faces.json",
+        "qs-001/README.md",
+        "qs-001/results.json",
+        "qs-001/test_omega.py"
+      ],
+      "finding": "Six face selectors confirmed. Reconstructed v0.5 control paid 227/384, Muse 384 and zero on immediate removal. Five basics fail double green.",
+      "defects": null,
+      "corrections": null,
+      "lesson": "Original exports unauthenticated. Conditional payment only. Release discrepancy unresolved.",
+      "regression": [
+        "python3 -B research/qs-001/face_membership.py \"$S\"",
+        "python3 -B research/qs-001/deck_validate.py \"$S\"",
+        "python3 -B research/qs-001/modal_eligibility.py",
+        "python3 -B research/qs-001/deck_validate.py",
+        "python3 -B research/qs-001/mana_accounting.py",
+        "python3 -B research/qs-001/omega_compare.py",
+        "python3 -B research/qs-001/cut_ledger.py",
+        "python3 -B research/qs-001/test_omega.py"
+      ],
+      "tests": [
+        {
+          "command": "python3 -B research/qs-001/face_membership.py \"$S\"",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 focused replay"
+        },
+        {
+          "command": "python3 -B research/qs-001/deck_validate.py \"$S\"",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 focused replay"
+        },
+        {
+          "command": "python3 -B research/qs-001/modal_eligibility.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 focused replay"
+        },
+        {
+          "command": "python3 -B research/qs-001/deck_validate.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 focused replay"
+        },
+        {
+          "command": "python3 -B research/qs-001/mana_accounting.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 focused replay"
+        },
+        {
+          "command": "python3 -B research/qs-001/omega_compare.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 focused replay"
+        },
+        {
+          "command": "python3 -B research/qs-001/cut_ledger.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 focused replay"
+        },
+        {
+          "command": "python3 -B research/qs-001/test_omega.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 focused replay"
+        },
+        {
+          "command": "python3 -B research/verify.py",
+          "result": "pass",
+          "scope": "REC-QUALITY-001 combined replay at cd6b781c15927a8123d230d25a7792a05515ecd5"
+        }
+      ],
+      "unavailable": [
+        "Original AAA PDF"
+      ],
+      "limitations": "Original exports unauthenticated. Conditional payment only. Release discrepancy unresolved.",
+      "history_gap": null,
+      "next_investigation": "Replay one reversed cut against its lost role before adopting any substitution."
+    }
+  ]
+}
