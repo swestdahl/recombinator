@@ -1,0 +1,12 @@
+{
+  "seed": 12292026,
+  "pairs_per_cell": 128,
+  "scenarios": ["normal", "hit", "removed", "orrery", "no_omnath"],
+  "lost": {
+    "Harrow": ["instant basic land search", "multiple land entries"],
+    "Sublime Epiphany": ["ability counter", "spell counter", "creature copy"],
+    "Fiery Confluence": ["sweeper", "artifact removal", "opponent damage"],
+    "Cryptic Command": ["spell counter", "bounce", "team tap"],
+    "Regrowth": ["return any graveyard card to hand"]
+  }
+}

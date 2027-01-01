@@ -1,0 +1,84 @@
+{
+  "PC-001.165": [
+    [
+      "fae36da0-bf9c-484f-b2fe-dd8ab2effc5c",
+      "0e48e154-a1e0-49c8-888a-a1f6b568aa39",
+      "2129",
+      "70606f48-60ee-5556-8983-4438ce484afa",
+      "353c0c77-a388-535f-8297-fc3cd73ee272",
+      "adventure",
+      "conflict",
+      [
+        "Virtue of Persistence",
+        "Locthwain Scorn"
+      ]
+    ]
+  ],
+  "PC-001.166": [
+    [
+      "28c46eb7-bdfc-44b9-b7e9-b073260851f0",
+      "a129558c-45a1-441c-97f0-b70b4e9d8a56",
+      "1508",
+      "11bb434a-fbe0-55f9-8515-7c13c9030d0f",
+      "bb0d0e57-b790-50ad-8b00-7cccb9ae8e9c",
+      "reversible_card",
+      "additional",
+      [
+        "Rin and Seri, Inseparable",
+        "Rin and Seri, Inseparable"
+      ]
+    ],
+    [
+      "da72a4bc-ce6f-4b72-bc66-2ee33cfa87df",
+      "399bf36a-5901-437f-b5d3-32283cedbbcb",
+      "1509",
+      "9ed5924a-3b03-5c34-bc5b-b8c5ff1cbd0c",
+      "10c8e4d8-d935-56d9-8b50-fa565e01e1c5",
+      "reversible_card",
+      "additional",
+      [
+        "Jetmir, Nexus of Revels",
+        "Jetmir, Nexus of Revels"
+      ]
+    ],
+    [
+      "61fbaaf2-4286-4e9a-b9cb-aa31262b596a",
+      "c6fb38a7-f453-44e4-b876-6d542d6c2a85",
+      "1510",
+      "60c0a4ce-663e-5477-ab82-b8fe8e8db821",
+      "216505a2-ed88-59ed-ba05-43d9a740ec9b",
+      "reversible_card",
+      "additional",
+      [
+        "Jinnie Fay, Jetmir's Second",
+        "Jinnie Fay, Jetmir's Second"
+      ]
+    ],
+    [
+      "7246d45b-2185-4cdd-981b-5419b7d52bce",
+      "236e9bcf-ced2-4bee-8188-41dd94df02da",
+      "1511",
+      "bbe04204-3f5c-5e6f-b462-845a75d99d4d",
+      "7f608cc4-c02c-5910-b7ce-c5ca57714b85",
+      "reversible_card",
+      "additional",
+      [
+        "Anointed Procession",
+        "Anointed Procession"
+      ]
+    ],
+    [
+      "6ad8011d-3471-4369-9d68-b264cc027487",
+      "d74a72a2-d46a-41c2-a400-70571197b020",
+      "1512",
+      "2204fa4d-32e6-50b0-9339-55f668732d6f",
+      "f687278c-44b6-5605-a251-1066cabc1807",
+      "reversible_card",
+      "additional",
+      [
+        "Sol Ring",
+        "Sol Ring"
+      ]
+    ]
+  ]
+}

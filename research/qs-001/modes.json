@@ -1,0 +1,26 @@
+{
+  "rules": "https://media.wizards.com/2026/downloads/MagicCompRules%2020261106.pdf",
+  "sections": ["700.2a-g", "700.17", "707.10", "106.4", "106.6", "500.4"],
+  "extra": {
+    "SOLDIER Military Program": "3e2034ee-adc5-4a24-9605-c9722bf813c1",
+    "Umaro, Raging Yeti": "0f4350ad-dc44-4942-b097-e4033e29d659",
+    "Phoenix Down": "8cc7e418-cc5e-4aef-9757-874223fccd74"
+  },
+  "cases": [
+    ["SOLDIER Military Program",1,[1,2],true,false,1],
+    ["SOLDIER Military Program",2,[2],false,false,1],
+    ["SOLDIER Military Program",2,[1,2],false,false,0],
+    ["Phoenix Down",1,[1],false,false,1],
+    ["Phoenix Down",1,[1],false,true,0],
+    ["Phoenix Down",2,[2],false,false,0],
+    ["Umaro, Raging Yeti",1,[2],false,false,null],
+    ["Gala Greeters",1,[2],false,false,1],
+    ["Gala Greeters",1,[2],false,false,0],
+    ["Gala Greeters",2,[2],false,false,1],
+    ["Seven of Nine",1,[1],false,false,0],
+    ["Lwaxana Troi, Charming Guest",1,[1],false,false,0],
+    ["Boros Charm",1,[],false,false,0],
+    ["Boros Charm",1,[3],false,false,1],
+    ["Boros Charm",1,[3],false,true,0]
+  ]
+}

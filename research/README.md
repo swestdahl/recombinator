@@ -28,3 +28,19 @@ The [v1 queue](https://github.com/swestdahl/recombinator/blob/c7bd8576f703307166
 Use Fingerprint research/qs-data-001 for historical comparisons and research/qs-data-002 for the newer research snapshot. Resolve names by initial, cards and rulings by two Oracle ID digits, printings and fingerprints by three. Match the full ID and retain the snapshot pin. Keep comparative screens, mechanical evidence and QS hypotheses distinct.
 
 Run `python3 -B research/qs-001/coverage.py PATH_TO_QS_DATA_002_SNAPSHOT` with [Fingerprint snapshot](https://github.com/swestdahl/mtg-fingerprint/tree/e3c6891a251d6ede95608f2a00171efa3f2ea196/research/qs-data-002/snapshot). The [coverage audit](qs-001/coverage.py) checks all 208 observations including two MTGO records. Of 178 stock IDs, 166 link uniquely to paper observations, eight tie and four lack a single link. Across all observations 83 candidate rows cover 46 Oracle IDs. Black-inclusive commander identity gives 40 rows and 24 IDs. Unique historical hits are 59 and 29 respectively. Among the 59, raw stock name and quantity comparisons match 57 exactly. Check face labels on PC-001.165 and .166 before joining. Verify printing membership and ability text separately. Absence from this screen cannot rule out relevant abilities.
+
+### QS-001 replay and face membership
+
+At Recombinator a40c0472b6c995ffb9329147210b6ebb76970694 plus PR #10 dc8e0a23f0a69c0a7ad3bdb0fc179702bea8869d, use Fingerprint e3c6891a251d6ede95608f2a00171efa3f2ea196 research/qs-data-002/snapshot as S.
+Run from repository root with Python assertions enabled.
+
+```sh
+for script in edition_pairs candidate_membership face_membership; do
+    python3 -B research/qs-001/$script.py "$S" || exit 1
+done
+python3 -B research/verify.py
+```
+
+Replay passed for 12 pairs, two additional candidate decks in sensitivity only, six candidate rows across four decks and six physical slots across PC-001.165/.166. Strict 59/29 unchanged. [Face fixture](qs-001/faces.json) records Oracle ID, printing, SLD number, front and paired UUIDs, layout, source status and labels. Virtue has reciprocal Adventure references with conflicting release metadata. Five reversible pairs share printing and identity with distinct sides and UUIDs. No new slots or resolution of release dates. Optional original AAA PDF unavailable.
+
+[Omega lists, modal controls, paired mana experiments and cut ledger](qs-001/README.md)

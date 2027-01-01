@@ -1,0 +1,467 @@
+{
+  "hit": {
+    "cells": {
+      "Cryptic Command": {
+        "better": 23,
+        "delta": 23,
+        "new": "Nature's Will",
+        "tied": 105,
+        "totals": [
+          250,
+          512,
+          695,
+          256,
+          158,
+          0,
+          98
+        ],
+        "worse": 0
+      },
+      "Fiery Confluence": {
+        "better": 127,
+        "delta": 157,
+        "new": "Seedborn Muse",
+        "tied": 1,
+        "totals": [
+          384,
+          640,
+          1075,
+          1097,
+          221,
+          0,
+          876
+        ],
+        "worse": 0
+      },
+      "Harrow": {
+        "better": 18,
+        "delta": -4,
+        "new": "Bender's Waterskin",
+        "tied": 88,
+        "totals": [
+          223,
+          384,
+          613,
+          305,
+          143,
+          0,
+          162
+        ],
+        "worse": 22
+      },
+      "Regrowth": {
+        "better": 0,
+        "delta": -119,
+        "new": "Black Market Connections",
+        "tied": 20,
+        "totals": [
+          108,
+          384,
+          279,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worse": 108
+      },
+      "Sublime Epiphany": {
+        "better": 0,
+        "delta": -89,
+        "new": "Victory Chimes",
+        "tied": 39,
+        "totals": [
+          138,
+          384,
+          375,
+          384,
+          95,
+          0,
+          289
+        ],
+        "worse": 89
+      }
+    },
+    "held": [
+      227,
+      0,
+      627,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "no_omnath": {
+    "cells": {
+      "Cryptic Command": {
+        "better": 0,
+        "delta": -227,
+        "new": "Nature's Will",
+        "tied": 0,
+        "totals": [
+          0,
+          512,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worse": 128
+      },
+      "Fiery Confluence": {
+        "better": 127,
+        "delta": 157,
+        "new": "Seedborn Muse",
+        "tied": 1,
+        "totals": [
+          384,
+          640,
+          1075,
+          943,
+          0,
+          943,
+          0
+        ],
+        "worse": 0
+      },
+      "Harrow": {
+        "better": 0,
+        "delta": -73,
+        "new": "Bender's Waterskin",
+        "tied": 55,
+        "totals": [
+          154,
+          384,
+          417,
+          305,
+          0,
+          305,
+          0
+        ],
+        "worse": 73
+      },
+      "Regrowth": {
+        "better": 0,
+        "delta": -119,
+        "new": "Black Market Connections",
+        "tied": 20,
+        "totals": [
+          108,
+          384,
+          279,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worse": 108
+      },
+      "Sublime Epiphany": {
+        "better": 0,
+        "delta": -119,
+        "new": "Victory Chimes",
+        "tied": 20,
+        "totals": [
+          108,
+          384,
+          279,
+          384,
+          0,
+          384,
+          0
+        ],
+        "worse": 108
+      }
+    },
+    "held": [
+      227,
+      0,
+      627,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "normal": {
+    "cells": {
+      "Cryptic Command": {
+        "better": 0,
+        "delta": -227,
+        "new": "Nature's Will",
+        "tied": 0,
+        "totals": [
+          0,
+          512,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worse": 128
+      },
+      "Fiery Confluence": {
+        "better": 127,
+        "delta": 157,
+        "new": "Seedborn Muse",
+        "tied": 1,
+        "totals": [
+          384,
+          640,
+          1075,
+          1097,
+          221,
+          0,
+          876
+        ],
+        "worse": 0
+      },
+      "Harrow": {
+        "better": 18,
+        "delta": -4,
+        "new": "Bender's Waterskin",
+        "tied": 88,
+        "totals": [
+          223,
+          384,
+          613,
+          305,
+          143,
+          0,
+          162
+        ],
+        "worse": 22
+      },
+      "Regrowth": {
+        "better": 0,
+        "delta": -119,
+        "new": "Black Market Connections",
+        "tied": 20,
+        "totals": [
+          108,
+          384,
+          279,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worse": 108
+      },
+      "Sublime Epiphany": {
+        "better": 0,
+        "delta": -89,
+        "new": "Victory Chimes",
+        "tied": 39,
+        "totals": [
+          138,
+          384,
+          375,
+          384,
+          95,
+          0,
+          289
+        ],
+        "worse": 89
+      }
+    },
+    "held": [
+      227,
+      0,
+      627,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "orrery": {
+    "cells": {
+      "Cryptic Command": {
+        "better": 0,
+        "delta": -195,
+        "new": "Nature's Will",
+        "tied": 0,
+        "totals": [
+          63,
+          512,
+          126,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worse": 128
+      },
+      "Fiery Confluence": {
+        "better": 126,
+        "delta": 126,
+        "new": "Seedborn Muse",
+        "tied": 2,
+        "totals": [
+          384,
+          640,
+          1075,
+          1426,
+          837,
+          0,
+          589
+        ],
+        "worse": 0
+      },
+      "Harrow": {
+        "better": 10,
+        "delta": 10,
+        "new": "Bender's Waterskin",
+        "tied": 118,
+        "totals": [
+          268,
+          384,
+          748,
+          298,
+          268,
+          0,
+          30
+        ],
+        "worse": 0
+      },
+      "Regrowth": {
+        "better": 0,
+        "delta": -130,
+        "new": "Black Market Connections",
+        "tied": 0,
+        "totals": [
+          128,
+          384,
+          366,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worse": 128
+      },
+      "Sublime Epiphany": {
+        "better": 10,
+        "delta": 10,
+        "new": "Victory Chimes",
+        "tied": 118,
+        "totals": [
+          268,
+          384,
+          748,
+          298,
+          268,
+          0,
+          30
+        ],
+        "worse": 0
+      }
+    },
+    "held": [
+      258,
+      0,
+      725,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "removed": {
+    "cells": {
+      "Cryptic Command": {
+        "better": 0,
+        "delta": -227,
+        "new": "Nature's Will",
+        "tied": 0,
+        "totals": [
+          0,
+          512,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worse": 128
+      },
+      "Fiery Confluence": {
+        "better": 0,
+        "delta": -227,
+        "new": "Seedborn Muse",
+        "tied": 0,
+        "totals": [
+          0,
+          640,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worse": 128
+      },
+      "Harrow": {
+        "better": 0,
+        "delta": -119,
+        "new": "Bender's Waterskin",
+        "tied": 20,
+        "totals": [
+          108,
+          384,
+          279,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worse": 108
+      },
+      "Regrowth": {
+        "better": 0,
+        "delta": -119,
+        "new": "Black Market Connections",
+        "tied": 20,
+        "totals": [
+          108,
+          384,
+          279,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worse": 108
+      },
+      "Sublime Epiphany": {
+        "better": 0,
+        "delta": -119,
+        "new": "Victory Chimes",
+        "tied": 20,
+        "totals": [
+          108,
+          384,
+          279,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worse": 108
+      }
+    },
+    "held": [
+      227,
+      0,
+      627,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

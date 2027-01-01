@@ -2,7 +2,7 @@
 FP e3c6891a251d6ede95608f2a00171efa3f2ea196; REC a40c0472b6c995ffb9329147210b6ebb76970694.
 PR #8 e2fd9ab9574c5fd990a12ca9f0ea44163abd28dc: count links before uniqueness.
 PR #10 pending; never promote candidate rows to Dilemma events.
-Connector JS equivalent executed; Python replay and full verify pending.
+Python replay and offline verification passed on follow-up.
 """
 import hashlib
 import json
