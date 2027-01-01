@@ -48,3 +48,11 @@ python3 -B research/verify.py
 Replay passed for 12 pairs, two additional candidate decks in sensitivity only, six candidate rows across four decks and six physical slots across PC-001.165/.166. Strict 59/29 unchanged. [Face fixture](qs-001/faces.json) records Oracle ID, printing, SLD number, front and paired UUIDs, layout, source status and labels. Virtue has reciprocal Adventure references with conflicting release metadata. Five reversible pairs share printing and identity with distinct sides and UUIDs. No new slots or resolution of release dates. Optional original AAA PDF unavailable.
 
 [Omega lists, modal controls, paired mana experiments and cut ledger](qs-001/README.md)
+
+## Acceptance for independent sessions
+
+Resolve swestdahl/recombinator main once. Read [acceptance-ledger.json](acceptance-ledger.json) via GitHub Contents with repository path `research/acceptance-ledger.json` and ref set to that full SHA. Independently check with `git show "$SHA:research/acceptance-ledger.json"` after fetching. If Git succeeds and the connector returns 404, investigate connector access. Keep [acceptance.json](acceptance.json) for original cumulative provenance. A closed PR can contribute through #6 without a direct merge.
+
+Schema 1 stores chronological records per PR. Append events, never replace earlier decisions. The last event governs. Pending may become accepted, partially accepted, rejected or superseded. Partial acceptance may advance to accepted or superseded. Accepted may become superseded. Use a new PR after a terminal decision. Null historical fields indicate unavailable evidence. Tests identify the replay scope. Paths are relative to research/. Run `python3 -B research/verify.py` offline with Node. For separate snapshot commands set S to research/qs-data-002/snapshot in Fingerprint at the record's fingerprint SHA.
+
+Use manifest projects' accepted_pr and the corresponding next_investigation. Dated pending notes describe submission time. GP #11 distinguishes current mana from future recovery. QS #12 preserves the reconstructed control and leaves adoption open.
